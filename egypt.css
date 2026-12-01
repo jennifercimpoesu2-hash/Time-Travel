@@ -1,0 +1,311 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #171816;
+    color: #e5dccb;
+    font-family: 'Inter', sans-serif;
+}
+
+.egy-label {
+    color: #c5b28d;
+    font-size: 12px;
+    letter-spacing: 5px;
+    
+}
+
+.egy-date {
+    margin-top: 25px;
+    color: #c5b28d;
+    letter-spacing: 3px;
+    
+}
+
+.egy-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+        linear-gradient(90deg, rgba(23, 24, 22, 0.95),
+        rgba(23, 24, 22, 0.15)),
+        url("images/egypt.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.egy-content {
+    max-width: 800px;
+}
+
+.egy-content h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(48px, 8vw, 120px);
+    font-weight: 500;
+    line-height: 0.95;
+    margin: 25px 0;
+}
+
+.egy-description {
+    max-width: 450px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #d1c8b8;
+}
+
+.egy-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 28px;
+    border: 1px solid #c5b28d;
+    color: #c5b28d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.egy-button:hover {
+    background: #c5b28d;
+    color: #171816;
+}
+
+/* Egypt introduction */
+
+.egy-intro {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.egy-section-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #806b49;
+}
+
+.egy-intro h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.egy-intro h2 em {
+    color: #806b49;
+}
+
+.egy-intro p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: #49463e;
+}
+
+.egy-location {
+    border-top: 1px solid #b4a387;
+    padding-top: 20px;
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #806b49;
+}
+
+.egy-intro-image img {
+    width: 80%;
+    display: block;
+}
+
+.egy-intro-image figcaption {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #655d50;
+}
+
+@media (max-width: 768px) {
+    .egy-intro {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 6%;
+    }
+
+    .egy-content h1 {
+        font-size: clamp(32px, 10vw, 75px);
+    }
+}
+
+/* Masterpieces gallery */
+
+.egy-gallery {
+    padding: 100px 8%;
+    background: #171816;
+}
+
+.egy-gallery .egy-section-label {
+    color: #c5b28d;
+}
+
+.egy-gallery h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(36px, 5vw, 70px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.egy-gallery h2 em {
+    color: #c5b28d;
+}
+
+.egy-gallery-description {
+    color: #b8b0a3;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 50px;
+}
+
+.egy-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.egy-art-card {
+    overflow: hidden;
+}
+
+.egy-art-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.4s;
+}
+
+.egy-art-card:hover img {
+    filter: brightness(1.15);
+}
+
+.egy-art-date {
+    display: block;
+    margin-top: 25px;
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.egy-art-card h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.egy-art-card p {
+    color: #b8b0a3;
+    font-size: 14px;
+}
+
+.egy-art-button {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #c5b28d;
+    color: #c5b28d;
+    padding: 12px 0;
+    margin-top: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.egy-art-button:hover {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Artwork pop-up */
+
+.egy-modal {
+    position: fixed;
+    margin: auto;
+    width: 85%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid #c5b28d;
+    background: #e5dccb;
+    color: #171816;
+}
+
+.egy-modal::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+}
+
+.egy-modal img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #171816;
+    display: block;
+}
+
+.egy-modal-content {
+    padding: 35px;
+}
+
+.egy-modal-content span {
+    color: #806b49;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.egy-modal-content h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.egy-modal-content p {
+    line-height: 1.9;
+}
+
+#egy-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #e5dccb;
+    color: #171816;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Responsive gallery */
+
+@media (max-width: 768px) {
+    .egy-gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .egy-gallery {
+        padding: 60px 6%;
+    }
+
+    .egy-art-card img {
+        height: 350px;
+    }
+}
