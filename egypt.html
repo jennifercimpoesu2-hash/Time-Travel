@@ -22,6 +22,7 @@
           rel="stylesheet">
 
     <!-- CSS -->
+     <link rel="stylesheet" href="egypt.css">
     <link rel="stylesheet" href="style.css">
     
   </head>
@@ -43,7 +44,138 @@
                 <a href="aboutus.html">About Us</a>
             </ul>
         </header>
+
+        <main>
+        <section class="egy-hero">
+            <div class="egy-content">
+
+                <span class="egy-label">THE AGE OF PHARAOHS</span>
+
+                <p class="egy-date">3100 BC — 30 BC</p>
+
+                <h1>ANCIENT<br>EGYPT.</h1>
+
+                <p class="egy-description">
+                    Ancient Egypt, a powerful civilisation along the Nile River, known for its pyramids, pharaohs, hieroglyphics and rich culture.
+                </p>
+
+                <a href="#introduction" class="egy-button">
+                    Explore the era ↓
+                </a>
+
+            </div>
+        </section>
+
+        
+<section id="introduction" class="egy-intro">
+
+    <div class="egy-intro-text">
+        <span class="egy-section-label">
+            01 / THE RISE OF CIVILISATION
+        </span>
+
+        <h2>The age of <em>pharaohs.</em></h2>
+
+        <p>
+            Emerging along the Nile River, Ancient Egypt became one of the most powerful civilisations in history, known for its remarkable architecture, traditions and beliefs.
+        </p>
+
+        <p>
+            Pharaohs ruled vast kingdoms, while architects, artists and scholars developed extraordinary monuments, writing systems and cultural practices that continue to fascinate the world.
+        </p>
+
+        <div class="egy-location">
+            NILE RIVER, EGYPT — THE CRADLE OF ANCIENT EGYPTIAN CIVILISATION
+        </div>
+    </div>
+    <figure class="egy-intro-image">
+        <img src="images/nile.jpg"
+             alt="Nile River">
+
+        <figcaption>
+            The River Nile
+        </figcaption>
+    </figure>
+    
+
+</section>
+
+
+<!-- Monuments gallery -->
+<section class="egy-gallery">
+
+    <span class="egy-section-label">
+        02 / THE WONDERS OF AN ERA
+    </span>
+
+    <h2>Monuments that <em>shaped history.</em></h2>
+
+    <p class="egy-gallery-description">
+        Discover the extraordinary achievements of Ancient Egypt that have survived for thousands of years.
+    </p>
+
+    <div class="egy-gallery-grid">
+
+        <article class="egy-art-card">
+            <img src="images/pyramids.jpeg" alt="Pyramids of Giza">
+
+            <span class="egy-art-date">C. 2560 BC</span>
+            <h3>Pyramids of Giza</h3>
+            <p>Pharaoh Khufu</p>
+
+            <button class="egy-art-button" data-art="pyramids">
+                Discover monument →
+            </button>
+        </article>
+
+        <article class="egy-art-card">
+            <img src="images/sphinx.jpeg" alt="Great Sphinx of Giza">
+
+            <span class="egy-art-date">C. 2500 BC</span>
+            <h3>Great Sphinx of Giza</h3>
+            <p>Pharaoh Khafre</p>
+
+            <button class="egy-art-button" data-art="sphinx">
+                Discover monument →
+            </button>
+        </article>
+
+        <article class="egy-art-card">
+            <img src="images/temples.webp" alt="Temples of Abu Simbel">
+
+            <span class="egy-art-date">C. 1264 BC</span>
+            <h3>Temples of Abu Simbel</h3>
+            <p>Pharaoh Ramesses II</p>
+
+            <button class="egy-art-button" data-art="temples">
+                Discover monument →
+            </button>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Artwork information pop-up -->
+<dialog id="egy-modal" class="egy-modal"
+        aria-labelledby="egy-modal-title">
+
+    <button id="egy-close" aria-label="Close artwork information">
+        &times;
+    </button>
+
+    <img id="egy-modal-image" alt="">
+
+    <div class="egy-modal-content">
+        <span id="egy-modal-artist"></span>
+        <h2 id="egy-modal-title"></h2>
+        <p id="egy-modal-description"></p>
+    </div>
+
+</dialog>
+
+    </main>
   
-    <script src="script.js"></script>
+    <script src="egypt.js"></script>
   </body>
 </html>
