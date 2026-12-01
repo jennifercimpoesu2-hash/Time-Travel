@@ -22,7 +22,9 @@
           rel="stylesheet">
 
     <!-- CSS -->
+    
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="timeline.css">
     
   </head>
   <body>
@@ -43,6 +45,160 @@
                 <a href="aboutus.html">About Us</a>
             </ul>
         </header>
+
+        <main>
+
+    <!-- Hero Section -->
+    <section class="tl-hero">
+
+        <div class="tl-hero-content">
+
+            <span class="tl-label">
+                THE DIGITAL MUSEUM / 02
+            </span>
+
+            <h1>A journey<br>through <em>time.</em></h1>
+
+            <p>
+                Thousands of years of human history.
+                Extraordinary civilisations, revolutionary ideas
+                and defining moments that shaped the world
+                we know today.
+            </p>
+
+            <a href="#timeline" class="tl-button">
+                Discover history &darr;
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Interactive Timeline -->
+    <section id="timeline" class="tl-exhibition">
+
+        <span class="tl-label">01 / THROUGH THE AGES</span>
+
+        <h2>History in motion.</h2>
+
+        <p>Explore the moments that changed everything.</p>
+
+        <!-- Era filter buttons -->
+<div class="tl-filters">
+
+    <button class="tl-filter active" data-era="all"
+            aria-pressed="true">All Eras</button>
+
+    <button class="tl-filter" data-era="egypt"
+            aria-pressed="false">Ancient Egypt</button>
+
+    <button class="tl-filter" data-era="rome"
+            aria-pressed="false">Ancient Rome</button>
+
+    <button class="tl-filter" data-era="medieval"
+            aria-pressed="false">Middle Ages</button>
+
+    <button class="tl-filter" data-era="renaissance"
+            aria-pressed="false">Renaissance</button>
+
+</div>
+
+<!-- Historical events -->
+<div class="tl-track">
+
+    <!-- Event 01 -->
+    <article class="tl-event" data-era="egypt">
+
+        <div class="tl-date">2560 BC</div>
+
+        <div class="tl-dot"></div>
+
+        <div class="tl-card">
+
+            <img src="images/pyramid.jpg"
+                 alt="The Great Pyramid of Giza">
+
+            <div class="tl-card-content">
+
+                <span class="tl-era">ANCIENT EGYPT</span>
+
+                <h3>The Great Pyramid of Giza</h3>
+
+                <p>
+                    An extraordinary achievement of ancient
+                    engineering, built for Pharaoh Khufu.
+                </p>
+
+                <details>
+                    <summary>Discover more</summary>
+
+                    <p>
+                        Completed around 2560 BC, the Great
+                        Pyramid remained the tallest
+                        human-made structure in the world
+                        for thousands of years.
+                    </p>
+
+                    <a href="egypt.html">
+                        Explore Ancient Egypt &rarr;
+                    </a>
+                </details>
+
+            </div>
+
+        </div>
+
+    </article>
+
+    <!-- Event 02 -->
+    <article class="tl-event" data-era="rome">
+
+        <div class="tl-date">753 BC</div>
+
+        <div class="tl-dot"></div>
+
+        <div class="tl-card">
+
+            <img src="images/founding-rome.jpg"
+                 alt="Historical depiction of ancient Rome">
+
+            <div class="tl-card-content">
+
+                <span class="tl-era">ANCIENT ROME</span>
+
+                <h3>The Founding of Rome</h3>
+
+                <p>
+                    The legendary beginning of one of
+                    history's most influential civilisations.
+                </p>
+
+                <details>
+                    <summary>Discover more</summary>
+
+                    <p>
+                        According to Roman tradition, Rome
+                        was founded by Romulus in 753 BC.
+                        The settlement eventually developed
+                        into a powerful republic and empire.
+                    </p>
+
+                    <a href="rome.html">
+                        Explore Ancient Rome &rarr;
+                    </a>
+                </details>
+
+            </div>
+
+        </div>
+
+    </article>
+
+</div>
+
+    </section>
+
+</main>
   
     <script src="script.js"></script>
   </body>

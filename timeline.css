@@ -1,0 +1,308 @@
+/* Timeline page */
+
+body {
+    background: #171816;
+    color: #e5dccb;
+}
+
+.tl-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 8%;
+    background:
+    linear-gradient(
+        rgba(23, 24, 22, 0.40),
+        rgba(23, 24, 22, 0.85)
+    ),
+    url("images/timeline.jpg");
+}
+
+.tl-hero-content {
+    max-width: 950px;
+    width: 100%;
+}
+
+.tl-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #c5b28d;
+    text-transform: uppercase;
+}
+
+.tl-hero h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(48px, 9vw, 140px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin: 30px 0;
+    color: #e5dccb;
+}
+
+.tl-hero h1 em {
+    font-family: 'Bodoni Moda', serif;
+    color: #c5b28d;
+}
+
+.tl-hero p {
+    max-width: 580px;
+    margin: 0 auto 40px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #d0c9bd;
+}
+
+.tl-button {
+    display: inline-block;
+    padding: 17px 32px;
+    border: 1px solid #c5b28d;
+    color: #c5b28d;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.tl-button:hover {
+    background: #c5b28d;
+    color: #171816;
+}
+
+/* Timeline exhibition */
+
+.tl-exhibition {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.tl-exhibition .tl-label {
+    color: #806a47;
+}
+
+.tl-exhibition h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.tl-exhibition p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Era filter buttons */
+
+.tl-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 40px 0 70px;
+}
+
+.tl-filter {
+    background: transparent;
+    border: 1px solid #a58c62;
+    color: #171816;
+    padding: 12px 24px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tl-filter:hover,
+.tl-filter.active {
+    background: #171816;
+    color: #e5dccb;
+    border-color: #171816;
+}
+
+/* Central timeline */
+
+.tl-track {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tl-track::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: #a58c62;
+}
+
+/* Individual events */
+
+.tl-event {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 80px minmax(0, 1fr);
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.tl-card {
+    grid-column: 1;
+    grid-row: 1;
+    background: #f4efe5;
+    border: 1px solid #c9bda8;
+    text-align: left;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.tl-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.tl-date {
+    grid-column: 3;
+    grid-row: 1;
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(30px, 4vw, 55px);
+    color: #806a47;
+    text-align: left;
+}
+
+.tl-dot {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    width: 14px;
+    height: 14px;
+    background: #806a47;
+    border: 3px solid #e5dccb;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Alternate event positions */
+
+.tl-event:nth-child(even) .tl-card {
+    grid-column: 3;
+}
+
+.tl-event:nth-child(even) .tl-date {
+    grid-column: 1;
+    text-align: right;
+}
+
+/* Event images */
+
+.tl-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.tl-card-content {
+    padding: 30px;
+}
+
+.tl-era {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #806a47;
+}
+
+.tl-card h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.tl-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #514b42;
+}
+
+/* Expandable historical information */
+
+.tl-card details {
+    border-top: 1px solid #c9bda8;
+    margin-top: 20px;
+    padding-top: 18px;
+}
+
+.tl-card summary {
+    color: #806a47;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tl-card details p {
+    margin-top: 18px;
+}
+
+.tl-card details a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #806a47;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Hidden events for filtering */
+
+.tl-event[hidden] {
+    display: none;
+}
+
+/* Mobile timeline */
+
+@media (max-width: 768px) {
+
+    .tl-track::before {
+        left: 10px;
+    }
+
+    .tl-event {
+        grid-template-columns: 20px minmax(0, 1fr);
+        gap: 15px;
+        margin-bottom: 45px;
+    }
+
+    .tl-event .tl-card,
+    .tl-event:nth-child(even) .tl-card {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .tl-event .tl-date,
+    .tl-event:nth-child(even) .tl-date {
+        grid-column: 2;
+        grid-row: 1;
+        text-align: left;
+    }
+
+    .tl-dot {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .tl-card img {
+        height: 220px;
+    }
+
+    .tl-card-content {
+        padding: 22px;
+    }
+
+    .tl-card h3 {
+        font-size: 26px;
+    }
+}
