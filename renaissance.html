@@ -7,10 +7,52 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="renaissance.css">
 </head>
 
 <body>
+
+    <!-- Shared navigation bar -->
+<nav class="tt-nav" aria-label="Main navigation">
+
+    <a href="index.html" class="tt-logo">
+        TIME<span>TRAVEL.</span>
+    </a>
+
+    <button class="tt-menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="tt-nav-links">
+        &#9776;
+    </button>
+
+    <ul class="tt-nav-links" id="tt-nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="historicalPeriods.html">Historical Periods</a></li>
+
+        <li><a href="egypt.html">Ancient Egypt</a></li>
+
+        <li><a href="rome.html">Ancient Rome</a></li>
+
+        <li><a href="middleages.html">Middle Ages</a></li>
+
+        <li><a href="renaissance.html" class="active"
+               aria-current="page">Renaissance</a></li>
+
+        <li><a href="timeline.html">Timeline</a></li>
+
+        <li><a href="map.html">Historical Map</a></li>
+
+        <li><a href="historicalFigures.html">Historical Figures</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+    </ul>
+
+</nav>
 
     <main>
         <section class="ren-hero">
@@ -146,8 +188,227 @@
 
 </dialog>
 
+<!-- Interactive painting explorer -->
+<section class="ren-explorer">
+
+    <span class="ren-section-label">
+        03 / BEYOND THE CANVAS
+    </span>
+
+    <h2>Every detail tells <em>a story.</em></h2>
+
+    <p class="ren-explorer-description">
+        Explore Leonardo da Vinci's Last Supper.
+        Select the numbered points to uncover the
+        artistic techniques and stories behind this masterpiece.
+    </p>
+
+    <div class="ren-explorer-grid">
+
+        <div class="ren-painting">
+
+            <img src="images/last-supper.jpg"
+                 alt="The Last Supper by Leonardo da Vinci">
+
+            <button class="ren-hotspot"
+                    style="top: 53%; left: 51%;"
+                    data-point="jesus"
+                    aria-label="Central composition">1</button>
+
+            <button class="ren-hotspot"
+                    style="top: 57%; left: 36%;"
+                    data-point="judas"
+                    aria-label="Judas and betrayal">2</button>
+
+            <button class="ren-hotspot"
+                    style="top: 45%; left: 76%;"
+                    data-point="apostles"
+                    aria-label="The apostles">3</button>
+
+            <button class="ren-hotspot"
+                    style="top: 23%; left: 50%;"
+                    data-point="perspective"
+                    aria-label="Linear perspective">4</button>
+
+            <button class="ren-hotspot"
+                    style="top: 85%; left: 65%;"
+                    data-point="technique"
+                    aria-label="Painting technique">5</button>
+
+        </div>
+
+        <div class="ren-explorer-info" aria-live="polite">
+
+            <span id="ren-point-number">THE MASTERPIECE</span>
+
+            <h3 id="ren-point-title">The Last Supper</h3>
+
+            <p id="ren-point-description">
+                Created between 1495 and 1498, this mural
+                captures the dramatic moment when Jesus
+                announces that one of his apostles will
+                betray him.
+            </p>
+
+            <p class="ren-explorer-hint">
+                Select a numbered point to begin exploring.
+            </p>
+
+        </div>
+
+    </div>
+
+    <p class="ren-painting-credit">
+        The Last Supper — Leonardo da Vinci, 1495–1498
+    </p>
+
+</section>
+
+<!-- Science and inventions -->
+<section class="ren-inventions">
+
+    <span class="ren-section-label">
+        04 / THE AGE OF DISCOVERY
+    </span>
+
+    <h2>Ideas ahead of <em>their time.</em></h2>
+
+    <p class="ren-inventions-description">
+        The Renaissance was not only an artistic revolution.
+        It was an age of curiosity, experimentation and
+        discoveries that transformed human understanding.
+    </p>
+
+    <!-- Interactive invention navigation -->
+    <div class="ren-invention-tabs">
+
+        <button class="ren-invention-tab active"
+                data-invention="screw">
+            01 / Engineering
+        </button>
+
+        <button class="ren-invention-tab"
+                data-invention="press">
+            02 / Communication
+        </button>
+
+        <button class="ren-invention-tab"
+                data-invention="anatomy">
+            03 / Anatomy
+        </button>
+
+    </div>
+
+    <!-- Invention exhibition -->
+    <div class="ren-invention-display">
+
+        <div class="ren-invention-image">
+            <img id="ren-invention-img"
+                 src="images/aerial-screw.jpeg"
+                 alt="Leonardo da Vinci's aerial screw">
+        </div>
+
+        <div class="ren-invention-info" aria-live="polite">
+
+            <span id="ren-invention-date">
+                C. 1480s / ENGINEERING
+            </span>
+
+            <h3 id="ren-invention-title">
+                The Aerial Screw
+            </h3>
+
+            <p id="ren-invention-creator">
+                Leonardo da Vinci
+            </p>
+
+            <p id="ren-invention-description">
+                Centuries before modern helicopters,
+                Leonardo imagined a machine that could
+                rise into the air using a rotating
+                spiral structure.
+            </p>
+
+            <div class="ren-invention-impact">
+
+                <span>HISTORICAL SIGNIFICANCE</span>
+
+                <p id="ren-invention-impact">
+                    Although it was never successfully
+                    flown, the design demonstrates
+                    Leonardo's fascination with flight
+                    and mechanical engineering.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Renaissance legacy -->
+<section class="ren-legacy">
+
+    <span class="ren-section-label">
+        05 / A LASTING LEGACY
+    </span>
+
+    <h2>The end of an era.<br>
+        <em>The beginning of a new world.</em>
+    </h2>
+
+    <p class="ren-legacy-description">
+        The Renaissance transformed the way humanity
+        understood art, science and the world itself.
+        Its spirit of curiosity, creativity and discovery
+        continues to influence modern society.
+    </p>
+
+    <div class="ren-legacy-grid">
+
+        <div class="ren-legacy-item">
+            <span>01</span>
+            <h3>Art & Culture</h3>
+            <p>
+                New artistic techniques transformed
+                the representation of human emotion,
+                beauty and reality.
+            </p>
+        </div>
+
+        <div class="ren-legacy-item">
+            <span>02</span>
+            <h3>Science & Discovery</h3>
+            <p>
+                Observation and experimentation
+                helped establish the foundations
+                of modern scientific thinking.
+            </p>
+        </div>
+
+        <div class="ren-legacy-item">
+            <span>03</span>
+            <h3>Knowledge & Education</h3>
+            <p>
+                The spread of knowledge encouraged
+                independent thinking, literacy and
+                intellectual exploration.
+            </p>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="ren-legacy-button">
+        Return to TimeTravel &rarr;
+    </a>
+
+</section>
+
     </main>
 
+    <script src="script.js"></script>
     <script src="renaissance.js"></script>
 
 </body>
