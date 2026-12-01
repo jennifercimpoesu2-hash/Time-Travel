@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Renaissance | TimeTravel</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="renaissance.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="ren-hero">
+            <div class="ren-content">
+
+                <span class="ren-label">THE AGE OF REBIRTH</span>
+
+                <p class="ren-date">1400 — 1600</p>
+
+                <h1>THE<br>RENAISSANCE.</h1>
+
+                <p class="ren-description">
+                    An extraordinary era of art, discovery and human imagination that changed the world forever.
+                </p>
+
+                <a href="#introduction" class="ren-button">
+                    Explore the era ↓
+                </a>
+
+            </div>
+        </section>
+
+        
+<section id="introduction" class="ren-intro">
+
+    <div class="ren-intro-text">
+        <span class="ren-section-label">
+            01 / A NEW BEGINNING
+        </span>
+
+        <h2>The rebirth of human <em>creativity.</em></h2>
+
+        <p>
+            Emerging in Italy, the Renaissance transformed
+            European art, science and philosophy through
+            a renewed interest in classical knowledge.
+        </p>
+
+        <p>
+            Artists, thinkers and inventors challenged
+            traditional ideas, explored human potential
+            and laid the foundations of the modern world.
+        </p>
+
+        <div class="ren-location">
+            FLORENCE, ITALY — THE CRADLE OF THE RENAISSANCE
+        </div>
+    </div>
+
+    <figure class="ren-intro-image">
+        <img src="images/primavera.jpg"
+             alt="Primavera painting by Sandro Botticelli">
+
+        <figcaption>
+            Primavera — Sandro Botticelli, c. 1482
+        </figcaption>
+    </figure>
+
+</section>
+
+
+<!-- Masterpieces gallery -->
+<section class="ren-gallery">
+
+    <span class="ren-section-label">
+        02 / THE ART OF AN ERA
+    </span>
+
+    <h2>Masterpieces that <em>shaped history.</em></h2>
+
+    <p class="ren-gallery-description">
+        Discover the extraordinary works that redefined
+        art and continue to inspire generations.
+    </p>
+
+    <div class="ren-gallery-grid">
+
+        <article class="ren-art-card">
+            <img src="images/mona-lisa.jpg" alt="Mona Lisa">
+
+            <span class="ren-art-date">C. 1503–1519</span>
+            <h3>Mona Lisa</h3>
+            <p>Leonardo da Vinci</p>
+
+            <button class="ren-art-button" data-art="mona">
+                Discover masterpiece →
+            </button>
+        </article>
+
+        <article class="ren-art-card">
+            <img src="images/venus.jpg" alt="The Birth of Venus">
+
+            <span class="ren-art-date">C. 1485</span>
+            <h3>The Birth of Venus</h3>
+            <p>Sandro Botticelli</p>
+
+            <button class="ren-art-button" data-art="venus">
+                Discover masterpiece →
+            </button>
+        </article>
+
+        <article class="ren-art-card">
+            <img src="images/creation.jpg" alt="The Creation of Adam">
+
+            <span class="ren-art-date">C. 1511</span>
+            <h3>The Creation of Adam</h3>
+            <p>Michelangelo</p>
+
+            <button class="ren-art-button" data-art="creation">
+                Discover masterpiece →
+            </button>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Artwork information pop-up -->
+<dialog id="ren-modal" class="ren-modal"
+        aria-labelledby="ren-modal-title">
+
+    <button id="ren-close" aria-label="Close artwork information">
+        &times;
+    </button>
+
+    <img id="ren-modal-image" alt="">
+
+    <div class="ren-modal-content">
+        <span id="ren-modal-artist"></span>
+        <h2 id="ren-modal-title"></h2>
+        <p id="ren-modal-description"></p>
+    </div>
+
+</dialog>
+
+    </main>
+
+    <script src="renaissance.js"></script>
+
+</body>
+</html>
