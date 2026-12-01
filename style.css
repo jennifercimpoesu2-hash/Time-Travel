@@ -15,11 +15,14 @@ header{
     align-items: center;
     height: 7rem;
 }
+.backgroundHeader{
+    background-color: #4d4d4d;
+}
 ul{
      display: flex;
 }
 ul a{
-    color: #4d4d4d;
+    color: #fff;
     font-size: 1rem;
     font-weight: 400;
     margin: 20px;
@@ -27,7 +30,7 @@ ul a{
     transition: all .5s ease;
 }
 .logo{
-    color: #4d4d4d;
+    color: #fff;
     font-weight: 800;
     font-size: 3.5rem;
     transition: all .5s ease;
