@@ -1,4 +1,4 @@
-/* Shared TimeTravel navigation */
+
 
 .tt-nav {
     background: #171816;
@@ -100,7 +100,52 @@
         display: flex;
     }
 
-    .tt-nav-links a {
+        .tt-nav-links a {
         font-size: 14px;
     }
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none !important;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header Homepage */
+header{
+    width: 100%;
+    display: flex;
+    padding: 28px 1%;
+    justify-content: space-between;
+    align-items: center;
+    height: 7rem;
+}
+.backgroundHeader{
+    background-color: #4d4d4d;
+}
+ul{
+     display: flex;
+}
+ul a{
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 20px;
+    margin-top: 50px;
+    transition: all .5s ease;
+}
+.logo{
+    color: #fff;
+    font-weight: 800;
+    font-size: 3.5rem;
+    transition: all .5s ease;
+}
+
+/* Animations */
+ul a:hover, .logo:hover {
+    transform: translateY(-5px);
+    color: hsl(35, 77%, 62%);
 }
