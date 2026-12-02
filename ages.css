@@ -1,0 +1,369 @@
+/* General styling */
+
+.med-main {
+    background: #171816;
+    color: #e5dccb;
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.med-main * {
+    box-sizing: border-box;
+}
+
+.med-label {
+    color: #c5b28d;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+/* Hero section */
+
+.med-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+        linear-gradient(90deg, rgba(23, 24, 22, 0.85),
+        rgba(23, 24, 22, 0.10)),
+        url("images/agestitle.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.med-hero-content {
+    max-width: 800px;
+}
+
+.med-hero-date {
+    margin-top: 25px;
+    color: #c5b28d;
+    letter-spacing: 3px;
+}
+
+.med-hero-content h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(48px, 8vw, 120px);
+    font-weight: 500;
+    line-height: 0.95;
+    margin: 25px 0;
+}
+
+.med-hero-description {
+    max-width: 450px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #d1c8b8;
+}
+
+.med-hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 28px;
+    border: 1px solid #c5b28d;
+    color: #c5b28d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.med-hero-button:hover {
+    background: #c5b28d;
+    color: #171816;
+}
+
+/* Introduction and daily life */
+
+.med-introduction,
+.med-daily-life {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.med-introduction .med-label,
+.med-daily-life .med-label {
+    color: #806b49;
+    letter-spacing: 3px;
+}
+
+.med-introduction h2,
+.med-daily-life h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.med-introduction h2 em,
+.med-daily-life h2 em {
+    color: #806b49;
+}
+
+.med-introduction p,
+.med-daily-life p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: #49463e;
+}
+
+.med-introduction-caption {
+    border-top: 1px solid #b4a387;
+    padding-top: 20px;
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #806b49;
+}
+
+.med-introduction-image,
+.med-daily-life-image {
+    margin: 0;
+}
+
+.med-introduction-image img,
+.med-daily-life-image img {
+    width: 100%;
+    display: block;
+}
+
+.med-daily-life-image img {
+    width: 80%;
+}
+
+.med-introduction-image figcaption,
+.med-daily-life-image figcaption {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #655d50;
+}
+
+/* Medieval monuments */
+
+.med-monuments {
+    padding: 100px 8%;
+    background: #171816;
+}
+
+.med-monuments .med-label {
+    letter-spacing: 3px;
+}
+
+.med-monuments h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(36px, 5vw, 70px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.med-monuments h2 em {
+    color: #c5b28d;
+}
+
+.med-section-description {
+    color: #b8b0a3;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 50px;
+}
+
+.med-monuments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.med-monument-card {
+    overflow: hidden;
+}
+
+.med-monument-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.4s;
+}
+
+.med-monument-card:hover img {
+    filter: brightness(1.15);
+}
+
+.med-monument-date {
+    display: block;
+    margin-top: 25px;
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.med-monument-card h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.med-monument-card p {
+    color: #b8b0a3;
+    font-size: 14px;
+}
+
+.med-monument-button {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #c5b28d;
+    color: #c5b28d;
+    padding: 12px 0;
+    margin-top: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.med-monument-button:hover {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Monument popup */
+
+.med-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 85%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 0;
+    border: 1px solid #c5b28d;
+    background: #e5dccb;
+    color: #171816;
+}
+
+.med-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+}
+
+.med-dialog img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #171816;
+    display: block;
+}
+
+.med-dialog-content {
+    padding: 35px;
+}
+
+.med-dialog-content span {
+    color: #806b49;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.med-dialog-content h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.med-dialog-content p {
+    line-height: 1.9;
+}
+
+#med-close-dialog {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #e5dccb;
+    color: #171816;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Scroll animation */
+
+.med-reveal {
+    animation: medSectionReveal 0.9s ease both;
+}
+
+@keyframes medSectionReveal {
+    from {
+        opacity: 0.3;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .med-introduction,
+    .med-daily-life,
+    .med-monuments-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .med-introduction,
+    .med-daily-life,
+    .med-monuments {
+        padding: 60px 6%;
+    }
+
+    .med-introduction,
+    .med-daily-life {
+        gap: 40px;
+    }
+
+    .med-monuments-grid {
+        gap: 50px;
+    }
+
+    .med-hero-content h1 {
+        font-size: clamp(32px, 10vw, 75px);
+    }
+
+    .med-monument-card img {
+        height: 350px;
+    }
+
+    .med-dialog-content {
+        padding: 25px;
+    }
+}
+
+/* Accessibility */
+
+.med-main :focus-visible {
+    outline: 2px solid #c5b28d;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .med-main *,
+    .med-main *::before,
+    .med-main *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

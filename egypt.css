@@ -125,13 +125,16 @@ body {
 .egy-intro-image img {
     width: 80%;
     display: block;
+    transform: translateX(50px);
 }
 
 .egy-intro-image figcaption {
     font-size: 12px;
     margin-top: 12px;
     color: #655d50;
+    transform: translateX(50px);
 }
+
 
 @media (max-width: 768px) {
     .egy-intro {

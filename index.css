@@ -1,0 +1,511 @@
+/* General homepage styling */
+
+.idx-main {
+    --ink: #171816;
+    --ivory: #e5dccb;
+    --gold: #c5b28d;
+
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: var(--ink);
+    color: var(--ivory);
+    font-family: Inter, Arial, sans-serif;
+    overflow: hidden;
+}
+
+.idx-main *,
+.idx-main *::before,
+.idx-main *::after {
+    box-sizing: border-box;
+}
+
+.idx-main h1,
+.idx-main h2,
+.idx-main h3 {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    font-weight: 400;
+    color: inherit;
+    text-transform: none;
+}
+
+.idx-main p {
+    color: inherit;
+    line-height: 1.8;
+}
+
+.idx-main a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.idx-main .idx-label {
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.72rem;
+    color: var(--gold);
+}
+
+/* Hero section */
+
+.idx-main .idx-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    min-height: 90vh;
+    text-align: center;
+    padding: 3rem 5vw 1.5rem;
+    border: 0;
+    background: var(--ink);
+}
+
+.idx-main .idx-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(#171816e8, #171816a8, #171816),
+        url('images/Homepage.png') center/cover;
+    animation: idxZoom 20s alternate infinite;
+}
+
+.idx-main .idx-stage {
+    position: relative;
+    max-width: 1300px;
+    margin: auto;
+    height: clamp(340px, 52vw, 690px);
+    border: 0;
+}
+
+.idx-main .idx-stage h1 {
+    font-size: clamp(65px, 15vw, 220px);
+    line-height: 0.79;
+    letter-spacing: -0.055em;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    padding-top: 1rem;
+    animation: idxEnter 1s both;
+}
+
+.idx-main .idx-stage .idx-statue {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 78%;
+    width: 48%;
+    max-width: none;
+    object-fit: contain;
+    object-position: bottom;
+    z-index: 2;
+    border: 0;
+    border-radius: 0;
+    filter: drop-shadow(0 10px 24px #0008);
+    pointer-events: none;
+}
+
+.idx-main .idx-side {
+    position: absolute;
+    width: 20%;
+    bottom: 8%;
+    z-index: 3;
+    text-align: left;
+    margin: 0;
+}
+
+.idx-main .idx-left {
+    left: 0;
+}
+
+.idx-main .idx-right {
+    right: 0;
+    bottom: 18%;
+}
+
+.idx-main .idx-side figcaption {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    margin-top: 0.7rem;
+}
+
+.idx-main .idx-hero-description {
+    margin: 1rem auto;
+}
+
+/* Shared image styling */
+
+.idx-main .idx-side img,
+.idx-main .idx-era img,
+.idx-main .idx-destination img,
+.idx-main .idx-more-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 0;
+    border-radius: 0;
+}
+
+.idx-main .idx-side img {
+    aspect-ratio: 4 / 5;
+}
+
+/* Homepage buttons */
+
+.idx-main .idx-button {
+    display: inline-block;
+    width: auto;
+    background: transparent;
+    color: inherit;
+    border: 1px solid currentColor;
+    border-radius: 0;
+    padding: 0.85rem 1.5rem;
+    margin-top: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.25s, color 0.25s;
+}
+
+.idx-main .idx-button:hover {
+    background: var(--ivory);
+    color: var(--ink);
+}
+
+/* General sections */
+
+.idx-main .idx-section {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 6rem 5vw;
+    text-align: left;
+    border: 0;
+}
+
+.idx-main .idx-section h2 {
+    font-size: clamp(2.5rem, 6vw, 5.5rem);
+    line-height: 1.05;
+    margin: 1rem 0 2rem;
+}
+
+.idx-main .idx-intro {
+    max-width: 650px;
+    margin-bottom: 2rem;
+}
+
+/* Interactive Time Machine */
+
+.idx-main .idx-machine {
+    text-align: center;
+}
+
+.idx-main .idx-machine-grid,
+.idx-main .idx-era {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+}
+
+.idx-main .idx-machine-grid {
+    gap: 4rem;
+}
+
+.idx-main .idx-dial {
+    position: relative;
+    width: min(100%, 330px);
+    aspect-ratio: 1;
+    margin: 0 auto 1.5rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+}
+
+.idx-main .idx-dial-ring {
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    background: repeating-conic-gradient(
+        var(--gold) 0deg 1deg,
+        transparent 1deg 6deg
+    );
+    transition: transform 0.65s;
+}
+
+.idx-main .idx-dial-ring::after {
+    content: '';
+    position: absolute;
+    inset: 13px;
+    border-radius: 50%;
+    background: var(--ink);
+    border: 1px solid var(--gold);
+}
+
+.idx-main .idx-dial-text {
+    position: relative;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.idx-main .idx-dial-text strong {
+    font: 400 clamp(2rem, 5vw, 3rem) Georgia, serif;
+}
+
+.idx-main .idx-dial-text span {
+    font-size: 0.8rem;
+    color: var(--gold);
+}
+
+.idx-main #idx-era-slider {
+    display: block;
+    width: 100%;
+    accent-color: var(--gold);
+    margin: 1rem 0;
+    cursor: pointer;
+}
+
+.idx-main .idx-range-labels {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.3rem;
+    font-size: 0.7rem;
+}
+
+.idx-main .idx-destination {
+    min-width: 0;
+    width: 100%;
+}
+
+.idx-main .idx-destination img {
+    aspect-ratio: 4 / 3;
+    object-position: center;
+    margin-bottom: 1.5rem;
+}
+
+.idx-main .idx-destination h3 {
+    font-size: 2.5rem;
+}
+
+.idx-main #idx-era-image[src="images/homepage5.jpeg"] {
+    object-position: center 20%;
+}
+
+/* The four historical eras */
+
+.idx-main .idx-era {
+    gap: 5vw;
+    padding: 3rem 0;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #504b40;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.idx-main .idx-era:nth-of-type(even) img {
+    order: 2;
+}
+
+.idx-main .idx-era img {
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    transition: filter 0.5s ease;
+}
+
+.idx-main .idx-era img:hover {
+    filter: brightness(1.15);
+}
+
+.idx-main .idx-era h3 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin: 1rem 0;
+}
+
+/* Echoes of the Past */
+
+.idx-main .idx-archive {
+    background: #e7ddc7;
+    color: #403629;
+    text-align: center;
+    max-width: none;
+}
+
+.idx-main .idx-archive .idx-label {
+    color: #695438;
+}
+
+.idx-main .idx-archive-image img {
+    display: block;
+    width: min(100%, 650px);
+    height: 250px;
+    object-fit: cover;
+    margin: 0 auto 2rem;
+    border: 0;
+    border-radius: 0;
+}
+
+.idx-main .idx-archive #idx-daily-fact {
+    max-width: 750px;
+    margin: 0 auto 1rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font: 400 clamp(1.5rem, 3vw, 2.4rem) Georgia, serif;
+    color: inherit;
+}
+
+.idx-main .idx-archive .idx-button:hover {
+    background: #403629;
+    color: #e7ddc7;
+}
+
+/* History Beyond the Pages */
+
+.idx-main .idx-more-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.idx-main .idx-more-card {
+    display: block;
+    overflow: hidden;
+    border: 0;
+    background: transparent;
+}
+
+.idx-main .idx-more-card img {
+    aspect-ratio: 3 / 4;
+    transition: transform 0.5s;
+}
+
+.idx-main .idx-more-card:hover img {
+    transform: scale(1.035);
+}
+
+.idx-main .idx-more h3 {
+    margin-top: 1rem;
+    font-size: 2rem;
+}
+
+.idx-main .idx-card-link {
+    color: var(--gold);
+    font-size: 0.8rem;
+}
+
+/* Animations */
+
+@keyframes idxZoom {
+    to {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes idxEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.idx-main .idx-pending {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.idx-main .idx-pending.idx-reveal {
+    opacity: 1;
+    transform: none;
+}
+
+.idx-main .idx-changing {
+    animation: idxEnter 0.5s both;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .idx-main .idx-era,
+    .idx-main .idx-more-grid,
+    .idx-main .idx-machine-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+
+    .idx-main .idx-machine-grid {
+        gap: 2.5rem;
+    }
+
+    .idx-main .idx-era:nth-of-type(even) img {
+        order: 0;
+    }
+
+    .idx-main .idx-section {
+        padding: 3.5rem 6vw;
+    }
+
+    .idx-main .idx-more-card img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .idx-main .idx-side {
+        width: 23%;
+    }
+
+    .idx-main .idx-stage .idx-statue {
+        width: 62%;
+        height: 72%;
+    }
+
+    .idx-main .idx-side figcaption {
+        font-size: 0.55rem;
+    }
+
+    .idx-main .idx-stage h1 {
+        font-size: clamp(48px, 16vw, 115px);
+    }
+
+    .idx-main .idx-hero {
+        min-height: auto;
+    }
+}
+
+/* Accessibility */
+
+.idx-main :focus-visible {
+    outline: 3px solid #d6a64e;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .idx-main *,
+    .idx-main *::before,
+    .idx-main *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .idx-main .idx-pending {
+        opacity: 1;
+        transform: none;
+    }
+}

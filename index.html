@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Beyond Time | Time Travel</title>
 
     <!-- Bootstrap -->
@@ -11,39 +12,497 @@
           rel="stylesheet">
 
     <!-- Google Fonts -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
           rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-    
-  </head>
-  <body>
-      
-      <header class="backgroundHeader">
-            <a class="logo" href="index.html">TimeTravel.</a>
+    <link rel="stylesheet" href="index.css">
 
-            <ul>
-                <a href="index.html">Home</a>
-                <a href="historical.html">Historical Periods</a>
-                <a href="egypt.html">Egypt</a>
-                <a href="rome.html">Rome</a>
-                <a href="ages.html">Middle Ages</a>
-                <a href="renaissance.html">Renaissance</a>
-                <a href="timeline.html">Timeline</a>
-                <a href="map.html">Map</a>
-                <a href="figures.html">Historical Figures</a>
-                <a href="aboutus.html">About Us</a>
-            </ul>
-        </header>
-  
-    <script src="script.js"></script>
-  </body>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="backgroundHeader">
+
+        <a class="logo" href="index.html">TimeTravel.</a>
+
+        <ul>
+            <a href="index.html">Home</a>
+            <a href="historical.html">Historical Periods</a>
+            <a href="egypt.html">Egypt</a>
+            <a href="rome.html">Rome</a>
+            <a href="ages.html">Middle Ages</a>
+            <a href="renaissance.html">Renaissance</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="map.html">Map</a>
+            <a href="figures.html">Historical Figures</a>
+            <a href="aboutus.html">About Us</a>
+        </ul>
+
+    </header>
+
+
+    <main class="idx-main">
+
+        <!-- Hero Section -->
+
+        <section class="idx-hero">
+
+            <p class="idx-label">
+                AN INTERACTIVE JOURNEY THROUGH OUR HISTORY
+            </p>
+
+            <div class="idx-stage">
+
+                <h1>BEYOND<br>TIME.</h1>
+
+                <img class="idx-statue"
+                     src="images/statue.png"
+                     alt="Classical sculpture">
+
+                <figure class="idx-side idx-left">
+
+                    <img src="images/home.jpeg"
+                         alt="Ancient Egypt">
+
+                    <figcaption>
+                        THE ANCIENT WORLD
+                    </figcaption>
+
+                </figure>
+
+                <figure class="idx-side idx-right">
+
+                    <img src="images/r.jpeg"
+                         alt="Renaissance painting">
+
+                    <figcaption>
+                         THE AGE OF DISCOVERY
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+            <p class="idx-hero-description">
+                Four eras. Thousands of years.
+                One extraordinary journey.
+            </p>
+
+            <a href="#idx-time-machine" class="idx-button">
+    Enter the past ↗
+</a>
+
+        </section>
+
+<!-- Interactive Time Machine -->
+
+<section id="idx-time-machine"
+         class="idx-section idx-machine">
+
+    <p class="idx-label">
+       THE TIME MACHINE
+    </p>
+
+    <h2>Choose your century.</h2>
+
+    <div class="idx-machine-grid">
+
+        <!-- Circular Time Machine -->
+
+        <div class="idx-machine-controls">
+
+            <div class="idx-dial">
+
+                <div class="idx-dial-ring"></div>
+
+                <div class="idx-dial-text">
+
+                    <span>DESTINATION</span>
+
+                    <strong id="idx-era-year">
+                        2500 BC
+                    </strong>
+
+                    <span>TRAVEL THROUGH TIME</span>
+
+                </div>
+
+            </div>
+
+            <!-- Interactive Slider -->
+
+            <label for="idx-era-slider"
+                   class="idx-label">
+
+                SELECT YOUR DESTINATION
+
+            </label>
+
+            <input type="range"
+                   id="idx-era-slider"
+                   min="0"
+                   max="3"
+                   step="1"
+                   value="0">
+
+            <div class="idx-range-labels">
+
+                <span>Egypt</span>
+
+                <span>Rome</span>
+
+                <span>Middle Ages</span>
+
+                <span>Renaissance</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Destination Preview -->
+
+        <div class="idx-destination">
+
+            <img id="idx-era-image"
+                 src="images/homepage2.jpeg"
+                 alt="Ancient Egypt">
+
+            <h3 id="idx-era-name">
+                Ancient Egypt
+            </h3>
+
+            <p id="idx-era-description">
+                Discover the land of pharaohs,
+                monumental pyramids and ancient beliefs.
+            </p>
+
+            <a id="idx-era-link"
+               href="egypt.html"
+               class="idx-button">
+
+                Travel to this era ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- Historical Eras -->
+
+        <section id="idx-worlds" class="idx-section idx-worlds">
+
+            <span class="idx-label">
+                 FOUR ERAS, ONE JOURNEY
+            </span>
+
+            <h2>The Worlds Before Us</h2>
+
+            <p class="idx-intro">
+                From the banks of the Nile to the artistic
+                streets of Renaissance Italy, discover four
+                extraordinary chapters of human history.
+            </p>
+
+
+            <!-- Ancient Egypt -->
+
+            <article class="idx-era">
+
+                <img src="images/romeindex.jpeg"
+                     alt="Ancient Egyptian life">
+
+                <div class="idx-era-content">
+
+                    <span class="idx-label">
+                        01 / C. 3100 BC
+                    </span>
+
+                    <h3>Ancient Egypt</h3>
+
+                    <p>
+                        A civilisation built along the Nile,
+                        where powerful pharaohs, remarkable
+                        architecture and ancient beliefs
+                        created an enduring legacy.
+                    </p>
+
+                    <a href="egypt.html" class="idx-button">
+                        Discover Egypt ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Ancient Rome -->
+
+            <article class="idx-era">
+
+                <img src="images/rome2.jpeg"
+                     alt="Ancient Roman life">
+
+                <div class="idx-era-content">
+
+                    <span class="idx-label">
+                        02 / 753 BC
+                    </span>
+
+                    <h3>Ancient Rome</h3>
+
+                    <p>
+                        From a small settlement to a vast
+                        empire, Rome transformed architecture,
+                        politics, engineering and the way
+                        societies were governed.
+                    </p>
+
+                    <a href="rome.html" class="idx-button">
+                        Discover Rome ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Middle Ages -->
+
+            <article class="idx-era">
+
+                <img src="images/ages2.jpeg"
+                     alt="Life during the Middle Ages">
+
+                <div class="idx-era-content">
+
+                    <span class="idx-label">
+                        03 / C. 500 AD
+                    </span>
+
+                    <h3>The Middle Ages</h3>
+
+                    <p>
+                        Enter a world of kingdoms, castles,
+                        knights and growing cities. Discover
+                        the traditions, challenges and
+                        transformations of medieval society.
+                    </p>
+
+                    <a href="ages.html" class="idx-button">
+                        Discover the Middle Ages ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Renaissance -->
+
+            <article class="idx-era">
+
+                <img src="images/re.jpeg"
+                     alt="Renaissance artwork">
+
+                <div class="idx-era-content">
+
+                    <span class="idx-label">
+                        04 / C. 1400 AD
+                    </span>
+
+                    <h3>The Renaissance</h3>
+
+                    <p>
+                        An extraordinary period of creativity,
+                        scientific discovery and intellectual
+                        curiosity that transformed European
+                        art, culture and knowledge.
+                    </p>
+
+                    <a href="renaissance.html" class="idx-button">
+                        Discover the Renaissance ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- Historical Facts -->
+
+        <section class="idx-section idx-archive">
+
+            <div class="idx-archive-content">
+
+                <span class="idx-label">
+                     THE HISTORICAL ARCHIVES
+                </span>
+
+                <h2>Echoes of the Past.</h2>
+
+                <div class="idx-archive-image">
+
+                    <img src="images/archives.jpeg"
+                         alt="Historical manuscript">
+
+                </div>
+
+                <p>
+                    History is filled with extraordinary
+                    details waiting to be discovered.
+                </p>
+
+                <p id="idx-fact-date"></p>
+
+                <h3>Did you know?</h3>
+
+                <blockquote id="idx-daily-fact"
+                            aria-live="polite">
+
+                    Cleopatra lived closer in time to the
+                    Moon landing than to the construction
+                    of the Great Pyramid of Giza.
+
+                </blockquote>
+
+                <button id="idx-next-fact"
+                        type="button"
+                        class="idx-button">
+
+                    Discover Another Fact →
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Further Exploration -->
+
+        <section class="idx-section idx-more">
+
+            <span class="idx-label">
+                CONTINUE YOUR EXPLORATION
+            </span>
+
+            <h2>History Beyond the Pages</h2>
+
+            <p class="idx-intro">
+                History is more than dates and events.
+                Explore the places, people and moments
+                that connect our past to the present.
+            </p>
+
+            <div class="idx-more-grid">
+
+                <!-- Timeline -->
+
+                <a href="timeline.html" class="idx-more-card">
+
+                    <img src="images/clock.jpeg"
+                         alt="Historical astronomical clock">
+
+                    <div class="idx-more-content">
+
+                        <span class="idx-label">
+                            01 / MOMENTS
+                        </span>
+
+                        <h3>Through Time.</h3>
+
+                        <p>
+                            Explore the events that changed
+                            the course of history.
+                        </p>
+
+                        <span class="idx-card-link">
+                            Explore the Timeline ↗
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Historical Map -->
+
+                <a href="map.html" class="idx-more-card">
+
+                    <img src="images/worlds.jpeg"
+                         alt="Historical world map">
+
+                    <div class="idx-more-content">
+
+                        <span class="idx-label">
+                            02 / PLACES
+                        </span>
+
+                        <h3>Across Worlds.</h3>
+
+                        <p>
+                            Discover the locations behind
+                            extraordinary civilisations.
+                        </p>
+
+                        <span class="idx-card-link">
+                            Explore the Map ↗
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Historical Figures -->
+
+                <a href="figures.html" class="idx-more-card">
+
+                    <img src="images/figures.jpeg"
+                         alt="Historical artwork">
+
+                    <div class="idx-more-content">
+
+                        <span class="idx-label">
+                            03 / PEOPLE
+                        </span>
+
+                        <h3>The Faces of History.</h3>
+
+                        <p>
+                            Meet the extraordinary individuals
+                            whose legacies shaped our world.
+                        </p>
+
+                        <span class="idx-card-link">
+                            Meet the Legends ↗
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+
 </html>
+
