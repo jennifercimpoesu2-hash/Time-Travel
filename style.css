@@ -5,41 +5,31 @@
     text-decoration: none !important;
 }
 
-/* Header Homepage */
-header{
-    width: 100%;
-    display: flex;
-    padding: 28px 1%;
-    justify-content: space-between;
-    align-items: center;
-    height: 7rem;
-    font-family: 'Bodoni Moda', serif;
-}
-.backgroundHeader{
-    background-color: #4d4d4d;
-}
-ul{
-     display: flex;
-}
-ul a{
-    color: #fff;
-    font-size: 1rem;
-    font-weight: 400;
-    margin: 20px;
-    margin-top: 50px;
-    transition: all .5s ease;
-}
-.logo{
-    color: #fff;
-    font-weight: 800;
-    font-size: 3.5rem;
-    transition: all .5s ease;
+/* Footer */
+
+.ab-footer {
+    background: #171816;
+    text-align: center;
+    padding: 40px 6%;
+    border-top: 1px solid #655c49;
 }
 
-/* Animations */
-ul a:hover, .logo:hover{
-    transform: translateY(-5px);
-    color: hsl(35, 77%, 62%);
+.ab-footer p {
+    font-family: "Bodoni Moda", serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: #e5dccb;
+    margin-bottom: 12px;
+}
+
+.ab-footer p span {
+    color: #c5b28d;
+}
+
+.ab-footer small {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    color: #bdb5a7;
 }
 
 .tt-nav {
