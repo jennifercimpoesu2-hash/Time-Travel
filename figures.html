@@ -23,6 +23,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="figures.css">
     
   </head>
   <body>
@@ -68,6 +69,77 @@
 
 </nav>
   
-    <script src="script.js"></script>
+    <main class="fg-page">
+<section class="fg-hero"><span class="fg-label">THE DIGITAL MUSEUM / HISTORICAL FIGURES</span><h1>People who shaped <em>history.</em></h1><p>Discover the lives, ideas and legacies of remarkable people across the centuries.</p><a class="fg-button" href="#fg-gallery">Explore the figures &darr;</a></section>
+<section class="fg-feature" id="jesus">
+<div class="fg-portrait"><img src="images/jesus.jpeg" alt="Traditional artistic depiction of Jesus Christ"></div>
+<div><span class="fg-label">01 / A LIFE THAT CHANGED HISTORY</span><h2>Jesus <em>Christ.</em></h2><p class="fg-dates">c. 6–4 BC – AD 30–33</p><p>Jesus of Nazareth is the central figure of Christianity. His teachings on love, forgiveness, mercy and faith have influenced people and societies across the world.</p><p>He taught in Galilee and Judea and was crucified in Jerusalem under Pontius Pilate. Christians believe that he is the Son of God and that he rose from the dead.</p><a class="fg-button" href="timeline.html#timeline">Explore the timeline &rarr;</a></div>
+</section>
+<section class="fg-gallery" id="fg-gallery"><span class="fg-label">02 / THE PEOPLE BEHIND THE ERAS</span><h2>Discover their <em>legacy.</em></h2><p>Choose an era to explore its historical figures.</p><div class="fg-filters">
+<button class="fg-filter active" data-era="all" aria-pressed="true">All eras</button>
+<button class="fg-filter" data-era="egypt" aria-pressed="false">Ancient Egypt</button>
+<button class="fg-filter" data-era="rome" aria-pressed="false">Ancient Rome</button>
+<button class="fg-filter" data-era="medieval" aria-pressed="false">Middle Ages</button>
+<button class="fg-filter" data-era="renaissance" aria-pressed="false">Renaissance</button>
+</div><div class="fg-grid">
+<article class="fg-card" data-era="egypt"><img src="images/hatshepsut.jpeg" alt="Historical depiction of Hatshepsut" loading="lazy"><div class="fg-card-body"><span class="fg-label">c. 1507–1458 BC</span><h3>Hatshepsut</h3><p>Pharaoh of Egypt</p><details><summary>Discover more</summary><p>One of Egypt’s most successful female pharaohs, remembered for trade expeditions and monumental building projects.</p></details></div></article>
+<article class="fg-card" data-era="egypt"><img src="images/tutankhamun.jpeg" alt="Historical depiction of Tutankhamun" loading="lazy"><div class="fg-card-body"><span class="fg-label">c. 1341–1323 BC</span><h3>Tutankhamun</h3><p>The boy king</p><details><summary>Discover more</summary><p>His remarkably preserved tomb, discovered in 1922, revealed extraordinary details about Egyptian royal burial practices.</p></details></div></article>
+<article class="fg-card" data-era="egypt"><img src="images/cleopatra.jpeg" alt="Historical depiction of Cleopatra VII" loading="lazy"><div class="fg-card-body"><span class="fg-label">69–30 BC</span><h3>Cleopatra VII</h3><p>Last ruler of Ptolemaic Egypt</p><details><summary>Discover more</summary><p>A ruler and diplomat whose alliances with Julius Caesar and Mark Antony shaped the final years of independent Ptolemaic Egypt.</p></details></div></article>
+<article class="fg-card" data-era="rome"><img src="images/caesar.jpeg" alt="Historical depiction of Julius Caesar" loading="lazy"><div class="fg-card-body"><span class="fg-label">100–44 BC</span><h3>Julius Caesar</h3><p>Roman general and statesman</p><details><summary>Discover more</summary><p>His military campaigns and political reforms transformed the Roman Republic. His assassination helped precipitate its end.</p></details></div></article>
+<article class="fg-card" data-era="rome"><img src="images/augustus.jpeg" alt="Historical depiction of Augustus" loading="lazy"><div class="fg-card-body"><span class="fg-label">63 BC–14 AD</span><h3>Augustus</h3><p>First Roman emperor</p><details><summary>Discover more</summary><p>He established the Roman imperial system and began a long period of relative stability known as the Pax Romana.</p></details></div></article>
+<article class="fg-card" data-era="medieval"><img src="images/charlemagne.jpeg" alt="Historical depiction of Charlemagne" loading="lazy"><div class="fg-card-body"><span class="fg-label">c. 742–814 AD</span><h3>Charlemagne</h3><p>Emperor of the West</p><details><summary>Discover more</summary><p>He united much of western Europe and encouraged education and religious reform.</p></details></div></article>
+<article class="fg-card" data-era="medieval"><img src="images/joan-of-arc.jpeg" alt="Historical depiction of Joan of Arc" loading="lazy"><div class="fg-card-body"><span class="fg-label">c. 1412–1431</span><h3>Joan of Arc</h3><p>French military figure</p><details><summary>Discover more</summary><p>She helped rally French forces during the Hundred Years’ War and became an enduring symbol of France.</p></details></div></article>
+<article class="fg-card" data-era="renaissance"><img src="images/leonardo.jpeg" alt="Historical depiction of Leonardo da Vinci" loading="lazy"><div class="fg-card-body"><span class="fg-label">1452–1519</span><h3>Leonardo da Vinci</h3><p>Artist and inventor</p><details><summary>Discover more</summary><p>His paintings, anatomical studies and engineering notebooks embody the curiosity of the Renaissance.</p></details></div></article>
+<article class="fg-card" data-era="renaissance"><img src="images/michelangelo.jpeg" alt="Historical depiction of Michelangelo" loading="lazy"><div class="fg-card-body"><span class="fg-label">1475–1564</span><h3>Michelangelo</h3><p>Sculptor and painter</p><details><summary>Discover more</summary><p>His David and Sistine Chapel ceiling are among the most celebrated works of Renaissance art.</p></details></div></article>
+<article class="fg-card" data-era="renaissance"><img src="images/galileo.jpeg" alt="Historical depiction of Galileo Galilei" loading="lazy"><div class="fg-card-body"><span class="fg-label">1564–1642</span><h3>Galileo Galilei</h3><p>Astronomer and physicist</p><details><summary>Discover more</summary><p>His telescopic observations and studies of motion helped transform scientific understanding.</p></details></div></article>
+</div></section>
+<!-- Interactive historical facts -->
+<section class="fg-facts" id="fg-facts">
+    <span class="fg-label">03 / BEYOND THE BIOGRAPHY</span>
+    <h2>History you <em>never knew.</em></h2>
+    <p>Discover fascinating facts about the extraordinary individuals who shaped our world.</p>
+    <div class="fg-facts-panel">
+        <div class="fg-facts-portrait">
+            <img id="fg-fact-image" src="images/jesus.jpeg" alt="Artistic depiction of Jesus Christ">
+        </div>
+        <div class="fg-facts-content">
+            <label for="fg-fact-person" class="fg-label">CHOOSE A HISTORICAL FIGURE</label>
+            <select id="fg-fact-person">
+                <option value="0">Jesus Christ</option>
+                <option value="1">Hatshepsut</option>
+                <option value="2">Tutankhamun</option>
+                <option value="3">Cleopatra VII</option>
+                <option value="4">Julius Caesar</option>
+                <option value="5">Augustus</option>
+                <option value="6">Charlemagne</option>
+                <option value="7">Joan of Arc</option>
+                <option value="8">Leonardo da Vinci</option>
+                <option value="9">Michelangelo</option>
+                <option value="10">Galileo Galilei</option>
+            </select>
+            <div class="fg-fact-meta">
+                <span class="fg-label">DID YOU KNOW?</span>
+                <span id="fg-fact-counter">FACT 01 / 04</span>
+            </div>
+            <div aria-live="polite" aria-atomic="true">
+                <h3 id="fg-fact-name">Jesus Christ</h3>
+                <p id="fg-fact-text">According to the Gospel of Mark, Jesus was a craftsman.</p>
+            </div>
+            <div class="fg-fact-progress" aria-label="Choose a fact">
+                <button type="button" data-fact="0" aria-label="Fact 1" aria-pressed="true" class="active"></button>
+                <button type="button" data-fact="1" aria-label="Fact 2" aria-pressed="false"></button>
+                <button type="button" data-fact="2" aria-label="Fact 3" aria-pressed="false"></button>
+                <button type="button" data-fact="3" aria-label="Fact 4" aria-pressed="false"></button>
+            </div>
+            <div class="fg-fact-controls">
+                <button type="button" id="fg-fact-prev">&larr; Previous fact</button>
+                <button type="button" id="fg-fact-next">Next fact &rarr;</button>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="fg-footer">TIME<span>TRAVEL.</span> / Explore the past.</footer></main>
+<script src="script.js"></script>
+    <script src="figures.js"></script>
   </body>
 </html>

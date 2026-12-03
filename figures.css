@@ -1,0 +1,56 @@
+/* Historical Figures */
+.fg-page { background: #171816; color: #e5dccb; font-family: Inter, sans-serif; }
+.fg-page h1, .fg-page h2, .fg-page h3 { font-family: 'Bodoni Moda', serif; font-weight: 400; }
+.fg-page em { color: #c5b28d; }
+.fg-label { color: #c5b28d; font-size: 12px; letter-spacing: 3px; }
+.fg-hero { min-height: 75vh; padding: 100px 8%; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(135deg,#171816,#393126); }
+.fg-hero h1 { font-size: clamp(48px,8vw,110px); max-width: 950px; margin: 25px auto; }
+.fg-page p { line-height: 1.8; }
+.fg-button { display: inline-block; border: 1px solid #c5b28d; color: #c5b28d; padding: 14px 25px; text-decoration: none; margin-top: 20px; }
+.fg-button:hover { background: #c5b28d; color: #171816; }
+.fg-feature { background: #e5dccb; color: #171816; padding: 85px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 65px; align-items: center; scroll-margin-top: 90px; }
+.fg-feature .fg-label, .fg-feature em, .fg-feature .fg-dates, .fg-feature .fg-button { color: #806b49; }
+.fg-feature .fg-button { border-color: #806b49; }
+.fg-portrait img { width: 100%; height: 480px; object-fit: cover; object-position: center 30%; }
+.fg-page h2 { font-size: clamp(40px,6vw,78px); margin: 20px 0; }
+.fg-gallery { padding: 90px 8%; text-align: center; }
+.fg-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 35px 0 50px; }
+.fg-filter { background: transparent; color: #c5b28d; border: 1px solid #806b49; padding: 12px 20px; }
+.fg-filter:hover, .fg-filter.active { background: #c5b28d; color: #171816; }
+.fg-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 25px; align-items: start; }
+.fg-card { border: 1px solid #655943; background: #22231f; text-align: left; }
+.fg-card[hidden] { display: none; }
+.fg-card img { width: 100%; height: 300px; object-fit: cover; object-position: center 25%; display: block; }
+.fg-card-body { padding: 25px; }
+.fg-card h3 { font-size: 32px; margin: 12px 0; }
+.fg-card p { color: #d0c9bd; font-size: 14px; }
+.fg-card details { border-top: 1px solid #655943; padding-top: 15px; }
+.fg-card summary { color: #c5b28d; cursor: pointer; }
+.fg-card details p { margin-top: 15px; }
+.fg-footer { text-align: center; padding: 35px; border-top: 1px solid #655943; }
+.fg-footer span { color: #c5b28d; }
+@media (max-width: 900px) { .fg-grid { grid-template-columns: repeat(2,1fr); } .fg-feature { gap: 30px; } }
+@media (max-width: 600px) { .fg-grid, .fg-feature { grid-template-columns: 1fr; } .fg-portrait img { height: 340px; } .fg-feature,.fg-gallery { padding: 60px 6%; } }
+
+
+/* Beyond the biography */
+.fg-facts { padding: 90px 8%; background: #171816; border-top: 1px solid #655943; }
+.fg-facts-panel { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #806b49; background: #22231f; margin-top: 35px; }
+.fg-facts-portrait { background: #111210; display: flex; align-items: center; justify-content: center; }
+.fg-facts-portrait img { display: block; width: 100%; height: 440px; object-fit: contain; }
+.fg-facts-content { padding: 40px; min-width: 0; }
+.fg-facts-content select { display: block; width: 100%; margin: 12px 0 30px; padding: 12px; background: #171816; color: #e5dccb; border: 1px solid #806b49; font: inherit; }
+.fg-fact-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+#fg-fact-counter { color: #c5b28d; font-size: 12px; }
+#fg-fact-name { font-size: 38px; margin: 20px 0 12px; }
+#fg-fact-text { font-size: 19px; min-height: 100px; }
+.fg-fact-progress { display: flex; gap: 8px; margin: 20px 0; }
+.fg-fact-progress button { flex: 1; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.fg-fact-progress button::after { content: ''; display: block; height: 4px; background: #56564e; }
+.fg-fact-progress button.active::after { background: #c5b28d; }
+.fg-fact-controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.fg-fact-controls button { background: transparent; color: #c5b28d; border: 1px solid #806b49; padding: 12px 16px; cursor: pointer; }
+.fg-fact-controls button:hover { background: #c5b28d; color: #171816; }
+.fg-facts button:focus-visible, .fg-facts select:focus-visible { outline: 2px solid #e5dccb; outline-offset: 3px; }
+@media (max-width: 800px) { .fg-facts-panel { grid-template-columns: 1fr; } .fg-facts-portrait img { height: 340px; } .fg-facts-content { padding: 25px; } }
+@media (max-width: 600px) { .fg-facts { padding: 60px 6%; } #fg-fact-name { font-size: 30px; } }
