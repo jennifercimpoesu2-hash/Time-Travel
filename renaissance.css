@@ -308,3 +308,408 @@ body {
         height: 350px;
     }
 }
+
+/* Interactive painting explorer */
+
+.ren-explorer {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+}
+
+.ren-explorer h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(36px, 5vw, 70px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.ren-explorer h2 em {
+    color: #806b49;
+}
+
+.ren-explorer-description {
+    max-width: 650px;
+    color: #49463e;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+.ren-explorer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Painting and interactive points */
+
+.ren-painting {
+    position: relative;
+}
+
+.ren-painting img {
+    width: 100%;
+    display: block;
+}
+
+.ren-hotspot {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #e5dccb;
+    background: #171816;
+    color: #e5dccb;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 0 6px rgba(229, 220, 203, 0.25);
+}
+
+.ren-hotspot:hover,
+.ren-hotspot.active {
+    background: #c5b28d;
+    color: #171816;
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+.ren-hotspot:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Information panel */
+
+.ren-explorer-info {
+    border-left: 1px solid #b4a387;
+    padding: 30px;
+}
+
+#ren-point-number {
+    color: #806b49;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+#ren-point-title {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+#ren-point-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #49463e;
+}
+
+.ren-explorer-hint {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #b4a387;
+    color: #806b49;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.ren-painting-credit {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #655d50;
+}
+
+/* Responsive painting explorer */
+
+@media (max-width: 768px) {
+    .ren-explorer {
+        padding: 60px 6%;
+    }
+
+    .ren-explorer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ren-explorer-info {
+        border-left: none;
+        border-top: 1px solid #b4a387;
+        padding: 25px 0;
+    }
+
+    .ren-hotspot {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+}
+
+/* Science and inventions section */
+
+.ren-inventions {
+    background: #171816;
+    color: #e5dccb;
+    padding: 100px 8%;
+}
+
+.ren-inventions h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(36px, 5vw, 70px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.ren-inventions h2 em {
+    color: #c5b28d;
+}
+
+.ren-inventions-description {
+    max-width: 650px;
+    color: #b8b0a3;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+/* Interactive navigation tabs */
+
+.ren-invention-tabs {
+    display: flex;
+    border-bottom: 1px solid #524b40;
+    margin-bottom: 50px;
+}
+
+.ren-invention-tab {
+    flex: 1;
+    padding: 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #b8b0a3;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ren-invention-tab:hover {
+    color: #e5dccb;
+    background: rgba(197, 178, 141, 0.05);
+}
+
+.ren-invention-tab.active {
+    color: #c5b28d;
+    border-bottom: 2px solid #c5b28d;
+}
+
+.ren-invention-tab:focus-visible {
+    outline: 2px solid #c5b28d;
+    outline-offset: 3px;
+}
+
+/* Exhibition layout */
+
+.ren-invention-display {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.ren-invention-image {
+    background: #242520;
+    padding: 20px;
+    border: 1px solid #524b40;
+}
+
+.ren-invention-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Historical information */
+
+#ren-invention-date {
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+#ren-invention-title {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+#ren-invention-creator {
+    color: #c5b28d;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+#ren-invention-description {
+    color: #b8b0a3;
+    line-height: 1.9;
+}
+
+/* Historical significance */
+
+.ren-invention-impact {
+    margin-top: 35px;
+    padding: 25px;
+    border-left: 2px solid #c5b28d;
+    background: rgba(197, 178, 141, 0.05);
+}
+
+.ren-invention-impact span {
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.ren-invention-impact p {
+    color: #b8b0a3;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .ren-inventions {
+        padding: 60px 6%;
+    }
+
+    .ren-invention-display {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .ren-invention-tab {
+        padding: 15px 8px;
+        font-size: 12px;
+    }
+
+    .ren-invention-image img {
+        height: 300px;
+    }
+}
+
+/* Renaissance legacy section */
+
+.ren-legacy {
+    background: #e5dccb;
+    color: #171816;
+    padding: 120px 8%;
+    text-align: center;
+}
+
+.ren-legacy .ren-section-label {
+    color: #806b49;
+}
+
+.ren-legacy h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(36px, 5vw, 70px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 30px 0;
+}
+
+.ren-legacy h2 em {
+    color: #806b49;
+}
+
+.ren-legacy-description {
+    max-width: 700px;
+    margin: 0 auto 70px;
+    color: #49463e;
+    line-height: 1.9;
+}
+
+/* Legacy columns */
+
+.ren-legacy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    border-top: 1px solid #b4a387;
+    border-bottom: 1px solid #b4a387;
+    padding: 50px 0;
+    text-align: left;
+}
+
+.ren-legacy-item {
+    padding: 15px;
+}
+
+.ren-legacy-item span {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 55px;
+    color: #806b49;
+}
+
+.ren-legacy-item h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.ren-legacy-item p {
+    color: #49463e;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Return to homepage button */
+
+.ren-legacy-button {
+    display: inline-block;
+    margin-top: 60px;
+    padding: 18px 35px;
+    border: 1px solid #806b49;
+    color: #806b49;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.ren-legacy-button:hover {
+    background: #171816;
+    color: #e5dccb;
+    border-color: #171816;
+}
+
+.ren-legacy-button:focus-visible {
+    outline: 2px solid #171816;
+    outline-offset: 4px;
+}
+
+/* Responsive legacy section */
+
+@media (max-width: 768px) {
+
+    .ren-legacy {
+        padding: 70px 6%;
+    }
+
+    .ren-legacy-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ren-legacy-item {
+        text-align: center;
+    }
+
+    .ren-legacy-description {
+        margin-bottom: 40px;
+    }
+}
