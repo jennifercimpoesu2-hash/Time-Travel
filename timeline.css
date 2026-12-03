@@ -913,3 +913,6 @@ body {
 .tl-card img[src="images/mona-lisa.jpg"] {
     object-position: center 20%;
 }
+/* Early Christianity */
+.tl-christian .tl-era { letter-spacing: 2px; }
+.tl-christian .tl-date { font-size: clamp(26px, 3.5vw, 48px); }

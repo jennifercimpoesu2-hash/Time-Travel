@@ -24,7 +24,8 @@ filters.forEach(function(filter) {
         events.forEach(function(event) {
 
             if (selectedEra === "all" ||
-                event.dataset.era === selectedEra) {
+                event.dataset.era === selectedEra ||
+                event.dataset.topic === selectedEra) {
 
                 event.hidden = false;
 
