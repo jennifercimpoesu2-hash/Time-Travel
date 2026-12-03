@@ -312,3 +312,137 @@ body {
         height: 350px;
     }
 }
+
+/* Mummification process */
+.egy-mummification {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+}
+.egy-mummification h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+.egy-mummification h2 em { color: #806b49; }
+.egy-mummy-intro {
+    max-width: 650px;
+    line-height: 1.8;
+    color: #49463e;
+    margin-bottom: 40px;
+}
+.egy-mummy-panel {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #f4efe5;
+    border: 1px solid #b4a387;
+    padding: 30px;
+}
+.egy-mummy-picture img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.egy-mummy-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin: 30px 0;
+}
+.egy-mummy-step {
+    background: transparent;
+    color: #49463e;
+    border: none;
+    border-bottom: 2px solid #b4a387;
+    padding: 12px 4px;
+    font-size: 24px;
+    cursor: pointer;
+}
+.egy-mummy-step span {
+    display: block;
+    font-size: 12px;
+    margin-top: 8px;
+}
+.egy-mummy-step.active, .egy-mummy-step:hover {
+    background: #806b49;
+    color: #fff;
+    border-color: #806b49;
+}
+.egy-mummy-detail h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+.egy-mummy-detail p {
+    color: #49463e;
+    line-height: 1.8;
+    min-height: 60px;
+}
+.egy-mummy-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+.egy-mummy-controls button {
+    background: transparent;
+    border: 1px solid #806b49;
+    color: #806b49;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+.egy-mummy-controls button:hover:not(:disabled) {
+    background: #806b49;
+    color: white;
+}
+.egy-mummy-controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+.egy-mummy-panel button:focus-visible {
+    outline: 2px solid #171816;
+    outline-offset: 3px;
+}
+@media (max-width: 768px) {
+    .egy-mummification { padding: 60px 6%; }
+    .egy-mummy-panel { padding: 16px; }
+    .egy-mummy-step span { display: none; }
+    .egy-mummy-controls button { padding: 10px 16px; }
+}
+
+/* Myths and reality */
+.egy-myths {
+    background: #171816;
+    color: #e5dccb;
+    padding: 100px 8%;
+}
+.egy-myths .egy-section-label { color: #c5b28d; }
+.egy-myths h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 500;
+    margin: 25px 0;
+}
+.egy-myths h2 em { color: #c5b28d; }
+.egy-myth-intro { max-width: 700px; color: #bdb8ae; line-height: 1.8; margin-bottom: 40px; }
+.egy-myth-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; align-items: start; }
+.egy-myth-card { border: 1px solid #655943; background: #20211e; overflow: hidden; }
+.egy-myth-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #292923; }
+.egy-myth-content { padding: 25px; }
+.egy-myth-number { color: #c5b28d; font-size: 12px; letter-spacing: 3px; }
+.egy-myth-content h3 { font-family: 'Bodoni Moda', serif; font-size: 32px; margin: 15px 0; }
+.egy-myth-content p { color: #bdb8ae; line-height: 1.8; }
+.egy-myth-answer { border-top: 1px solid #655943; padding-top: 18px; margin-top: 20px; }
+.egy-myth-answer[hidden] { display: none; }
+.egy-myth-answer strong { display: block; font-size: 12px; letter-spacing: 2px; margin-bottom: 10px; }
+.egy-myth-false { color: #df9980; }
+.egy-myth-real { color: #b9cc9d; }
+.egy-myth-button { width: 100%; background: transparent; color: #c5b28d; border: 1px solid #806b49; padding: 12px; margin-top: 15px; cursor: pointer; }
+.egy-myth-button:hover { background: #806b49; color: #fff; }
+.egy-myth-button:focus-visible { outline: 2px solid #c5b28d; outline-offset: 3px; }
+@media (max-width: 768px) {
+    .egy-myths { padding: 60px 6%; }
+    .egy-myth-grid { grid-template-columns: 1fr; }
+}
