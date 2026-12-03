@@ -95,6 +95,9 @@
     animation: idxEnter 1s both;
 }
 
+.idx-statue{
+    width: 100% !important;
+}
 .idx-main .idx-stage .idx-statue {
     display: block;
     position: absolute;

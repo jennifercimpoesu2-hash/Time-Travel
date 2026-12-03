@@ -33,22 +33,46 @@
   </head>
   <body>
       
-      <header class="backgroundHeader">
-            <a class="logo" href="index.html">TimeTravel.</a>
+      <!-- Shared navigation bar -->
+<nav class="tt-nav" aria-label="Main navigation">
 
-            <ul>
-                <a href="index.html">Home</a>
-                <a href="historical.html">Historical Periods</a>
-                <a href="egypt.html">Egypt</a>
-                <a href="rome.html">Rome</a>
-                <a href="ages.html">Middle Ages</a>
-                <a href="renaissance.html">Renaissance</a>
-                <a href="timeline.html">Timeline</a>
-                <a href="map.html">Map</a>
-                <a href="figures.html">Historical Figures</a>
-                <a href="aboutus.html">About Us</a>
-            </ul>
-        </header>
+    <a href="index.html" class="tt-logo">
+        TIME<span>TRAVEL.</span>
+    </a>
+
+    <button class="tt-menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="tt-nav-links">
+        &#9776;
+    </button>
+
+    <ul class="tt-nav-links" id="tt-nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="historical.html">Historical Periods</a></li>
+
+        <li><a href="egypt.html">Ancient Egypt</a></li>
+
+        <li><a href="rome.html">Ancient Rome</a></li>
+
+        <li><a href="ages.html">Middle Ages</a></li>
+
+        <li><a href="renaissance.html">Renaissance</a></li>
+
+        <li><a href="timeline.html">Timeline</a></li>
+
+        <li><a href="map.html" class="active"
+               aria-current="page">Historical Map</a></li>
+
+        <li><a href="figures.html">Historical Figures</a></li>
+
+        <li><a href="aboutus.html">About Us</a></li>
+
+    </ul>
+
+</nav>
 
         <main>
 
