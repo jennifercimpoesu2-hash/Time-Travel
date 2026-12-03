@@ -31,3 +31,26 @@
 .fg-footer span { color: #c5b28d; }
 @media (max-width: 900px) { .fg-grid { grid-template-columns: repeat(2,1fr); } .fg-feature { gap: 30px; } }
 @media (max-width: 600px) { .fg-grid, .fg-feature { grid-template-columns: 1fr; } .fg-portrait img { height: 340px; } .fg-feature,.fg-gallery { padding: 60px 6%; } }
+
+
+/* Beyond the biography */
+.fg-facts { padding: 90px 8%; background: #171816; border-top: 1px solid #655943; }
+.fg-facts-panel { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #806b49; background: #22231f; margin-top: 35px; }
+.fg-facts-portrait { background: #111210; display: flex; align-items: center; justify-content: center; }
+.fg-facts-portrait img { display: block; width: 100%; height: 440px; object-fit: contain; }
+.fg-facts-content { padding: 40px; min-width: 0; }
+.fg-facts-content select { display: block; width: 100%; margin: 12px 0 30px; padding: 12px; background: #171816; color: #e5dccb; border: 1px solid #806b49; font: inherit; }
+.fg-fact-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+#fg-fact-counter { color: #c5b28d; font-size: 12px; }
+#fg-fact-name { font-size: 38px; margin: 20px 0 12px; }
+#fg-fact-text { font-size: 19px; min-height: 100px; }
+.fg-fact-progress { display: flex; gap: 8px; margin: 20px 0; }
+.fg-fact-progress button { flex: 1; height: 28px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.fg-fact-progress button::after { content: ''; display: block; height: 4px; background: #56564e; }
+.fg-fact-progress button.active::after { background: #c5b28d; }
+.fg-fact-controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.fg-fact-controls button { background: transparent; color: #c5b28d; border: 1px solid #806b49; padding: 12px 16px; cursor: pointer; }
+.fg-fact-controls button:hover { background: #c5b28d; color: #171816; }
+.fg-facts button:focus-visible, .fg-facts select:focus-visible { outline: 2px solid #e5dccb; outline-offset: 3px; }
+@media (max-width: 800px) { .fg-facts-panel { grid-template-columns: 1fr; } .fg-facts-portrait img { height: 340px; } .fg-facts-content { padding: 25px; } }
+@media (max-width: 600px) { .fg-facts { padding: 60px 6%; } #fg-fact-name { font-size: 30px; } }
