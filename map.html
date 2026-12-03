@@ -82,10 +82,6 @@
 
         <div class="mp-hero-content">
 
-            <span class="mp-label">
-                THE DIGITAL MUSEUM / 03
-            </span>
-
             <h1>History knows<br>no <em>borders.</em></h1>
 
             <p>
@@ -117,9 +113,148 @@
             and the geographical origins of history.
         </p>
 
+        <div class="mp-instruction">
+            <span class="mp-pulse"></span>
+             Select a landmark to begin exploring
+        </div>
+
+        <div class="mp-filters">
+
+    <button class="mp-filter active"
+            data-era="all" aria-pressed="true">
+        All locations
+    </button>
+
+    <button class="mp-filter"
+            data-era="egypt" aria-pressed="false">
+        Ancient Egypt
+    </button>
+
+    <button class="mp-filter"
+            data-era="rome" aria-pressed="false">
+        Ancient Rome
+    </button>
+
+    <button class="mp-filter"
+            data-era="medieval" aria-pressed="false">
+        Middle Ages
+    </button>
+
+    <button class="mp-filter"
+            data-era="renaissance" aria-pressed="false">
+        Renaissance
+    </button>
+
+</div>
+
+<p id="mp-location-count" aria-live="polite">
+    Showing 12 historical landmarks
+</p>
+
+
         <div id="historical-map"></div>
 
+<!-- Interactive Landmark Information -->
+
+<article class="mp-location-panel" id="mp-location-panel">
+
+    <div class="mp-location-image">
+
+        <img id="mp-location-image"
+             src="images/pyramid.jpg"
+             alt="Great Pyramid of Giza">
+
+    </div>
+
+    <div class="mp-location-content">
+
+        <span class="mp-label" id="mp-location-era">
+            ANCIENT EGYPT / C. 2560 BC
+        </span>
+
+        <h3 id="mp-location-name">
+            Great Pyramid of Giza
+        </h3>
+
+        <span id="mp-location-place">
+            Giza, Egypt
+        </span>
+
+        <p id="mp-location-description">
+            The last surviving wonder of the ancient
+            world, built as a monumental tomb for
+            Pharaoh Khufu.
+        </p>
+
+        <a id="mp-location-link"
+           href="egypt.html"
+           class="mp-button">
+            Explore this era &rarr;
+        </a>
+
+    </div>
+
+</article>
+
+
     </section>
+
+
+<!-- Historical Geography Challenge -->
+
+<div class="mp-challenge">
+
+    <div class="mp-challenge-intro">
+
+        <span class="mp-label">
+            THE EXPLORER'S CHALLENGE
+        </span>
+
+        <h2>How well do you know the <em>world?</em></h2>
+
+        <p>
+            Five questions. Twelve landmarks.
+            One journey through history.
+        </p>
+
+        <button id="mp-start-quiz" class="mp-button">
+            Begin the challenge &rarr;
+        </button>
+
+    </div>
+
+    <div id="mp-quiz" hidden>
+
+        <div class="mp-quiz-status">
+
+            <span id="mp-question-number">
+                QUESTION 01 / 05
+            </span>
+
+            <span id="mp-score">
+                Score: 0/5
+            </span>
+
+        </div>
+
+        <div class="mp-quiz-progress">
+            <div id="mp-progress-bar"></div>
+        </div>
+
+        <h3 id="mp-question"></h3>
+
+        <p id="mp-feedback" aria-live="polite">
+            Select your answer on the map.
+        </p>
+
+        <button id="mp-next-question"
+                class="mp-button" hidden>
+            Next question &rarr;
+        </button>
+
+    </div>
+
+</div>
 
 </main>
   
