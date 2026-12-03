@@ -495,6 +495,195 @@
     </p>
 
 </section>
+<!-- Gladiator Arena Explorer -->
+
+<section class="rome-gladiator-section">
+
+    <span class="rome-label">
+        05 / INSIDE THE ARENA
+    </span>
+
+    <h2>
+        Warriors of the <em>Roman arena.</em>
+    </h2>
+
+    <p class="rome-gladiator-introduction">
+        Discover the gladiators who fought before
+        thousands of spectators in Ancient Rome.
+        Explore their equipment, armour and
+        distinctive fighting styles.
+    </p>
+
+
+    <!-- Gladiator selection -->
+
+    <div class="rome-gladiator-buttons">
+
+        <button type="button"
+                class="rome-gladiator-button rome-gladiator-active"
+                data-rome-gladiator="0"
+                aria-pressed="true">
+
+            Murmillo
+
+        </button>
+
+        <button type="button"
+                class="rome-gladiator-button"
+                data-rome-gladiator="1"
+                aria-pressed="false">
+
+            Retiarius
+
+        </button>
+
+        <button type="button"
+                class="rome-gladiator-button"
+                data-rome-gladiator="2"
+                aria-pressed="false">
+
+            Secutor
+
+        </button>
+
+        <button type="button"
+                class="rome-gladiator-button"
+                data-rome-gladiator="3"
+                aria-pressed="false">
+
+            Thraex
+
+        </button>
+
+    </div>
+
+
+    <!-- Selected gladiator -->
+
+    <div class="rome-gladiator-display">
+
+        <figure class="rome-gladiator-image">
+
+            <img id="rome-gladiator-image"
+                 src="images/gladiator1.png"
+                 alt="Historical reconstruction of a Murmillo gladiator">
+
+            <figcaption id="rome-gladiator-caption">
+
+                Historical reconstruction of a Murmillo gladiator
+
+            </figcaption>
+
+        </figure>
+
+
+        <div class="rome-gladiator-information"
+             aria-live="polite">
+
+            <span id="rome-gladiator-category"
+                  class="rome-label">
+
+                THE HEAVY FIGHTER
+
+            </span>
+
+            <h3 id="rome-gladiator-name">
+                Murmillo
+            </h3>
+
+            <p id="rome-gladiator-description">
+
+                The Murmillo was a heavily equipped
+                gladiator recognised by his distinctive
+                crested helmet and large rectangular shield.
+
+            </p>
+
+
+            <!-- Equipment -->
+
+            <div class="rome-gladiator-detail">
+
+                <span>Equipment</span>
+
+                <p id="rome-gladiator-equipment">
+                    Gladius and large rectangular shield
+                </p>
+
+            </div>
+
+
+            <!-- Armour -->
+
+            <div class="rome-gladiator-detail">
+
+                <span>Armour</span>
+
+                <p id="rome-gladiator-armour">
+                    Heavy helmet and arm protection
+                </p>
+
+            </div>
+
+
+            <!-- Fighting style -->
+
+            <div class="rome-gladiator-detail">
+
+                <span>Fighting style</span>
+
+                <p id="rome-gladiator-style">
+                    Close-range combat
+                </p>
+
+            </div>
+
+
+            <!-- Historical fact -->
+
+            <div class="rome-gladiator-fact">
+
+                <span>DID YOU KNOW?</span>
+
+                <p id="rome-gladiator-fact">
+
+                    The Murmillo was frequently paired
+                    against the Thraex or Hoplomachus.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Previous and next navigation -->
+
+    <div class="rome-gladiator-navigation">
+
+        <button type="button"
+                id="rome-previous-gladiator">
+
+            ← Previous
+
+        </button>
+
+        <span id="rome-gladiator-counter">
+            01 / 04
+        </span>
+
+        <button type="button"
+                id="rome-next-gladiator">
+
+            Next →
+
+        </button>
+
+    </div>
+
+</section>
 
     <script src="rome.js"></script>
 </body>

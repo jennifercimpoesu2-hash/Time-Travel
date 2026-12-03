@@ -360,6 +360,151 @@
             </div>
 
         </section>
+<!-- Medieval Medicine Explorer -->
+
+<section class="med-medicine-section">
+
+    <span class="med-label">04 / THE HISTORY OF HEALING</span>
+
+    <h2>Medicine in an <em>age of uncertainty.</em></h2>
+
+    <p class="med-interactive-intro">
+        Discover how medieval physicians understood illness
+        and attempted to treat diseases.
+    </p>
+
+    <div class="med-medicine-buttons">
+        <button class="med-medicine-button med-medicine-active" data-med-medicine="0">Herbal Remedies</button>
+        <button class="med-medicine-button" data-med-medicine="1">Bloodletting</button>
+        <button class="med-medicine-button" data-med-medicine="2">Medieval Surgery</button>
+        <button class="med-medicine-button" data-med-medicine="3">The Black Death</button>
+    </div>
+
+    <div class="med-medicine-display">
+
+        <div class="med-medicine-information">
+
+            <span class="med-label" id="med-medicine-category"></span>
+
+            <h3 id="med-medicine-name"></h3>
+
+            <p id="med-medicine-description"></p>
+
+            <div class="med-interactive-detail">
+                <span>Medieval Belief</span>
+                <p id="med-medicine-belief"></p>
+            </div>
+
+            <div class="med-interactive-detail">
+                <span>Modern Understanding</span>
+                <p id="med-medicine-modern"></p>
+            </div>
+
+            <div class="med-interactive-fact">
+                <span>DID YOU KNOW?</span>
+                <p id="med-medicine-fact"></p>
+            </div>
+
+        </div>
+
+        <figure class="med-interactive-image">
+            <img id="med-medicine-image" src="images/med1.png" alt="Medieval herbal remedies">
+            <figcaption id="med-medicine-caption">
+                Herbal medicine in medieval Europe
+            </figcaption>
+        </figure>
+
+    </div>
+
+</section>
+
+<!-- Medieval Social Hierarchy -->
+
+<section class="med-society-section">
+
+    <span class="med-label">05 / THE STRUCTURE OF SOCIETY</span>
+
+    <h2>A world divided by <em>social class.</em></h2>
+
+    <p class="med-interactive-intro">
+        Explore how wealth, power and social position influenced
+        everyday life in medieval Europe.
+    </p>
+
+    <div class="med-society-layout">
+
+        <div class="med-society-pyramid">
+
+            <button class="med-society-level med-society-active"
+                    data-med-society="0" style="--level-width: 32%;">
+                Monarch
+            </button>
+
+            <button class="med-society-level"
+                    data-med-society="1" style="--level-width: 49%;">
+                Nobility
+            </button>
+
+            <button class="med-society-level"
+                    data-med-society="2" style="--level-width: 66%;">
+                Clergy
+            </button>
+
+            <button class="med-society-level"
+                    data-med-society="3" style="--level-width: 83%;">
+                Knights
+            </button>
+
+            <button class="med-society-level"
+                    data-med-society="4" style="--level-width: 100%;">
+                Peasants
+            </button>
+
+            <p class="med-pyramid-caption">
+                Select a social group to discover its role in medieval society.
+                This pyramid represents a simplified social structure.
+            </p>
+
+        </div>
+
+        <div class="med-society-display">
+
+            <figure class="med-interactive-image">
+                <img id="med-society-image" src="images/soc1.png" alt="Medieval monarch">
+                <figcaption id="med-society-caption"></figcaption>
+            </figure>
+
+            <div class="med-society-information">
+
+                <span class="med-label" id="med-society-category"></span>
+
+                <h3 id="med-society-name"></h3>
+
+                <p id="med-society-description"></p>
+
+                <div class="med-interactive-detail">
+                    <span>Responsibilities</span>
+                    <p id="med-society-responsibilities"></p>
+                </div>
+
+                <div class="med-interactive-detail">
+                    <span>Everyday Life</span>
+                    <p id="med-society-life"></p>
+                </div>
+
+                <div class="med-interactive-detail">
+                    <span>Social Position</span>
+                    <p id="med-society-position"></p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
  </main>
 
     <script src="ages.js"></script>

@@ -251,3 +251,160 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+// Gladiator Arena Explorer
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const romeGladiatorSection = document.querySelector(".rome-gladiator-section");
+
+    if (!romeGladiatorSection) {
+        return;
+    }
+
+    // Roman gladiator information
+
+    const romeGladiatorCollection = [
+        {
+            gladiatorName: "Murmillo",
+            gladiatorCategory: "THE HEAVY FIGHTER",
+            gladiatorImagePath: "images/gladiator1.png",
+            gladiatorImageCaption: "Historical reconstruction of a Murmillo gladiator",
+            gladiatorDescription: "The Murmillo was a heavily equipped gladiator recognised by his distinctive crested helmet and large rectangular shield. His fighting technique relied on protection, strength and carefully timed attacks.",
+            gladiatorEquipment: "Gladius and large rectangular shield",
+            gladiatorArmour: "Heavy helmet, arm protection and leg guard",
+            gladiatorFightingStyle: "Close-range combat and defensive techniques",
+            gladiatorHistoricalFact: "The Murmillo was frequently paired against the Thraex or Hoplomachus."
+        },
+        {
+            gladiatorName: "Retiarius",
+            gladiatorCategory: "THE NET FIGHTER",
+            gladiatorImagePath: "images/gladiator2.png",
+            gladiatorImageCaption: "Historical reconstruction of a Retiarius gladiator",
+            gladiatorDescription: "The Retiarius was one of the most distinctive Roman gladiators. Inspired by the equipment of fishermen, he relied on speed, agility and distance rather than heavy armour.",
+            gladiatorEquipment: "Trident, weighted net and dagger",
+            gladiatorArmour: "Shoulder guard and protective arm covering",
+            gladiatorFightingStyle: "Long-range attacks, movement and evasion",
+            gladiatorHistoricalFact: "Unlike many other gladiators, the Retiarius generally fought without a helmet or shield."
+        },
+        {
+            gladiatorName: "Secutor",
+            gladiatorCategory: "THE PURSUER",
+            gladiatorImagePath: "images/gladiator3.png",
+            gladiatorImageCaption: "Historical reconstruction of a Secutor gladiator",
+            gladiatorDescription: "The Secutor was a heavily protected gladiator particularly equipped to fight against the Retiarius. His smooth helmet was designed to reduce the risk of becoming entangled in his opponent's net.",
+            gladiatorEquipment: "Gladius and large rectangular shield",
+            gladiatorArmour: "Smooth rounded helmet and protective guards",
+            gladiatorFightingStyle: "Aggressive pursuit and close-range combat",
+            gladiatorHistoricalFact: "The name Secutor comes from Latin and means pursuer or follower."
+        },
+        {
+            gladiatorName: "Thraex",
+            gladiatorCategory: "THE THRACIAN",
+            gladiatorImagePath: "images/gladiator4.png",
+            gladiatorImageCaption: "Historical reconstruction of a Thraex gladiator",
+            gladiatorDescription: "The Thraex was a gladiator whose equipment was inspired by Thracian warriors. He carried a distinctive curved sword and a relatively small shield, relying on agility and precision during combat.",
+            gladiatorEquipment: "Curved sica sword and small shield",
+            gladiatorArmour: "Decorated helmet and tall protective leg guards",
+            gladiatorFightingStyle: "Agile movement and attacks around shields",
+            gladiatorHistoricalFact: "The curved blade of the sica allowed the Thraex to attempt attacks around an opponent's shield."
+        }
+    ];
+
+    // Gladiator HTML elements
+
+    const romeGladiatorButtons = document.querySelectorAll(".rome-gladiator-button");
+    const romeGladiatorDisplay = document.querySelector(".rome-gladiator-display");
+    const romeGladiatorImage = document.getElementById("rome-gladiator-image");
+    const romeGladiatorCaption = document.getElementById("rome-gladiator-caption");
+    const romeGladiatorCategory = document.getElementById("rome-gladiator-category");
+    const romeGladiatorName = document.getElementById("rome-gladiator-name");
+    const romeGladiatorDescription = document.getElementById("rome-gladiator-description");
+    const romeGladiatorEquipment = document.getElementById("rome-gladiator-equipment");
+    const romeGladiatorArmour = document.getElementById("rome-gladiator-armour");
+    const romeGladiatorStyle = document.getElementById("rome-gladiator-style");
+    const romeGladiatorFact = document.getElementById("rome-gladiator-fact");
+    const romeGladiatorCounter = document.getElementById("rome-gladiator-counter");
+    const romePreviousGladiatorButton = document.getElementById("rome-previous-gladiator");
+    const romeNextGladiatorButton = document.getElementById("rome-next-gladiator");
+
+    let romeCurrentGladiatorIndex = 0;
+    const romeTotalGladiators = romeGladiatorCollection.length;
+
+    // Display selected gladiator
+
+    function romeDisplayGladiator(romeSelectedIndex) {
+
+        const romeSelectedGladiator = romeGladiatorCollection[romeSelectedIndex];
+
+        if (!romeSelectedGladiator) {
+            return;
+        }
+
+        romeCurrentGladiatorIndex = romeSelectedIndex;
+
+        romeGladiatorImage.src = romeSelectedGladiator.gladiatorImagePath;
+        romeGladiatorImage.alt = romeSelectedGladiator.gladiatorImageCaption;
+        romeGladiatorCaption.textContent = romeSelectedGladiator.gladiatorImageCaption;
+        romeGladiatorCategory.textContent = romeSelectedGladiator.gladiatorCategory;
+        romeGladiatorName.textContent = romeSelectedGladiator.gladiatorName;
+        romeGladiatorDescription.textContent = romeSelectedGladiator.gladiatorDescription;
+        romeGladiatorEquipment.textContent = romeSelectedGladiator.gladiatorEquipment;
+        romeGladiatorArmour.textContent = romeSelectedGladiator.gladiatorArmour;
+        romeGladiatorStyle.textContent = romeSelectedGladiator.gladiatorFightingStyle;
+        romeGladiatorFact.textContent = romeSelectedGladiator.gladiatorHistoricalFact;
+
+        romeGladiatorCounter.textContent =
+            String(romeCurrentGladiatorIndex + 1).padStart(2, "0") +
+            " / " +
+            String(romeTotalGladiators).padStart(2, "0");
+
+        // Highlight selected button
+
+        romeGladiatorButtons.forEach(function (romeButton) {
+
+            const romeIsSelected =
+                Number(romeButton.dataset.romeGladiator) === romeCurrentGladiatorIndex;
+
+            romeButton.classList.toggle("rome-gladiator-active", romeIsSelected);
+            romeButton.setAttribute("aria-pressed", String(romeIsSelected));
+        });
+
+        // Animate changing content
+
+        romeGladiatorDisplay.classList.remove("rome-gladiator-changing");
+        void romeGladiatorDisplay.offsetWidth;
+        romeGladiatorDisplay.classList.add("rome-gladiator-changing");
+    }
+
+    // Gladiator selection buttons
+
+    romeGladiatorButtons.forEach(function (romeButton) {
+        romeButton.addEventListener("click", function () {
+            romeDisplayGladiator(Number(romeButton.dataset.romeGladiator));
+        });
+    });
+
+    // Previous and next navigation
+
+    function romeChangeGladiator(romeDirection) {
+
+        const romeNewIndex =
+            (romeCurrentGladiatorIndex + romeDirection + romeTotalGladiators)
+            % romeTotalGladiators;
+
+        romeDisplayGladiator(romeNewIndex);
+    }
+
+    romePreviousGladiatorButton.addEventListener("click", function () {
+        romeChangeGladiator(-1);
+    });
+
+    romeNextGladiatorButton.addEventListener("click", function () {
+        romeChangeGladiator(1);
+    });
+
+    // Display first gladiator
+
+    romeDisplayGladiator(0);
+
+});
