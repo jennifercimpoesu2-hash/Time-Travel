@@ -23,6 +23,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="historical.css">
     
   </head>
   <body>
@@ -68,6 +69,14 @@
 
 </nav>
   
-    <script src="script.js"></script>
+    <main class="hp-main">
+<section class="hp-hero"><div><small>01 / THE DIGITAL MUSEUM</small><h1>A world in<br><em>constant change.</em></h1><p>Four eras. Thousands of years. One extraordinary journey.</p><a class="hp-button" href="#compare">Explore history ↓</a></div></section>
+<section class="hp-section hp-light" id="compare"><small>02 / ACROSS CIVILISATIONS</small><h2>Compare <em>civilisations.</em></h2><p>Choose two eras to explore their differences.</p><div class="hp-two"><div><label for="left-era">First civilisation</label><select id="left-era"></select><article id="left-card"></article></div><div><label for="right-era">Second civilisation</label><select id="right-era"></select><article id="right-card"></article></div></div></section>
+<section class="hp-section"><small>03 / A CHANGING WORLD</small><h2>Evolution <em>through time.</em></h2><p>Explore how everyday life and achievements changed across the centuries.</p><div id="categories" class="hp-controls"></div><div id="evolution" class="hp-four"></div></section>
+<section class="hp-section hp-light"><small>04 / TEST YOUR KNOWLEDGE</small><h2>Historical artefact <em>challenge.</em></h2><div class="hp-two"><img id="artefact" alt="Historical artefact to identify"><div><p id="quiz-count"></p><h3>Which era does this belong to?</h3><div id="quiz-options" class="hp-controls"></div><p id="feedback" aria-live="polite"></p><button id="next" disabled>Next artefact →</button></div></div></section>
+<section class="hp-section"><small>05 / YOUR HISTORICAL DESTINATION</small><h2>Which era do <em>you belong in?</em></h2><p>Answer five questions to discover your historical destination.</p><div class="hp-person" id="person"><p id="person-count"></p><h3 id="question"></h3><div id="person-options" class="hp-controls"></div></div><div id="result" class="hp-person" hidden></div></section>
+</main><footer class="hp-footer">TIME TRAVEL. — Explore the past.</footer>
+<script src="historical.js"></script>
+<script src="script.js"></script>
   </body>
 </html>
