@@ -41,3 +41,110 @@ ul a:hover, .logo:hover{
     transform: translateY(-5px);
     color: hsl(35, 77%, 62%);
 }
+
+.tt-nav {
+    background: #171816;
+    padding: 22px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border-bottom: 1px solid #524b40;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Website logo */
+
+.tt-logo {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    font-weight: 600;
+    color: #e5dccb;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.tt-logo span {
+    color: #c5b28d;
+}
+
+/* Navigation links */
+
+.tt-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tt-nav-links a {
+    color: #e5dccb;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    white-space: nowrap;
+    padding-bottom: 7px;
+    transition: 0.3s;
+}
+
+.tt-nav-links a:hover,
+.tt-nav-links a.active {
+    color: #c5b28d;
+    border-bottom: 1px solid #c5b28d;
+}
+
+.tt-nav a:focus-visible,
+.tt-menu-toggle:focus-visible {
+    outline: 2px solid #c5b28d;
+    outline-offset: 5px;
+}
+
+/* Mobile menu button */
+
+.tt-menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #c5b28d;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* Responsive navigation */
+
+@media (max-width: 1250px) {
+
+    .tt-menu-toggle {
+        display: block;
+    }
+
+    .tt-nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #171816;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 6%;
+        gap: 25px;
+        border-bottom: 1px solid #524b40;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .tt-nav-links.open {
+        display: flex;
+    }
+
+        .tt-nav-links a {
+        font-size: 14px;
+    }
+
+}
+
