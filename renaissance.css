@@ -1447,3 +1447,13 @@ body {
     visibility: hidden;
     transition: visibility 0s 0.4s;
 }
+
+/* Adjust masterpiece image positioning */
+
+img[src="images/mona-lisa.jpg"] {
+    object-position: center 15%;
+}
+
+img[src="images/creation.jpg"] {
+    object-position: 18% center;
+}
