@@ -713,3 +713,737 @@ body {
         margin-bottom: 40px;
     }
 }
+
+
+/* =========================================
+   RENAISSANCE FASHION EXHIBITION
+   ========================================= */
+
+.ren-fashion {
+    background: #351c25;
+    color: #e5dccb;
+    padding: 120px 8%;
+}
+
+.ren-fashion-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.ren-fashion-heading span {
+    color: #c5b28d;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.ren-fashion-heading h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(42px, 6vw, 85px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.ren-fashion-heading h2 em {
+    color: #c5b28d;
+}
+
+.ren-fashion-heading p {
+    color: #d1c2bc;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Fashion selection buttons */
+
+.ren-fashion-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #73565d;
+    border-bottom: 1px solid #73565d;
+    margin-bottom: 60px;
+}
+
+.ren-fashion-tab {
+    background: transparent;
+    color: #d1c2bc;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 22px 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ren-fashion-tab:hover {
+    color: #e5dccb;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.ren-fashion-tab.active {
+    color: #d9bf92;
+    border-bottom-color: #d9bf92;
+}
+
+/* Editorial exhibition layout */
+
+.ren-fashion-display {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Portrait */
+
+.ren-fashion-portrait {
+    position: relative;
+}
+
+.ren-fashion-portrait img {
+    width: 100%;
+    height: 650px;
+    object-fit: contain;
+    background: #28151c;
+    padding: 15px;
+    border: 1px solid #967b62;
+    display: block;
+}
+
+.ren-fashion-portrait p {
+    font-size: 12px;
+    color: #c5b28d;
+    text-align: center;
+    margin-top: 18px;
+    font-style: italic;
+}
+
+/* Fashion information */
+
+#ren-fashion-period {
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.ren-fashion-info h3 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.ren-fashion-info p {
+    color: #d1c2bc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Clothing details */
+
+.ren-fashion-detail {
+    border-top: 1px solid #73565d;
+    padding: 22px 0 12px;
+    margin-top: 15px;
+}
+
+.ren-fashion-detail span {
+    color: #c5b28d;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.ren-fashion-detail h4 {
+    font-family: "Bodoni Moda", serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+/* Portrait transition */
+
+.ren-fashion-portrait img {
+    transition: opacity 0.3s ease;
+}
+
+.ren-fashion-portrait img.ren-fading {
+    opacity: 0;
+}
+
+.ren-fashion-tab:focus-visible {
+    outline: 2px solid #d9bf92;
+    outline-offset: -4px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 992px) {
+
+    .ren-fashion-display {
+        gap: 40px;
+    }
+
+    .ren-fashion-portrait img {
+        height: 500px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .ren-fashion {
+        padding: 80px 6%;
+    }
+
+    .ren-fashion-tabs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ren-fashion-display {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .ren-fashion-portrait img {
+        height: 450px;
+    }
+
+    .ren-fashion-heading {
+        margin-bottom: 35px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ren-fashion-tab,
+    .ren-fashion-portrait img {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   RENAISSANCE TEXTILE COLLECTION
+   ========================================= */
+
+.ren-textiles {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+}
+
+.ren-textiles-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.ren-textiles-heading > span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #786348;
+}
+
+.ren-textiles-heading h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.ren-textiles-heading h2 em {
+    color: #92764d;
+}
+
+.ren-textiles-heading p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #625c52;
+}
+
+/* Expanding textile panels */
+
+.ren-textile-grid {
+    display: flex;
+    gap: 12px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.ren-textile {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    height: 500px;
+    overflow: hidden;
+    border: none;
+    padding: 0;
+    background: #351c25;
+    color: #fff;
+    text-align: left;
+    cursor: pointer;
+    isolation: isolate;
+    transition: flex 0.6s ease;
+}
+
+/* Fabric image */
+
+.ren-textile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--fabric);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.8s ease;
+    z-index: -2;
+}
+
+/* Dark gradient for readable text */
+
+.ren-textile::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(15, 12, 10, 0.97),
+        rgba(15, 12, 10, 0.25) 65%,
+        rgba(15, 12, 10, 0.15)
+    );
+    z-index: -1;
+}
+
+.ren-textile-number {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    font-family: "Bodoni Moda", serif;
+    font-size: 38px;
+    color: #e5dccb;
+}
+
+.ren-textile-content {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ren-textile-category {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #d9bf92;
+}
+
+.ren-textile-title {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(24px, 2.5vw, 40px);
+    line-height: 1.2;
+}
+
+/* Hidden information */
+
+.ren-textile-description,
+.ren-textile-status {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: opacity 0.4s ease,
+                max-height 0.5s ease;
+}
+
+.ren-textile-description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #e5dccb;
+}
+
+.ren-textile-status {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #d9bf92;
+}
+
+/* Expanded state */
+
+.ren-textile.active,
+.ren-textile:focus-visible {
+    flex: 2.5;
+}
+
+.ren-textile.active::before,
+.ren-textile:focus-visible::before {
+    transform: scale(1.12);
+}
+
+.ren-textile.active .ren-textile-description,
+.ren-textile.active .ren-textile-status,
+.ren-textile:focus-visible .ren-textile-description,
+.ren-textile:focus-visible .ren-textile-status {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.ren-textile:focus-visible {
+    outline: 3px solid #92764d;
+    outline-offset: 4px;
+}
+
+/* Desktop hover interaction */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .ren-textile:hover {
+        flex: 2.5;
+    }
+
+    .ren-textile:hover::before {
+        transform: scale(1.12);
+    }
+
+    .ren-textile:hover .ren-textile-description,
+    .ren-textile:hover .ren-textile-status {
+        max-height: 200px;
+        opacity: 1;
+    }
+
+}
+
+.ren-textile-hint {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+    color: #786348;
+    margin-top: 25px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .ren-textiles {
+        padding: 70px 6%;
+    }
+
+    .ren-textile-grid {
+        flex-direction: column;
+    }
+
+    .ren-textile {
+        flex: none;
+        width: 100%;
+        height: 260px;
+        transition: height 0.5s ease;
+    }
+
+    .ren-textile.active,
+    .ren-textile:focus-visible {
+        flex: none;
+        height: 380px;
+    }
+
+    .ren-textile-title {
+        font-size: 32px;
+    }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ren-textile,
+    .ren-textile::before,
+    .ren-textile-description,
+    .ren-textile-status {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   RENAISSANCE BEAUTY EXHIBITION
+   ========================================= */
+
+.ren-beauty {
+    background: #171816;
+    color: #e5dccb;
+    padding: 110px 8%;
+}
+
+.ren-beauty-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.ren-beauty-heading > span {
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.ren-beauty-heading h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(38px, 5vw, 75px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.ren-beauty-heading h2 em {
+    color: #c5b28d;
+}
+
+.ren-beauty-heading p {
+    color: #bdb5a8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Beauty exhibition grid */
+
+.ren-beauty-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+/* 3D card structure */
+
+.ren-beauty-card {
+    height: 480px;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #e5dccb;
+    perspective: 1200px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.ren-beauty-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ren-beauty-card.flipped .ren-beauty-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front and back faces */
+
+.ren-beauty-front,
+.ren-beauty-back {
+    position: absolute;
+    inset: 0;
+    display: block;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 1px solid #786348;
+    overflow: hidden;
+}
+
+/* Front portrait */
+
+.ren-beauty-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.ren-beauty-card:hover .ren-beauty-front img {
+    transform: scale(1.05);
+}
+
+.ren-beauty-front::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(15, 15, 13, 0.98),
+        rgba(15, 15, 13, 0.05) 75%
+    );
+}
+
+/* Front caption */
+
+.ren-beauty-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 22px;
+    right: 22px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ren-beauty-caption > span:first-child {
+    color: #d9bf92;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.ren-beauty-caption strong {
+    font-family: "Bodoni Moda", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.ren-beauty-caption > span:last-child {
+    font-size: 12px;
+    color: #d9bf92;
+}
+
+/* Reverse side */
+
+.ren-beauty-back {
+    background: #351c25;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 28px;
+    overflow-y: auto;
+}
+
+.ren-beauty-index {
+    font-family: "Bodoni Moda", serif;
+    font-size: 45px;
+    color: #c5b28d;
+    line-height: 1;
+}
+
+.ren-beauty-back strong {
+    font-family: "Bodoni Moda", serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.ren-beauty-story {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #e5dccb;
+}
+
+.ren-beauty-fact {
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    color: #d9bf92;
+    border-top: 1px solid #73565d;
+    padding-top: 18px;
+}
+
+.ren-beauty-return {
+    font-size: 12px;
+    color: #c5b28d;
+}
+
+.ren-beauty-hint {
+    text-align: center;
+    color: #bdb5a8;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.ren-beauty-card:focus-visible {
+    outline: 2px solid #d9bf92;
+    outline-offset: 5px;
+}
+
+/* Tablet layout */
+
+@media (max-width: 1100px) {
+
+    .ren-beauty-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .ren-beauty {
+        padding: 70px 6%;
+    }
+
+    .ren-beauty-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ren-beauty-card {
+        height: 450px;
+    }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ren-beauty-inner,
+    .ren-beauty-front img {
+        transition: none;
+    }
+
+}
+
+/* Safari 3D card rendering fix */
+
+.ren-beauty-inner {
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+}
+
+.ren-beauty-front,
+.ren-beauty-back,
+.ren-beauty-caption {
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+.ren-beauty-front {
+    transform: rotateY(0deg) translateZ(1px);
+}
+
+.ren-beauty-back {
+    transform: rotateY(180deg) translateZ(1px);
+}
+
+.ren-beauty-card.flipped .ren-beauty-front {
+    visibility: hidden;
+    transition: visibility 0s 0.4s;
+}
+
+.ren-beauty-card:not(.flipped) .ren-beauty-back {
+    visibility: hidden;
+    transition: visibility 0s 0.4s;
+}
