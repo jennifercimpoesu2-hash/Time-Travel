@@ -1,0 +1,264 @@
+
+/* ========================================
+   HISTORICAL MAP — HERO SECTION
+======================================== */
+
+.mp-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 8%;
+
+    background:
+    linear-gradient(
+        rgba(23, 24, 22, 0.65),
+        rgba(23, 24, 22, 0.88)
+    ),
+    url("images/map-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: #e5dccb;
+}
+
+.mp-hero-content {
+    max-width: 950px;
+}
+
+.mp-label {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #c5b28d;
+}
+
+.mp-hero h1 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(55px, 9vw, 130px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin: 25px 0;
+}
+
+.mp-hero h1 em {
+    color: #c5b28d;
+}
+
+.mp-hero p {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: 30px auto;
+    color: #ded7ca;
+}
+
+.mp-button {
+    display: inline-block;
+    padding: 16px 30px;
+    border: 1px solid #c5b28d;
+    color: #e5dccb;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.mp-button:hover {
+    background: #c5b28d;
+    color: #171816;
+}
+
+@media (max-width: 768px) {
+
+    .mp-hero {
+        min-height: 80vh;
+        padding: 60px 5%;
+    }
+
+    .mp-hero p {
+        font-size: 14px;
+    }
+
+    .mp-label {
+        letter-spacing: 2px;
+    }
+}
+
+/* ========================================
+   INTERACTIVE HISTORICAL ATLAS
+======================================== */
+
+.mp-atlas {
+    background: #e5dccb;
+    padding: 100px 8%;
+    text-align: center;
+    color: #171816;
+}
+
+.mp-atlas .mp-label {
+    color: #796747;
+}
+
+.mp-atlas h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(36px, 5vw, 75px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.mp-atlas p {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+#historical-map {
+    width: 100%;
+    height: 600px;
+    border: 1px solid #c5b28d;
+    border-radius: 4px;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+
+    .mp-atlas {
+        padding: 60px 5%;
+    }
+
+    #historical-map {
+        height: 450px;
+    }
+}
+
+/* Dark map appearance */
+
+#historical-map .leaflet-tile-pane {
+    filter: invert(100%)
+            hue-rotate(180deg)
+            brightness(90%)
+            contrast(90%);
+}
+
+#historical-map {
+    background: #171816;
+}
+
+/* Custom gold map markers */
+
+.mp-marker {
+    background: transparent;
+    border: none;
+}
+
+.mp-marker span {
+    display: block;
+    width: 18px;
+    height: 18px;
+    margin: 3px;
+
+    background: #c5b28d;
+    border: 2px solid #f5ead5;
+    border-radius: 50%;
+
+    box-shadow: 0 0 15px rgba(197, 178, 141, 0.6);
+
+    transition: transform 0.3s;
+}
+
+.mp-marker:hover span {
+    transform: scale(1.4);
+    background: #f5ead5;
+}
+
+#historical-map .leaflet-tooltip {
+    background: #171816;
+    color: #e5dccb;
+    border: 1px solid #c5b28d;
+    border-radius: 2px;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+#historical-map .leaflet-tooltip-top::before {
+    border-top-color: #c5b28d;
+}
+
+.mp-atlas {
+    background: radial-gradient(
+        ellipse at top,
+        #34483a,
+        #15241c
+    );
+    color: #e5dccb;
+}
+
+.mp-atlas .mp-label {
+    color: #c5b28d;
+}
+
+.mp-atlas h2 em {
+    color: #c5b28d;
+}
+
+.mp-location-panel {
+    background: #e5dccb;
+    color: #171816;
+}
+
+.mp-location-content .mp-label,
+#mp-location-place {
+    color: #796747;
+}
+
+.mp-location-content p {
+    color: #393c35;
+}
+
+.mp-location-content .mp-button {
+    color: #171816;
+    border-color: #796747;
+}
+
+.mp-atlas {
+    background: #c9b99b;
+    color: #30271e;
+}
+
+.mp-atlas .mp-label {
+    color: #594630;
+}
+
+.mp-atlas h2 em {
+    color: #795b39;
+}
+
+#historical-map .leaflet-tile-pane {
+    filter: sepia(65%)
+            saturate(55%)
+            contrast(95%)
+            brightness(95%);
+}
+
+#historical-map {
+    border: 2px solid #8d7453;
+    background: #dfd2b8;
+}
+
+.mp-marker span {
+    background: #795b39;
+    border: 2px solid #f5ead5;
+    box-shadow: 0 0 8px rgba(48, 39, 30, 0.4);
+}
+
+#historical-map:focus-visible {
+    outline: 2px solid #795b39;
+    outline-offset: 4px;
+}

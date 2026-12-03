@@ -23,6 +23,12 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map Library -->
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<link rel="stylesheet" href="map.css">
     
   </head>
   <body>
@@ -43,7 +49,59 @@
                 <a href="aboutus.html">About Us</a>
             </ul>
         </header>
+
+        <main>
+
+    <!-- Hero Section -->
+
+    <section class="mp-hero">
+
+        <div class="mp-hero-content">
+
+            <span class="mp-label">
+                THE DIGITAL MUSEUM / 03
+            </span>
+
+            <h1>History knows<br>no <em>borders.</em></h1>
+
+            <p>
+                Across continents and centuries, discover
+                the extraordinary places that shaped
+                human civilisation.
+            </p>
+
+            <a href="#atlas" class="mp-button">
+                Explore the world &darr;
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Interactive Atlas -->
+
+    <section id="atlas" class="mp-atlas">
+
+        <span class="mp-label">
+            01 / THE HISTORICAL ATLAS
+        </span>
+
+        <h2>Every place tells a <em>story.</em></h2>
+
+        <p>
+            Explore ancient cities, remarkable monuments
+            and the geographical origins of history.
+        </p>
+
+        <div id="historical-map"></div>
+
+    </section>
+
+</main>
   
-    <script src="script.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+<script src="map.js"></script>
   </body>
 </html>
