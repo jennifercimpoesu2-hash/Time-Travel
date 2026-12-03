@@ -306,3 +306,610 @@ body {
         font-size: 26px;
     }
 }
+
+
+/* ========================================
+   THE SOUND OF TIME
+======================================== */
+
+.tl-music {
+    background: #171816;
+    color: #e5dccb;
+    padding: 100px 8%;
+}
+
+.tl-music-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.tl-music-heading > span,
+#tl-music-era {
+    color: #c5b28d;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.tl-music-heading h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(42px, 6vw, 85px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.tl-music-heading h2 em {
+    color: #c5b28d;
+}
+
+.tl-music-heading p {
+    color: #b5b1a7;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+/* Main player */
+
+.tl-music-player {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 60px;
+    align-items: center;
+    background: #22231f;
+    border: 1px solid #3c3b33;
+    padding: 40px;
+}
+
+/* Album artwork */
+
+.tl-album {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+
+.tl-album img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+.tl-album-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(23, 24, 22, 0.85);
+    padding: 10px 15px;
+    color: #e5dccb;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Track information */
+
+.tl-music-info {
+    min-width: 0;
+}
+
+.tl-music-info h3 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(30px, 4vw, 52px);
+    margin: 15px 0;
+    line-height: 1.15;
+}
+
+#tl-music-description {
+    color: #b5b1a7;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+/* Audio waveform */
+
+.tl-waveform {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+.tl-waveform span {
+    flex: 1;
+    max-width: 6px;
+    min-width: 2px;
+    height: 8px;
+    background: #c5b28d;
+    border-radius: 3px;
+    transition: height 0.08s linear;
+}
+
+/* Progress and volume */
+
+.tl-music input[type="range"] {
+    accent-color: #c5b28d;
+    cursor: pointer;
+}
+
+#tl-progress {
+    width: 100%;
+}
+
+.tl-music-time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #b5b1a7;
+    margin-top: 8px;
+}
+
+/* Playback controls */
+
+.tl-music-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.tl-music-controls button {
+    background: transparent;
+    border: none;
+    color: #e5dccb;
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.tl-music-controls button:hover {
+    color: #c5b28d;
+    transform: scale(1.1);
+}
+
+#tl-play {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #c5b28d;
+    color: #171816;
+    font-size: 24px;
+}
+
+#tl-play:hover {
+    background: #e5dccb;
+}
+
+.tl-volume-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.tl-volume-control label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #b5b1a7;
+}
+
+#tl-volume {
+    width: 110px;
+}
+
+/* Historical playlist */
+
+.tl-playlist {
+    margin-top: 30px;
+    border-top: 1px solid #3c3b33;
+}
+
+.tl-track-button {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: #e5dccb;
+    border: none;
+    border-bottom: 1px solid #3c3b33;
+    padding: 22px 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tl-track-button:hover {
+    background: #252620;
+}
+
+.tl-track-button.active {
+    background: #292a23;
+    box-shadow: inset 3px 0 #c5b28d;
+}
+
+.tl-track-number {
+    font-size: 12px;
+    color: #c5b28d;
+    letter-spacing: 2px;
+}
+
+.tl-track-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tl-track-name strong {
+    font-family: "Bodoni Moda", serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.tl-track-name small {
+    color: #b5b1a7;
+    font-size: 12px;
+}
+
+.tl-track-icon {
+    margin-left: auto;
+    color: #c5b28d;
+}
+
+.tl-music-note {
+    font-size: 12px;
+    color: #b5b1a7;
+    margin-top: 25px;
+    line-height: 1.7;
+}
+
+.tl-music button:focus-visible,
+.tl-music input:focus-visible {
+    outline: 2px solid #c5b28d;
+    outline-offset: 5px;
+}
+
+/* Responsive music player */
+
+@media (max-width: 850px) {
+    .tl-music-player {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .tl-album {
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .tl-music {
+        padding: 65px 5%;
+    }
+
+    .tl-music-player {
+        padding: 18px;
+    }
+
+    .tl-track-button {
+        padding: 18px 12px;
+        gap: 15px;
+    }
+
+    .tl-track-name strong {
+        font-size: 20px;
+    }
+}
+
+
+/* ========================================
+   THEN & NOW EXHIBITION
+======================================== */
+
+.tl-comparison {
+    background: #e5dccb;
+    color: #171816;
+    padding: 100px 8%;
+}
+
+.tl-comparison-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
+}
+
+.tl-comparison-heading > span,
+#tl-landmark-period {
+    color: #776447;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.tl-comparison-heading h2 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(42px, 6vw, 85px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.tl-comparison-heading h2 em {
+    color: #8c7654;
+}
+
+.tl-comparison-heading p {
+    max-width: 650px;
+    color: #514a40;
+    line-height: 1.8;
+}
+
+/* Landmark selection */
+
+.tl-landmark-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.tl-landmark-tab {
+    padding: 14px 24px;
+    border: 1px solid #aa9b83;
+    background: transparent;
+    color: #171816;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.tl-landmark-tab:hover,
+.tl-landmark-tab.active {
+    background: #171816;
+    color: #e5dccb;
+    border-color: #171816;
+}
+
+/* Image comparison */
+
+.tl-compare-view {
+    --position: 50%;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #c5b28d;
+}
+
+.tl-compare-view img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+    pointer-events: none;
+}
+
+.tl-compare-then {
+    clip-path: inset(0 calc(100% - var(--position)) 0 0);
+}
+
+/* Then and now labels */
+
+.tl-then-label,
+.tl-now-label {
+    position: absolute;
+    top: 25px;
+    z-index: 2;
+    background: rgba(23, 24, 22, 0.85);
+    color: #e5dccb;
+    padding: 12px 18px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+.tl-then-label {
+    left: 25px;
+}
+
+.tl-now-label {
+    right: 25px;
+}
+
+/* Draggable comparison divider */
+
+.tl-compare-divider {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--position);
+    width: 3px;
+    background: #ffffff;
+    transform: translateX(-50%);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.tl-compare-handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #e5dccb;
+    color: #171816;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    white-space: pre;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Invisible interactive range slider */
+
+#tl-compare-slider {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    z-index: 5;
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+}
+
+#tl-compare-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 1px;
+    height: 55px;
+}
+
+#tl-compare-slider::-moz-range-thumb {
+    width: 1px;
+    height: 55px;
+    border: none;
+}
+
+/* Landmark information */
+
+.tl-landmark-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 35px 0;
+    border-bottom: 1px solid #b9aa92;
+}
+
+.tl-landmark-info h3 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 12px 0 0;
+}
+
+#tl-landmark-description {
+    color: #514a40;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.tl-comparison-note {
+    font-size: 12px;
+    color: #665b4c;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Keyboard accessibility */
+
+.tl-landmark-tab:focus-visible {
+    outline: 2px solid #776447;
+    outline-offset: 4px;
+}
+
+.tl-compare-view:focus-within {
+    outline: 3px solid #776447;
+    outline-offset: 5px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .tl-comparison {
+        padding: 70px 5%;
+    }
+
+    .tl-landmark-info {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .tl-compare-view {
+        aspect-ratio: 4 / 3;
+    }
+
+    .tl-landmark-tab {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+
+    .tl-then-label,
+    .tl-now-label {
+        top: 12px;
+        padding: 8px 10px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .tl-then-label {
+        left: 12px;
+    }
+
+    .tl-now-label {
+        right: 12px;
+    }
+
+    .tl-compare-handle {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+}
+
+.tl-compare-handle {
+    font-size: 0;
+}
+
+.tl-compare-handle::after {
+    content: "\2194";
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #171816;
+}
+
+/* Timeline scroll animations */
+
+.tl-event.tl-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease,
+                transform 0.7s ease;
+}
+
+.tl-event.tl-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tl-event.tl-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+.tl-card img[src="images/tutankhamun.jpg"] {
+    object-position: center 30%;
+}
+
+.tl-card img[src="images/mona-lisa.jpg"] {
+    object-position: center 20%;
+}
