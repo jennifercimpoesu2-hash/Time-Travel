@@ -148,7 +148,7 @@ document.addEventListener("DOMContentLoaded", function () {
         showFact();
     });
 
-    // Smooth scrolling
+    // Smooth scrolling 
 
     const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"

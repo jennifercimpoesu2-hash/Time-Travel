@@ -48,6 +48,7 @@
     color: var(--gold);
 }
 
+
 /* Hero section */
 
 .idx-main .idx-hero {
@@ -95,17 +96,14 @@
     animation: idxEnter 1s both;
 }
 
-.idx-statue{
-    width: 100% !important;
-}
 .idx-main .idx-stage .idx-statue {
     display: block;
     position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    height: 78%;
-    width: 48%;
+    bottom: -100px;
+    left: 58%;
+    transform: translateX(-60%);
+    height: 150%;
+    width: 90%;
     max-width: none;
     object-fit: contain;
     object-position: bottom;
@@ -144,6 +142,7 @@
     margin: 1rem auto;
 }
 
+
 /* Shared image styling */
 
 .idx-main .idx-side img,
@@ -161,6 +160,7 @@
 .idx-main .idx-side img {
     aspect-ratio: 4 / 5;
 }
+
 
 /* Homepage buttons */
 
@@ -182,6 +182,7 @@
     background: var(--ivory);
     color: var(--ink);
 }
+
 
 /* General sections */
 
@@ -206,21 +207,26 @@
     margin-bottom: 2rem;
 }
 
+
 /* Interactive Time Machine */
 
 .idx-main .idx-machine {
     text-align: center;
+     padding-bottom: 2rem;
 }
 
-.idx-main .idx-machine-grid,
-.idx-main .idx-era {
+ .idx-main .idx-machine-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: center;
+    align-items: start;
+    gap: 4rem;
+    margin-top: 90px;
 }
 
-.idx-main .idx-machine-grid {
-    gap: 4rem;
+
+.idx-main .idx-machine-grid > :first-child {
+    min-width: 0;
+    padding-top: 3rem;
 }
 
 .idx-main .idx-dial {
@@ -287,25 +293,46 @@
 .idx-main .idx-destination {
     min-width: 0;
     width: 100%;
+    text-align: center;
 }
 
 .idx-main .idx-destination img {
+    width: 100%;
+    height: auto;
     aspect-ratio: 4 / 3;
+    object-fit: cover;
     object-position: center;
     margin-bottom: 1.5rem;
 }
 
 .idx-main .idx-destination h3 {
     font-size: 2.5rem;
+    line-height: 1.2;
+    min-height: 1.2em;
+    margin: 0 0 1rem;
+}
+
+.idx-main .idx-destination p {
+    min-height: 3.6em;
+    line-height: 1.8;
+    margin: 0 0 1rem;
+}
+
+.idx-main .idx-destination .idx-button {
+    margin-top: 15px;
 }
 
 .idx-main #idx-era-image[src="images/homepage5.jpeg"] {
     object-position: center 20%;
 }
 
+
 /* The four historical eras */
 
 .idx-main .idx-era {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
     gap: 5vw;
     padding: 3rem 0;
     margin: 0;
@@ -321,8 +348,11 @@
 }
 
 .idx-main .idx-era img {
+    width: 100%;
     max-width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 450px;
+    object-fit: contain;
+    object-position: center;
     transition: filter 0.5s ease;
 }
 
@@ -334,6 +364,7 @@
     font-size: clamp(2rem, 5vw, 4rem);
     margin: 1rem 0;
 }
+
 
 /* Echoes of the Past */
 
@@ -373,6 +404,7 @@
     color: #e7ddc7;
 }
 
+
 /* History Beyond the Pages */
 
 .idx-main .idx-more-grid {
@@ -407,6 +439,7 @@
     font-size: 0.8rem;
 }
 
+
 /* Animations */
 
 @keyframes idxZoom {
@@ -427,6 +460,16 @@
     }
 }
 
+@keyframes idxDestinationChange {
+    from {
+        opacity: 0.3;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
 .idx-main .idx-pending {
     opacity: 0;
     transform: translateY(35px);
@@ -442,7 +485,21 @@
     animation: idxEnter 0.5s both;
 }
 
+.idx-main .idx-destination.idx-changing,
+.idx-main .idx-destination .idx-changing {
+    animation: idxDestinationChange 0.5s both;
+}
+
+
 /* Responsive design */
+
+@media (max-width: 768px) {
+
+    .idx-main .idx-era img {
+        height: auto;
+        max-height: 450px;
+    }
+}
 
 @media (max-width: 700px) {
 
@@ -455,6 +512,18 @@
 
     .idx-main .idx-machine-grid {
         gap: 2.5rem;
+    }
+
+    .idx-main .idx-machine-grid > :first-child {
+        padding-top: 0;
+    }
+
+    .idx-main .idx-destination h3 {
+        font-size: 2rem;
+    }
+
+    .idx-main .idx-destination p {
+        min-height: 5.4em;
     }
 
     .idx-main .idx-era:nth-of-type(even) img {
@@ -476,6 +545,9 @@
     .idx-main .idx-stage .idx-statue {
         width: 62%;
         height: 72%;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
     }
 
     .idx-main .idx-side figcaption {
@@ -490,6 +562,7 @@
         min-height: auto;
     }
 }
+
 
 /* Accessibility */
 
