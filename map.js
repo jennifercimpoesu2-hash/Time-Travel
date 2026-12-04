@@ -1,24 +1,15 @@
 // Initialise the historical map
-
 const historicalMap = L.map("historical-map", {
     scrollWheelZoom: false,
     minZoom: 2,
     maxZoom: 18
 }).setView([41.5, 18], 4);
-
 // Add OpenStreetMap tiles
-
-L.tileLayer(
-    "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
-    {
-        attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        maxZoom: 18
-    }
-).addTo(historicalMap);
-
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 18
+}).addTo(historicalMap);
 // Historical landmark collection
-
 const historicalLocations = [
     {
         name: "Great Pyramid of Giza",
@@ -81,36 +72,26 @@ const historicalLocations = [
         coordinates: [45.4337, 12.3404]
     }
 ];
-
 // Custom historical marker
-
 const goldIcon = L.divIcon({
     className: "mp-marker",
     html: '<span></span>',
     iconSize: [24, 24],
     iconAnchor: [12, 12]
 });
-
 // Display historical locations
-
 historicalLocations.forEach(location => {
-
     const marker = L.marker(location.coordinates, {
         icon: goldIcon,
         title: location.name
     }).addTo(historicalMap);
-
     marker.bindTooltip(location.name, {
         direction: "top",
         offset: [0, -12]
     });
-
     location.marker = marker;
 });
-
-
 // Historical landmark information
-
 const landmarkDetails = [
     {
         period: "ANCIENT EGYPT",
@@ -209,130 +190,79 @@ const landmarkDetails = [
         link: "renaissance.html"
     }
 ];
-
 // Update the information panel
-
 function showLandmark(index) {
-
     const location = historicalLocations[index];
     const details = landmarkDetails[index];
-
     const image = document.getElementById("mp-location-image");
-
     image.src = "images/" + details.image;
     image.alt = location.name;
-
     document.getElementById("mp-location-era").textContent =
         details.period + " / " + details.date;
-
     document.getElementById("mp-location-name").textContent =
         location.name;
-
     document.getElementById("mp-location-place").textContent =
         details.place;
-
     document.getElementById("mp-location-description").textContent =
         details.description;
-
     document.getElementById("mp-location-link").href =
         details.link;
-
     historicalLocations.forEach(item => {
         item.marker.getElement()?.classList.remove("selected");
     });
-
     location.marker.getElement()?.classList.add("selected");
 }
-
 // Connect markers to the information panel
-
 historicalLocations.forEach((location, index) => {
-
     location.marker.on("click", () => {
         showLandmark(index);
     });
-
 });
-
 // Display the first landmark initially
-
 showLandmark(0);
-
 // Filter landmarks by historical period
-
 const mapFilters = document.querySelectorAll(".mp-filter");
-
 mapFilters.forEach(button => {
-
     button.addEventListener("click", () => {
-
         const selectedEra = button.dataset.era;
         const visibleLocations = [];
-
         // Update active filter
-
         mapFilters.forEach(filter => {
             filter.classList.remove("active");
             filter.setAttribute("aria-pressed", "false");
         });
-
         button.classList.add("active");
         button.setAttribute("aria-pressed", "true");
-
         // Show or hide historical markers
-
         historicalLocations.forEach((location, index) => {
-
             if (selectedEra === "all" ||
                 location.era === selectedEra) {
-
                 location.marker.addTo(historicalMap);
                 visibleLocations.push(index);
-
-            } else {
-
-                historicalMap.removeLayer(location.marker);
-
             }
-
+            else {
+                historicalMap.removeLayer(location.marker);
+            }
         });
-
         // Update landmark count
-
         document.getElementById("mp-location-count").textContent =
             `Showing ${visibleLocations.length} historical landmarks`;
-
         // Automatically focus on the selected region
-
         if (visibleLocations.length > 0) {
-
-            const bounds = L.latLngBounds(
-                visibleLocations.map(index =>
-                    historicalLocations[index].coordinates
-                )
-            );
-
+            const bounds = L.latLngBounds(visibleLocations.map(index => historicalLocations[index].coordinates));
             historicalMap.flyToBounds(bounds, {
                 padding: [60, 60],
                 maxZoom: 7,
                 duration: 1.5
             });
-
             // Update the information panel
-
             showLandmark(visibleLocations[0]);
-
         }
-
     });
-
 });
-
-
 // ========================================
 // HISTORICAL GEOGRAPHY CHALLENGE
 // ========================================
-
 const quizQuestions = [
     {
         question: "Which landmark was built for Pharaoh Khufu?",
@@ -355,186 +285,117 @@ const quizQuestions = [
         answer: "Abu Simbel"
     }
 ];
-
 let currentQuestion = 0;
 let quizScore = 0;
 let quizActive = false;
 let questionAnswered = false;
-
 const startQuizButton = document.getElementById("mp-start-quiz");
 const nextQuestionButton = document.getElementById("mp-next-question");
 const quizPanel = document.getElementById("mp-quiz");
 const quizIntro = document.querySelector(".mp-challenge-intro");
 const quizChallenge = document.querySelector(".mp-challenge");
 const quizFeedback = document.getElementById("mp-feedback");
-
 // Display the current question
-
 function displayQuestion() {
-
     questionAnswered = false;
-
     document.getElementById("mp-question-number").textContent =
         `QUESTION ${currentQuestion + 1} / ${quizQuestions.length}`;
-
     document.getElementById("mp-score").textContent =
         `Score: ${quizScore}/${quizQuestions.length}`;
-
     document.getElementById("mp-question").textContent =
         quizQuestions[currentQuestion].question;
-
     document.getElementById("mp-progress-bar").style.width =
         `${((currentQuestion + 1) / quizQuestions.length) * 100}%`;
-
     quizFeedback.textContent = "Select your answer on the map.";
     quizFeedback.style.color = "#ded7ca";
-
     nextQuestionButton.hidden = true;
-
 }
-
 // Start the challenge
-
 startQuizButton.addEventListener("click", () => {
-
     currentQuestion = 0;
     quizScore = 0;
     quizActive = true;
-
     // Restore all historical landmarks
-
     document.querySelector('.mp-filter[data-era="all"]').click();
-
     // Disable filters during the challenge
-
     mapFilters.forEach(button => {
         button.disabled = true;
     });
-
     quizIntro.hidden = true;
     quizPanel.hidden = false;
-
     // Move the challenge above the map
-
     document.getElementById("historical-map")
         .before(quizChallenge);
-
     displayQuestion();
-
     quizChallenge.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
-
 });
-
 // Check the selected landmark
-
 historicalLocations.forEach(location => {
-
     location.marker.on("click", () => {
-
         if (!quizActive || questionAnswered) {
             return;
         }
-
         questionAnswered = true;
-
-        const correctAnswer =
-            quizQuestions[currentQuestion].answer;
-
+        const correctAnswer = quizQuestions[currentQuestion].answer;
         if (location.name === correctAnswer) {
-
             quizScore++;
-
             quizFeedback.textContent =
                 "Correct! Excellent work.";
-
             quizFeedback.style.color = "#b5d6a5";
-
-        } else {
-
+        }
+        else {
             quizFeedback.textContent =
                 `Not quite. The correct answer is ${correctAnswer}.`;
-
             quizFeedback.style.color = "#efb0a1";
-
         }
-
         document.getElementById("mp-score").textContent =
             `Score: ${quizScore}/${quizQuestions.length}`;
-
         nextQuestionButton.hidden = false;
-
         nextQuestionButton.textContent =
             currentQuestion === quizQuestions.length - 1
                 ? "See results"
                 : "Next question →";
-
     });
-
 });
-
 // Continue to the next question
-
 nextQuestionButton.addEventListener("click", () => {
-
     currentQuestion++;
-
     if (currentQuestion < quizQuestions.length) {
-
         displayQuestion();
-
-    } else {
-
-        finishQuiz();
-
     }
-
+    else {
+        finishQuiz();
+    }
 });
-
 // Display final results
-
 function finishQuiz() {
-
     quizActive = false;
-
     document.getElementById("mp-question-number").textContent =
         "CHALLENGE COMPLETE";
-
     document.getElementById("mp-question").textContent =
         `You scored ${quizScore} out of ${quizQuestions.length}!`;
-
     document.getElementById("mp-progress-bar").style.width =
         "100%";
-
     if (quizScore === quizQuestions.length) {
-
         quizFeedback.textContent =
             "Outstanding! You are a true historical explorer.";
-
-    } else if (quizScore >= 3) {
-
+    }
+    else if (quizScore >= 3) {
         quizFeedback.textContent =
             "Well done! Your journey through history is paying off.";
-
-    } else {
-
+    }
+    else {
         quizFeedback.textContent =
             "Keep exploring. History has many more stories to tell.";
-
     }
-
     quizFeedback.style.color = "#c5b28d";
-
     nextQuestionButton.hidden = true;
-
     mapFilters.forEach(button => {
         button.disabled = false;
     });
-
     quizIntro.hidden = false;
-
     startQuizButton.textContent = "Try again";
-
 }

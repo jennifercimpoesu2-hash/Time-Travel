@@ -1,21 +1,19 @@
 // Filter historical figures by era
 const figureFilters = document.querySelectorAll('.fg-filter');
 const figureCards = document.querySelectorAll('.fg-card');
-figureFilters.forEach(function(button) {
-    button.addEventListener('click', function() {
-        figureFilters.forEach(function(filter) {
+figureFilters.forEach(function (button) {
+    button.addEventListener('click', function () {
+        figureFilters.forEach(function (filter) {
             filter.classList.remove('active');
             filter.setAttribute('aria-pressed', 'false');
         });
         button.classList.add('active');
         button.setAttribute('aria-pressed', 'true');
-        figureCards.forEach(function(card) {
+        figureCards.forEach(function (card) {
             card.hidden = button.dataset.era !== 'all' && card.dataset.era !== button.dataset.era;
         });
     });
 });
-
-
 // Interactive historical facts
 const historicalFacts = [
     {
@@ -129,11 +127,9 @@ const historicalFacts = [
         ]
     }
 ];
-
 const factPerson = document.getElementById('fg-fact-person');
 const factButtons = document.querySelectorAll('.fg-fact-progress button');
 let currentFact = 0;
-
 function showHistoricalFact() {
     const person = historicalFacts[Number(factPerson.value)];
     const image = document.getElementById('fg-fact-image');
@@ -142,26 +138,25 @@ function showHistoricalFact() {
     document.getElementById('fg-fact-name').textContent = person.name;
     document.getElementById('fg-fact-text').textContent = person.facts[currentFact];
     document.getElementById('fg-fact-counter').textContent = 'FACT 0' + (currentFact + 1) + ' / 04';
-    factButtons.forEach(function(button, index) {
+    factButtons.forEach(function (button, index) {
         button.classList.toggle('active', index === currentFact);
         button.setAttribute('aria-pressed', String(index === currentFact));
     });
 }
-
-factPerson.addEventListener('change', function() {
+factPerson.addEventListener('change', function () {
     currentFact = 0;
     showHistoricalFact();
 });
-document.getElementById('fg-fact-prev').addEventListener('click', function() {
+document.getElementById('fg-fact-prev').addEventListener('click', function () {
     currentFact = (currentFact + 3) % 4;
     showHistoricalFact();
 });
-document.getElementById('fg-fact-next').addEventListener('click', function() {
+document.getElementById('fg-fact-next').addEventListener('click', function () {
     currentFact = (currentFact + 1) % 4;
     showHistoricalFact();
 });
-factButtons.forEach(function(button) {
-    button.addEventListener('click', function() {
+factButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
         currentFact = Number(button.dataset.fact);
         showHistoricalFact();
     });

@@ -1,272 +1,269 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Historical Map | Time Travel</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Historical Map | Time Travel</title>
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+            href="https://fonts.googleapis.com">
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+        <link rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
-          rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+            rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+        <!-- CSS -->
+        <link rel="stylesheet" href="style.css">
 
-    <!-- Leaflet Map Library -->
-<link rel="stylesheet"
-      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+        <!-- Leaflet Map Library -->
+        <link rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-<link rel="stylesheet" href="map.css">
-    
-  </head>
-  <body>
-      
-      <!-- Shared navigation bar -->
-<nav class="tt-nav" aria-label="Main navigation">
+        <link rel="stylesheet" href="map.css">
 
-    <a href="index.html" class="tt-logo">
-        TIME<span>TRAVEL.</span>
-    </a>
+    </head>
+    <body>
 
-    <button class="tt-menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="tt-nav-links">
-        &#9776;
-    </button>
+        <!-- Shared navigation bar -->
+        <nav class="tt-nav" aria-label="Main navigation">
 
-    <ul class="tt-nav-links" id="tt-nav-links">
+            <a href="index.html" class="tt-logo">
+                TIME<span>TRAVEL.</span>
+            </a>
 
-        <li><a href="index.html">Home</a></li>
+            <button class="tt-menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="tt-nav-links">
+                &#9776;
+            </button>
 
-        <li><a href="historical.html">Historical Periods</a></li>
+            <ul class="tt-nav-links" id="tt-nav-links">
 
-        <li><a href="egypt.html">Ancient Egypt</a></li>
+                <li><a href="index.html">Home</a></li>
 
-        <li><a href="rome.html">Ancient Rome</a></li>
+                <li><a href="historical.html">Historical Periods</a></li>
 
-        <li><a href="ages.html">Middle Ages</a></li>
+                <li><a href="egypt.html">Ancient Egypt</a></li>
 
-        <li><a href="renaissance.html">Renaissance</a></li>
+                <li><a href="rome.html">Ancient Rome</a></li>
 
-        <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="ages.html">Middle Ages</a></li>
 
-        <li><a href="map.html" class="active"
-               aria-current="page">Historical Map</a></li>
+                <li><a href="renaissance.html">Renaissance</a></li>
 
-        <li><a href="figures.html">Historical Figures</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
 
-        <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="map.html" class="active"
+                        aria-current="page">Historical Map</a></li>
 
-    </ul>
+                <li><a href="figures.html">Historical Figures</a></li>
 
-</nav>
+                <li><a href="aboutus.html">About Us</a></li>
+
+            </ul>
+
+        </nav>
 
         <main>
 
-    <!-- Hero Section -->
+            <!-- Hero Section -->
 
-    <section class="mp-hero">
+            <section class="mp-hero">
 
-        <div class="mp-hero-content">
+                <div class="mp-hero-content">
 
-            <h1>History knows<br>no <em>borders.</em></h1>
+                    <h1>History knows<br>no <em>borders.</em></h1>
 
-            <p>
-                Across continents and centuries, discover
-                the extraordinary places that shaped
-                human civilisation.
-            </p>
+                    <p>
+                        Across continents and centuries, discover
+                        the extraordinary places that shaped
+                        human civilisation.
+                    </p>
 
-            <a href="#atlas" class="mp-button">
-                Explore the world &darr;
-            </a>
+                    <a href="#atlas" class="mp-button">
+                        Explore the world &darr;
+                    </a>
 
-        </div>
+                </div>
 
-    </section>
+            </section>
 
-    <!-- Interactive Atlas -->
+            <!-- Interactive Atlas -->
 
-    <section id="atlas" class="mp-atlas">
+            <section id="atlas" class="mp-atlas">
 
-        <span class="mp-label">
-            01 / THE HISTORICAL ATLAS
-        </span>
+                <span class="mp-label">
+                    01 / THE HISTORICAL ATLAS
+                </span>
 
-        <h2>Every place tells a <em>story.</em></h2>
+                <h2>Every place tells a <em>story.</em></h2>
 
-        <p>
-            Explore ancient cities, remarkable monuments
-            and the geographical origins of history.
-        </p>
+                <p>
+                    Explore ancient cities, remarkable monuments
+                    and the geographical origins of history.
+                </p>
 
-        <div class="mp-instruction">
-            <span class="mp-pulse"></span>
-             Select a landmark to begin exploring
-        </div>
+                <div class="mp-instruction">
+                    <span class="mp-pulse"></span>
+                    Select a landmark to begin exploring
+                </div>
 
-        <div class="mp-filters">
+                <div class="mp-filters">
 
-    <button class="mp-filter active"
-            data-era="all" aria-pressed="true">
-        All locations
-    </button>
+                    <button class="mp-filter active"
+                            data-era="all" aria-pressed="true">
+                        All locations
+                    </button>
 
-    <button class="mp-filter"
-            data-era="egypt" aria-pressed="false">
-        Ancient Egypt
-    </button>
+                    <button class="mp-filter"
+                            data-era="egypt" aria-pressed="false">
+                        Ancient Egypt
+                    </button>
 
-    <button class="mp-filter"
-            data-era="rome" aria-pressed="false">
-        Ancient Rome
-    </button>
+                    <button class="mp-filter"
+                            data-era="rome" aria-pressed="false">
+                        Ancient Rome
+                    </button>
 
-    <button class="mp-filter"
-            data-era="medieval" aria-pressed="false">
-        Middle Ages
-    </button>
+                    <button class="mp-filter"
+                            data-era="medieval" aria-pressed="false">
+                        Middle Ages
+                    </button>
 
-    <button class="mp-filter"
-            data-era="renaissance" aria-pressed="false">
-        Renaissance
-    </button>
+                    <button class="mp-filter"
+                            data-era="renaissance" aria-pressed="false">
+                        Renaissance
+                    </button>
 
-</div>
+                </div>
 
-<p id="mp-location-count" aria-live="polite">
-    Showing 12 historical landmarks
-</p>
+                <p id="mp-location-count" aria-live="polite">
+                    Showing 12 historical landmarks
+                </p>
 
+                <div id="historical-map"></div>
 
-        <div id="historical-map"></div>
+                <!-- Interactive Landmark Information -->
 
-<!-- Interactive Landmark Information -->
+                <article class="mp-location-panel" id="mp-location-panel">
 
-<article class="mp-location-panel" id="mp-location-panel">
+                    <div class="mp-location-image">
 
-    <div class="mp-location-image">
+                        <img id="mp-location-image"
+                            src="images/pyramid.jpg"
+                            alt="Great Pyramid of Giza">
 
-        <img id="mp-location-image"
-             src="images/pyramid.jpg"
-             alt="Great Pyramid of Giza">
+                    </div>
 
-    </div>
+                    <div class="mp-location-content">
 
-    <div class="mp-location-content">
+                        <span class="mp-label" id="mp-location-era">
+                            ANCIENT EGYPT / C. 2560 BC
+                        </span>
 
-        <span class="mp-label" id="mp-location-era">
-            ANCIENT EGYPT / C. 2560 BC
-        </span>
+                        <h3 id="mp-location-name">
+                            Great Pyramid of Giza
+                        </h3>
 
-        <h3 id="mp-location-name">
-            Great Pyramid of Giza
-        </h3>
+                        <span id="mp-location-place">
+                            Giza, Egypt
+                        </span>
 
-        <span id="mp-location-place">
-            Giza, Egypt
-        </span>
+                        <p id="mp-location-description">
+                            The last surviving wonder of the ancient
+                            world, built as a monumental tomb for
+                            Pharaoh Khufu.
+                        </p>
 
-        <p id="mp-location-description">
-            The last surviving wonder of the ancient
-            world, built as a monumental tomb for
-            Pharaoh Khufu.
-        </p>
+                        <a id="mp-location-link"
+                                href="egypt.html"
+                                class="mp-button">
+                            Explore this era &rarr;
+                        </a>
 
-        <a id="mp-location-link"
-           href="egypt.html"
-           class="mp-button">
-            Explore this era &rarr;
-        </a>
+                    </div>
 
-    </div>
+                </article>
 
-</article>
+            </section>
 
+            <!-- Historical Geography Challenge -->
 
-    </section>
+            <div class="mp-challenge">
 
+                <div class="mp-challenge-intro">
 
-<!-- Historical Geography Challenge -->
+                    <span class="mp-label">
+                        THE EXPLORER'S CHALLENGE
+                    </span>
 
-<div class="mp-challenge">
+                    <h2>How well do you know the <em>world?</em></h2>
 
-    <div class="mp-challenge-intro">
+                    <p>
+                        Five questions. Twelve landmarks.
+                        One journey through history.
+                    </p>
 
-        <span class="mp-label">
-            THE EXPLORER'S CHALLENGE
-        </span>
+                    <button id="mp-start-quiz" class="mp-button">
+                        Begin the challenge &rarr;
+                    </button>
 
-        <h2>How well do you know the <em>world?</em></h2>
+                </div>
 
-        <p>
-            Five questions. Twelve landmarks.
-            One journey through history.
-        </p>
+                <div id="mp-quiz" hidden>
 
-        <button id="mp-start-quiz" class="mp-button">
-            Begin the challenge &rarr;
-        </button>
+                    <div class="mp-quiz-status">
 
-    </div>
+                        <span id="mp-question-number">
+                            QUESTION 01 / 05
+                        </span>
 
-    <div id="mp-quiz" hidden>
+                        <span id="mp-score">
+                            Score: 0/5
+                        </span>
 
-        <div class="mp-quiz-status">
+                    </div>
 
-            <span id="mp-question-number">
-                QUESTION 01 / 05
-            </span>
+                    <div class="mp-quiz-progress">
+                        <div id="mp-progress-bar"></div>
+                    </div>
 
-            <span id="mp-score">
-                Score: 0/5
-            </span>
+                    <h3 id="mp-question"></h3>
 
-        </div>
+                    <p id="mp-feedback" aria-live="polite">
+                        Select your answer on the map.
+                    </p>
 
-        <div class="mp-quiz-progress">
-            <div id="mp-progress-bar"></div>
-        </div>
+                    <button id="mp-next-question"
+                            class="mp-button" hidden>
+                        Next question &rarr;
+                    </button>
 
-        <h3 id="mp-question"></h3>
+                </div>
 
-        <p id="mp-feedback" aria-live="polite">
-            Select your answer on the map.
-        </p>
+            </div>
 
-        <button id="mp-next-question"
-                class="mp-button" hidden>
-            Next question &rarr;
-        </button>
+        </main>
+        <footer class="ab-footer">
+            <p>TIME<span>TRAVEL.</span></p>
+            <small>
+                An interactive digital museum · Dublin City University · 2026
+            </small>
+        </footer>
 
-    </div>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-</div>
-
-</main>
-<footer class="ab-footer">
-    <p>TIME<span>TRAVEL.</span></p>
-    <small>
-        An interactive digital museum · Dublin City University · 2026
-    </small>
-</footer>
-  
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
-<script src="script.js"></script>
-<script src="map.js"></script>
-  </body>
+        <script src="script.js"></script>
+        <script src="map.js"></script>
+    </body>
 </html>
