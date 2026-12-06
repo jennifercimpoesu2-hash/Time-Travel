@@ -4,7 +4,6 @@
     --ink: #171816;
     --ivory: #e5dccb;
     --gold: #c5b28d;
-
     display: block;
     width: 100%;
     max-width: none;
@@ -48,7 +47,6 @@
     color: var(--gold);
 }
 
-
 /* Hero section */
 
 .idx-main .idx-hero {
@@ -71,8 +69,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background:
-        linear-gradient(#171816e8, #171816a8, #171816),
+    background: linear-gradient(#171816e8, #171816a8, #171816),
         url('images/Homepage.png') center/cover;
     animation: idxZoom 20s alternate infinite;
 }
@@ -95,7 +92,8 @@
     padding-top: 1rem;
     animation: idxEnter 1s both;
 }
- .idx-main .idx-stage .idx-statue {
+
+.idx-main .idx-stage .idx-statue {
     display: block;
     position: absolute;
     bottom: -100px;
@@ -141,7 +139,6 @@
     margin: 1rem auto;
 }
 
-
 /* Shared image styling */
 
 .idx-main .idx-side img,
@@ -159,7 +156,6 @@
 .idx-main .idx-side img {
     aspect-ratio: 4 / 5;
 }
-
 
 /* Homepage buttons */
 
@@ -181,7 +177,6 @@
     background: var(--ivory);
     color: var(--ink);
 }
-
 
 /* General sections */
 
@@ -206,22 +201,20 @@
     margin-bottom: 2rem;
 }
 
-
 /* Interactive Time Machine */
 
 .idx-main .idx-machine {
     text-align: center;
-     padding-bottom: 2rem;
+    padding-bottom: 2rem;
 }
 
- .idx-main .idx-machine-grid {
+.idx-main .idx-machine-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: 4rem;
     margin-top: 90px;
 }
-
 
 .idx-main .idx-machine-grid > :first-child {
     min-width: 0;
@@ -325,7 +318,6 @@
     object-position: center 20%;
 }
 
-
 /* The four historical eras */
 
 .idx-main .idx-era {
@@ -363,7 +355,6 @@
     font-size: clamp(2rem, 5vw, 4rem);
     margin: 1rem 0;
 }
-
 
 /* Echoes of the Past */
 
@@ -403,7 +394,6 @@
     color: #e7ddc7;
 }
 
-
 /* History Beyond the Pages */
 
 .idx-main .idx-more-grid {
@@ -438,16 +428,17 @@
     font-size: 0.8rem;
 }
 
-
 /* Animations */
 
 @keyframes idxZoom {
+
     to {
         transform: scale(1.12);
     }
 }
 
 @keyframes idxEnter {
+
     from {
         opacity: 0;
         transform: translateY(25px);
@@ -460,6 +451,7 @@
 }
 
 @keyframes idxDestinationChange {
+
     from {
         opacity: 0.3;
     }
@@ -488,7 +480,6 @@
 .idx-main .idx-destination .idx-changing {
     animation: idxDestinationChange 0.5s both;
 }
-
 
 /* Responsive design */
 
@@ -561,7 +552,6 @@
         min-height: auto;
     }
 }
-
 
 /* Accessibility */
 

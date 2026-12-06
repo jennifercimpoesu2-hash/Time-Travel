@@ -4,15 +4,7 @@ body {
     background: #171816;
     color: #e5dccb;
 }
-.tl-card img[src*="jesus-crucifixion"] {
-    width: 100%;
-    height: auto;
-    max-height: none;
-    aspect-ratio: auto;
-    object-fit: contain;
-    object-position: center;
-    display: block;
-}
+
 .tl-hero {
     min-height: 90vh;
     display: flex;
@@ -20,8 +12,7 @@ body {
     justify-content: center;
     text-align: center;
     padding: 80px 8%;
-    background:
-    linear-gradient(
+    background: linear-gradient(
         rgba(23, 24, 22, 0.40),
         rgba(23, 24, 22, 0.85)
     ),
@@ -315,7 +306,6 @@ body {
     }
 }
 
-
 /* ========================================
    THE SOUND OF TIME
 ======================================== */
@@ -584,6 +574,7 @@ body {
 /* Responsive music player */
 
 @media (max-width: 850px) {
+
     .tl-music-player {
         grid-template-columns: 1fr;
         gap: 30px;
@@ -598,6 +589,7 @@ body {
 }
 
 @media (max-width: 480px) {
+
     .tl-music {
         padding: 65px 5%;
     }
@@ -615,7 +607,6 @@ body {
         font-size: 20px;
     }
 }
-
 
 /* ========================================
    THEN & NOW EXHIBITION
@@ -907,6 +898,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .tl-event.tl-reveal {
         opacity: 1;
         transform: none;
@@ -921,6 +913,23 @@ body {
 .tl-card img[src="images/mona-lisa.jpg"] {
     object-position: center 20%;
 }
+
+.tl-card img[src*="jesus-crucifixion"] {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
 /* Early Christianity */
-.tl-christian .tl-era { letter-spacing: 2px; }
-.tl-christian .tl-date { font-size: clamp(26px, 3.5vw, 48px); }
+
+.tl-christian .tl-era {
+    letter-spacing: 2px;
+}
+
+.tl-christian .tl-date {
+    font-size: clamp(26px, 3.5vw, 48px);
+}

@@ -1,4 +1,3 @@
-
 .rome-main {
     background: #171816;
     color: #e5dccb;
@@ -34,8 +33,7 @@
     display: flex;
     align-items: center;
     padding: 8%;
-    background:
-        linear-gradient(90deg, rgba(23, 24, 22, 0.85),
+    background: linear-gradient(90deg, rgba(23, 24, 22, 0.85),
         rgba(23, 24, 22, 0.10)),
         url("images/roma.jpeg") center/cover no-repeat;
     border: none;
@@ -67,7 +65,6 @@
 /* Buttons */
 
 .rome-hero-button,
-.rome-navigation a,
 #rome-convert-button {
     padding: 16px 28px;
     border: 1px solid #c5b28d;
@@ -76,8 +73,7 @@
     transition: 0.3s;
 }
 
-.rome-hero-button,
-.rome-navigation a {
+.rome-hero-button {
     display: inline-block;
 }
 
@@ -86,7 +82,6 @@
 }
 
 .rome-hero-button:hover,
-.rome-navigation a:hover,
 #rome-convert-button:hover {
     background: #c5b28d;
     color: #171816;
@@ -97,7 +92,6 @@
 .rome-introduction,
 .rome-daily-life,
 .rome-monuments,
-.rome-explore,
 .rome-numeral-section {
     padding: 100px 8%;
 }
@@ -120,7 +114,6 @@
 .rome-introduction .rome-label,
 .rome-daily-life .rome-label,
 .rome-monuments .rome-label,
-.rome-explore .rome-label,
 .rome-numeral-section .rome-label {
     letter-spacing: 3px;
 }
@@ -177,22 +170,18 @@
 /* Dark sections */
 
 .rome-monuments,
-.rome-explore,
-.rome-numeral-section,
-.rome-footer {
+.rome-numeral-section {
     background: #171816;
     color: #e5dccb;
 }
 
 .rome-monuments h2,
-.rome-explore h2,
 .rome-numeral-section h2 {
     font-size: clamp(36px, 5vw, 70px);
     margin: 25px 0;
 }
 
 .rome-monuments h2 em,
-.rome-explore h2 em,
 .rome-numeral-section h2 em {
     color: #c5b28d;
 }
@@ -436,8 +425,7 @@
 }
 
 #rome-numeral-message,
-.rome-converter-note,
-.rome-footer p {
+.rome-converter-note {
     color: #b8b0a3;
     line-height: 1.8;
 }
@@ -449,44 +437,7 @@
 
 /* Continue exploring */
 
-.rome-explore,
-.rome-footer {
-    text-align: center;
-}
-
-.rome-explore p {
-    max-width: 550px;
-    margin: 25px auto;
-    color: #b8b0a3;
-    line-height: 1.8;
-}
-
-.rome-navigation {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 35px;
-}
-
 /* Footer */
-
-.rome-footer {
-    width: 100%;
-    padding: 50px 8%;
-    border-top: 1px solid #c5b28d33;
-}
-
-.rome-footer h3 {
-    font-family: 'Bodoni Moda', serif;
-    font-weight: 500;
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.rome-footer p {
-    font-size: 12px;
-}
 
 /* Scroll animation */
 
@@ -495,6 +446,7 @@
 }
 
 @keyframes romeSectionReveal {
+
     from {
         opacity: 0.3;
         transform: translateY(25px);
@@ -509,6 +461,7 @@
 /* Responsive layout */
 
 @media (max-width: 768px) {
+
     .rome-introduction,
     .rome-daily-life,
     .rome-monuments-grid,
@@ -519,7 +472,6 @@
     .rome-introduction,
     .rome-daily-life,
     .rome-monuments,
-    .rome-explore,
     .rome-numeral-section {
         padding: 60px 6%;
     }
@@ -540,10 +492,6 @@
 
     .rome-monument-card img {
         height: 350px;
-    }
-
-    .rome-navigation {
-        gap: 15px;
     }
 
     .rome-dialog-content,
@@ -569,6 +517,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .rome-main *,
     .rome-main *::before,
     .rome-main *::after {
@@ -577,6 +526,7 @@
         scroll-behavior: auto !important;
     }
 }
+
 /* Gladiator Arena Explorer */
 
 .rome-gladiator-section {
@@ -774,6 +724,7 @@
 }
 
 @keyframes romeGladiatorReveal {
+
     from {
         opacity: 0.3;
         transform: translateY(15px);
@@ -788,6 +739,7 @@
 /* Responsive design */
 
 @media (max-width: 768px) {
+
     .rome-gladiator-section {
         padding: 60px 6%;
     }
@@ -817,6 +769,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .rome-gladiator-changing {
         animation: none;
     }

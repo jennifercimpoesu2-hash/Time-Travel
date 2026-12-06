@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -20,8 +19,7 @@ body {
     display: flex;
     align-items: center;
     padding: 8%;
-    background:
-        linear-gradient(90deg, rgba(23, 24, 22, 0.95),
+    background: linear-gradient(90deg, rgba(23, 24, 22, 0.95),
         rgba(23, 24, 22, 0.15)),
         url("images/renaissance.jpg");
     background-size: cover;
@@ -73,7 +71,6 @@ body {
     background: #c5b28d;
     color: #171816;
 }
-
 
 /* Renaissance introduction */
 
@@ -133,6 +130,7 @@ body {
 }
 
 @media (max-width: 768px) {
+
     .ren-intro {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -295,6 +293,7 @@ body {
 /* Responsive gallery */
 
 @media (max-width: 768px) {
+
     .ren-gallery-grid {
         grid-template-columns: 1fr;
         gap: 50px;
@@ -425,6 +424,7 @@ body {
 /* Responsive painting explorer */
 
 @media (max-width: 768px) {
+
     .ren-explorer {
         padding: 60px 6%;
     }
@@ -714,7 +714,6 @@ body {
     }
 }
 
-
 /* =========================================
    RENAISSANCE FASHION EXHIBITION
    ========================================= */
@@ -891,7 +890,6 @@ body {
     .ren-fashion-portrait img {
         height: 500px;
     }
-
 }
 
 @media (max-width: 768px) {
@@ -916,7 +914,6 @@ body {
     .ren-fashion-heading {
         margin-bottom: 35px;
     }
-
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -925,9 +922,7 @@ body {
     .ren-fashion-portrait img {
         transition: none;
     }
-
 }
-
 
 /* =========================================
    RENAISSANCE TEXTILE COLLECTION
@@ -1117,7 +1112,6 @@ body {
         max-height: 200px;
         opacity: 1;
     }
-
 }
 
 .ren-textile-hint {
@@ -1156,7 +1150,6 @@ body {
     .ren-textile-title {
         font-size: 32px;
     }
-
 }
 
 /* Accessibility */
@@ -1169,9 +1162,7 @@ body {
     .ren-textile-status {
         transition: none;
     }
-
 }
-
 
 /* =========================================
    RENAISSANCE BEAUTY EXHIBITION
@@ -1384,7 +1375,6 @@ body {
     .ren-beauty-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
 
 /* Mobile layout */
@@ -1402,7 +1392,6 @@ body {
     .ren-beauty-card {
         height: 450px;
     }
-
 }
 
 /* Reduced motion accessibility */
@@ -1413,7 +1402,6 @@ body {
     .ren-beauty-front img {
         transition: none;
     }
-
 }
 
 /* Safari 3D card rendering fix */

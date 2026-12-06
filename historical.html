@@ -1,87 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Historical Periods | Time Travel</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Historical Periods | Time Travel</title>
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+            href="https://fonts.googleapis.com">
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+        <link rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
-          rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+            rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="historical.css">
-    
-  </head>
-  <body>
-      
-      <!-- Shared navigation bar -->
-<nav class="tt-nav" aria-label="Main navigation">
+        <!-- CSS -->
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="historical.css">
 
-    <a href="index.html" class="tt-logo">
-        TIME<span>TRAVEL.</span>
-    </a>
+    </head>
+    <body>
 
-    <button class="tt-menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="tt-nav-links">
-        &#9776;
-    </button>
+        <!-- Shared navigation bar -->
+        <nav class="tt-nav" aria-label="Main navigation">
 
-    <ul class="tt-nav-links" id="tt-nav-links">
+            <a href="index.html" class="tt-logo">
+                TIME<span>TRAVEL.</span>
+            </a>
 
-        <li><a href="index.html">Home</a></li>
+            <button class="tt-menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="tt-nav-links">
+                &#9776;
+            </button>
 
-        <li><a href="historical.html" class="active"
-               aria-current="page">Historical Periods</a></li>
+            <ul class="tt-nav-links" id="tt-nav-links">
 
-        <li><a href="egypt.html">Ancient Egypt</a></li>
+                <li><a href="index.html">Home</a></li>
 
-        <li><a href="rome.html">Ancient Rome</a></li>
+                <li><a href="historical.html" class="active"
+                        aria-current="page">Historical Periods</a></li>
 
-        <li><a href="ages.html">Middle Ages</a></li>
+                <li><a href="egypt.html">Ancient Egypt</a></li>
 
-        <li><a href="renaissance.html">Renaissance</a></li>
+                <li><a href="rome.html">Ancient Rome</a></li>
 
-        <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="ages.html">Middle Ages</a></li>
 
-        <li><a href="map.html">Historical Map</a></li>
+                <li><a href="renaissance.html">Renaissance</a></li>
 
-        <li><a href="figures.html">Historical Figures</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
 
-        <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="map.html">Historical Map</a></li>
 
-    </ul>
+                <li><a href="figures.html">Historical Figures</a></li>
 
-</nav>
-  
-    <main class="hp-main">
-<section class="hp-hero"><div><small>01 / THE DIGITAL MUSEUM</small><h1>A world in<br><em>constant change.</em></h1><p>Four eras. Thousands of years. One extraordinary journey.</p><a class="hp-button" href="#compare">Explore history ↓</a></div></section>
-<section class="hp-section hp-light" id="compare"><small>02 / ACROSS CIVILISATIONS</small><h2>Compare <em>civilisations.</em></h2><p>Choose two eras to explore their differences.</p><div class="hp-two"><div><label for="left-era">First civilisation</label><select id="left-era"></select><article id="left-card"></article></div><div><label for="right-era">Second civilisation</label><select id="right-era"></select><article id="right-card"></article></div></div></section>
-<section class="hp-section"><small>03 / A CHANGING WORLD</small><h2>Evolution <em>through time.</em></h2><p>Explore how everyday life and achievements changed across the centuries.</p><div id="categories" class="hp-controls"></div><div id="evolution" class="hp-four"></div></section>
-<section class="hp-section hp-light"><small>04 / TEST YOUR KNOWLEDGE</small><h2>Historical artefact <em>challenge.</em></h2><div class="hp-two"><img id="artefact" alt="Historical artefact to identify"><div><p id="quiz-count"></p><h3>Which era does this belong to?</h3><div id="quiz-options" class="hp-controls"></div><p id="feedback" aria-live="polite"></p><button id="next" disabled>Next artefact →</button></div></div></section>
-<section class="hp-section"><small>05 / YOUR HISTORICAL DESTINATION</small><h2>Which era do <em>you belong in?</em></h2><p>Answer five questions to discover your historical destination.</p><div class="hp-person" id="person"><p id="person-count"></p><h3 id="question"></h3><div id="person-options" class="hp-controls"></div></div><div id="result" class="hp-person" hidden></div></section>
-</main><footer class="ab-footer">
-    <p>TIME<span>TRAVEL.</span></p>
-    <small>
-        An interactive digital museum · Dublin City University · 2026
-    </small>
-</footer>
-<script src="historical.js"></script>
-<script src="script.js"></script>
-  </body>
+                <li><a href="aboutus.html">About Us</a></li>
+
+            </ul>
+
+        </nav>
+
+        <main class="hp-main">
+            <section class="hp-hero">
+                <div><small>01 / THE DIGITAL MUSEUM</small><h1>A world in<br><em>constant change.</em></h1>
+                    <p>Four eras. Thousands of years. One extraordinary journey.</p><a class="hp-button" href="#compare">Explore history ↓</a></div>
+            </section>
+            <section class="hp-section hp-light" id="compare"><small>02 / ACROSS CIVILISATIONS</small><h2>Compare <em>civilisations.</em></h2>
+                <p>Choose two eras to explore their differences.</p>
+                <div class="hp-two">
+                    <div><label for="left-era">First civilisation</label><select id="left-era"></select><article id="left-card"></article>
+                    </div>
+                    <div><label for="right-era">Second civilisation</label><select id="right-era"></select><article id="right-card"></article>
+                    </div>
+                </div>
+            </section>
+            <section class="hp-section"><small>03 / A CHANGING WORLD</small><h2>Evolution <em>through time.</em></h2>
+                <p>Explore how everyday life and achievements changed across the centuries.</p>
+                <div id="categories" class="hp-controls"></div>
+                <div id="evolution" class="hp-four"></div>
+            </section>
+            <section class="hp-section hp-light"><small>04 / TEST YOUR KNOWLEDGE</small><h2>Historical artefact <em>challenge.</em></h2>
+                <div class="hp-two"><img id="artefact" alt="Historical artefact to identify"><div>
+                        <p id="quiz-count"></p>
+                        <h3>Which era does this belong to?</h3>
+                        <div id="quiz-options" class="hp-controls"></div>
+                        <p id="feedback" aria-live="polite"></p><button id="next" disabled>Next artefact →</button></div>
+                </div>
+            </section>
+            <section class="hp-section"><small>05 / YOUR HISTORICAL DESTINATION</small><h2>Which era do <em>you belong in?</em></h2>
+                <p>Answer five questions to discover your historical destination.</p>
+                <div class="hp-person" id="person">
+                    <p id="person-count"></p>
+                    <h3 id="question"></h3>
+                    <div id="person-options" class="hp-controls"></div>
+                </div>
+                <div id="result" class="hp-person" hidden></div>
+            </section>
+        </main>
+        <footer class="ab-footer">
+            <p>TIME<span>TRAVEL.</span></p>
+            <small>
+                An interactive digital museum · Dublin City University · 2026
+            </small>
+        </footer>
+        <script src="historical.js"></script>
+        <script src="script.js"></script>
+    </body>
 </html>

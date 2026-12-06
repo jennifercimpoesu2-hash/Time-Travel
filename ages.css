@@ -26,8 +26,7 @@
     display: flex;
     align-items: center;
     padding: 8%;
-    background:
-        linear-gradient(90deg, rgba(23, 24, 22, 0.85),
+    background: linear-gradient(90deg, rgba(23, 24, 22, 0.85),
         rgba(23, 24, 22, 0.10)),
         url("images/agestitle.png");
     background-size: cover;
@@ -303,6 +302,7 @@
 }
 
 @keyframes medSectionReveal {
+
     from {
         opacity: 0.3;
         transform: translateY(25px);
@@ -317,6 +317,7 @@
 /* Responsive layout */
 
 @media (max-width: 768px) {
+
     .med-introduction,
     .med-daily-life,
     .med-monuments-grid {
@@ -359,6 +360,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .med-main *,
     .med-main *::before,
     .med-main *::after {
@@ -367,6 +369,7 @@
         scroll-behavior: auto !important;
     }
 }
+
 /* Medieval Interactive Sections */
 
 .med-medicine-section,
@@ -598,6 +601,7 @@
 }
 
 @keyframes medContentReveal {
+
     from {
         opacity: 0.3;
         transform: translateY(15px);
@@ -618,6 +622,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .med-content-changing {
         animation: none;
     }
@@ -631,6 +636,7 @@
 /* Responsive Design */
 
 @media (max-width: 1100px) {
+
     .med-society-layout {
         grid-template-columns: 1fr;
         gap: 50px;
@@ -644,6 +650,7 @@
 }
 
 @media (max-width: 768px) {
+
     .med-medicine-section,
     .med-society-section {
         padding: 60px 6%;
@@ -670,54 +677,6 @@
 }
 
 /* Closing Section */
-
-.ab-closing {
-    background: #e5dccb;
-    color: #171816;
-    padding: 110px 8%;
-    text-align: center;
-}
-
-.ab-closing .ab-label {
-    color: #796747;
-}
-
-.ab-closing h2 {
-    font-family: "Bodoni Moda", serif;
-    font-size: clamp(45px, 6vw, 90px);
-    font-weight: 400;
-    line-height: 1.1;
-    margin: 30px 0;
-}
-
-.ab-closing h2 em {
-    color: #796747;
-}
-
-.ab-closing p {
-    max-width: 550px;
-    margin: 0 auto 35px;
-    font-family: "Inter", sans-serif;
-    line-height: 1.8;
-    color: #49483f;
-}
-
-.ab-closing-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.ab-closing .ab-button {
-    color: #46382b;
-    border-color: #796747;
-}
-
-.ab-closing .ab-button:hover {
-    background: #46382b;
-    color: #e5dccb;
-}
 
 /* Footer */
 
@@ -747,14 +706,4 @@
 }
 
 @media (max-width: 768px) {
-
-    .ab-closing {
-        padding: 70px 6%;
-    }
-
-    .ab-closing-links {
-        flex-direction: column;
-        align-items: center;
-    }
-
 }

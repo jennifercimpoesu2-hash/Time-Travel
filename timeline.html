@@ -1,1003 +1,998 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Historical Timeline | Time Travel</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Historical Timeline | Time Travel</title>
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+            href="https://fonts.googleapis.com">
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+        <link rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
-          rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+            rel="stylesheet">
 
-    <!-- CSS -->
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="timeline.css">
-    
-  </head>
-  <body>
-      
-      <!-- Shared navigation bar -->
-<nav class="tt-nav" aria-label="Main navigation">
+        <!-- CSS -->
 
-    <a href="index.html" class="tt-logo">
-        TIME<span>TRAVEL.</span>
-    </a>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="timeline.css">
 
-    <button class="tt-menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="tt-nav-links">
-        &#9776;
-    </button>
+    </head>
+    <body>
 
-    <ul class="tt-nav-links" id="tt-nav-links">
+        <!-- Shared navigation bar -->
+        <nav class="tt-nav" aria-label="Main navigation">
 
-        <li><a href="index.html">Home</a></li>
+            <a href="index.html" class="tt-logo">
+                TIME<span>TRAVEL.</span>
+            </a>
 
-        <li><a href="historical.html">Historical Periods</a></li>
+            <button class="tt-menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="tt-nav-links">
+                &#9776;
+            </button>
 
-        <li><a href="egypt.html">Ancient Egypt</a></li>
+            <ul class="tt-nav-links" id="tt-nav-links">
 
-        <li><a href="rome.html">Ancient Rome</a></li>
+                <li><a href="index.html">Home</a></li>
 
-        <li><a href="ages.html">Middle Ages</a></li>
+                <li><a href="historical.html">Historical Periods</a></li>
 
-        <li><a href="renaissance.html">Renaissance</a></li>
+                <li><a href="egypt.html">Ancient Egypt</a></li>
 
-        <li><a href="timeline.html" class="active"
-               aria-current="page">Timeline</a></li>
+                <li><a href="rome.html">Ancient Rome</a></li>
 
-        <li><a href="map.html">Historical Map</a></li>
+                <li><a href="ages.html">Middle Ages</a></li>
 
-        <li><a href="figures.html">Historical Figures</a></li>
+                <li><a href="renaissance.html">Renaissance</a></li>
 
-        <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="timeline.html" class="active"
+                        aria-current="page">Timeline</a></li>
 
-    </ul>
+                <li><a href="map.html">Historical Map</a></li>
 
-</nav>
+                <li><a href="figures.html">Historical Figures</a></li>
+
+                <li><a href="aboutus.html">About Us</a></li>
+
+            </ul>
+
+        </nav>
 
         <main>
 
-    <!-- Hero Section -->
-    <section class="tl-hero">
+            <!-- Hero Section -->
+            <section class="tl-hero">
 
-        <div class="tl-hero-content">
+                <div class="tl-hero-content">
 
-            <h1>A journey<br>through <em>time.</em></h1>
-
-            <p>
-                Thousands of years of human history.
-                Extraordinary civilisations, revolutionary ideas
-                and defining moments that shaped the world
-                we know today.
-            </p>
-
-            <a href="#timeline" class="tl-button">
-                Discover history &darr;
-            </a>
-
-        </div>
-
-    </section>
-
-    <!-- Interactive Timeline -->
-    <section id="timeline" class="tl-exhibition">
-
-        <span class="tl-label">01 / THROUGH THE AGES</span>
-
-        <h2>History in motion.</h2>
-
-        <p>Explore the moments that changed everything.</p>
-
-        <!-- Era filter buttons -->
-<div class="tl-filters">
-
-    <button class="tl-filter active" data-era="all"
-            aria-pressed="true">All Eras</button>
-
-    <button class="tl-filter" data-era="egypt"
-            aria-pressed="false">Ancient Egypt</button>
-
-    <button class="tl-filter" data-era="rome"
-            aria-pressed="false">Ancient Rome</button>
-
-    <button class="tl-filter" data-era="christian" aria-pressed="false">Early Christianity</button>
-
-    <button class="tl-filter" data-era="medieval"
-            aria-pressed="false">Middle Ages</button>
-
-    <button class="tl-filter" data-era="renaissance"
-            aria-pressed="false">Renaissance</button>
-
-</div>
-
-<!-- Historical events -->
-<div class="tl-track">
-      <!-- Unification of Egypt -->
-<article class="tl-event" data-era="egypt">
-
-    <div class="tl-date">3100 BC</div>
-
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/narmer.jpg"
-             alt="The ancient Egyptian Narmer Palette"
-             loading="lazy">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">ANCIENT EGYPT</span>
-
-            <h3>The Unification of Egypt</h3>
-
-            <p>
-                The beginning of one of the world's
-                greatest ancient civilisations.
-            </p>
-
-            <details>
-
-                <summary>Discover more</summary>
-
-                <p>
-                    Around 3100 BC, King Narmer is traditionally
-                    credited with uniting Upper and Lower Egypt,
-                    establishing the foundations of a unified
-                    Egyptian kingdom.
-                </p>
-
-                <a href="egypt.html">
-                    Explore Ancient Egypt &rarr;
-                </a>
-
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-    <!-- Event 01 -->
-    <article class="tl-event" data-era="egypt">
-
-        <div class="tl-date">2560 BC</div>
-
-        <div class="tl-dot"></div>
-
-        <div class="tl-card">
-
-            <img src="images/pyramid.jpg"
-                 alt="The Great Pyramid of Giza">
-
-            <div class="tl-card-content">
-
-                <span class="tl-era">ANCIENT EGYPT</span>
-
-                <h3>The Great Pyramid of Giza</h3>
-
-                <p>
-                    An extraordinary achievement of ancient
-                    engineering, built for Pharaoh Khufu.
-                </p>
-
-                <details>
-                    <summary>Discover more</summary>
+                    <h1>A journey<br>through <em>time.</em></h1>
 
                     <p>
-                        Completed around 2560 BC, the Great
-                        Pyramid remained the tallest
-                        human-made structure in the world
-                        for thousands of years.
+                        Thousands of years of human history.
+                        Extraordinary civilisations, revolutionary ideas
+                        and defining moments that shaped the world
+                        we know today.
                     </p>
 
-                    <a href="egypt.html">
-                        Explore Ancient Egypt &rarr;
+                    <a href="#timeline" class="tl-button">
+                        Discover history &darr;
                     </a>
-                </details>
 
-            </div>
+                </div>
 
-        </div>
+            </section>
 
-    </article>
+            <!-- Interactive Timeline -->
+            <section id="timeline" class="tl-exhibition">
 
-    <!-- Tutankhamun becomes pharaoh -->
-<article class="tl-event" data-era="egypt">
+                <span class="tl-label">01 / THROUGH THE AGES</span>
 
-    <div class="tl-date">1332 BC</div>
+                <h2>History in motion.</h2>
 
-    <div class="tl-dot"></div>
+                <p>Explore the moments that changed everything.</p>
 
-    <div class="tl-card">
+                <!-- Era filter buttons -->
+                <div class="tl-filters">
 
-        <img src="images/tutankhamun.jpg"
-             alt="The golden funerary mask of Tutankhamun"
-             loading="lazy">
+                    <button class="tl-filter active" data-era="all"
+                            aria-pressed="true">All Eras</button>
 
-        <div class="tl-card-content">
+                    <button class="tl-filter" data-era="egypt"
+                            aria-pressed="false">Ancient Egypt</button>
 
-            <span class="tl-era">ANCIENT EGYPT</span>
+                    <button class="tl-filter" data-era="rome"
+                            aria-pressed="false">Ancient Rome</button>
 
-            <h3>The Boy King</h3>
+                    <button class="tl-filter" data-era="christian" aria-pressed="false">Early Christianity</button>
 
-            <p>
-                Tutankhamun ascends the Egyptian throne
-                at approximately nine years old.
-            </p>
+                    <button class="tl-filter" data-era="medieval"
+                            aria-pressed="false">Middle Ages</button>
 
-            <details>
+                    <button class="tl-filter" data-era="renaissance"
+                            aria-pressed="false">Renaissance</button>
 
-                <summary>Discover more</summary>
+                </div>
 
-                <p>
-                    Tutankhamun restored traditional Egyptian
-                    religious practices during his short reign.
-                    The discovery of his tomb in 1922 revealed
-                    extraordinary treasures and provided valuable
-                    insights into ancient Egyptian life.
-                </p>
+                <!-- Historical events -->
+                <div class="tl-track">
+                    <!-- Unification of Egypt -->
+                    <article class="tl-event" data-era="egypt">
 
-                <a href="egypt.html">
-                    Explore Ancient Egypt &rarr;
-                </a>
+                        <div class="tl-date">3100 BC</div>
 
-            </details>
+                        <div class="tl-dot"></div>
 
-        </div>
+                        <div class="tl-card">
 
-    </div>
+                            <img src="images/narmer.jpg"
+                                alt="The ancient Egyptian Narmer Palette"
+                                loading="lazy">
 
-</article>
+                            <div class="tl-card-content">
 
-    <!-- Event 02 -->
-    <article class="tl-event" data-era="rome">
+                                <span class="tl-era">ANCIENT EGYPT</span>
 
-        <div class="tl-date">753 BC</div>
+                                <h3>The Unification of Egypt</h3>
 
-        <div class="tl-dot"></div>
+                                <p>
+                                    The beginning of one of the world's
+                                    greatest ancient civilisations.
+                                </p>
 
-        <div class="tl-card">
+                                <details>
 
-            <img src="images/founding-rome.jpg"
-                 alt="Historical depiction of ancient Rome">
+                                    <summary>Discover more</summary>
 
-            <div class="tl-card-content">
+                                    <p>
+                                        Around 3100 BC, King Narmer is traditionally
+                                        credited with uniting Upper and Lower Egypt,
+                                        establishing the foundations of a unified
+                                        Egyptian kingdom.
+                                    </p>
 
-                <span class="tl-era">ANCIENT ROME</span>
+                                    <a href="egypt.html">
+                                        Explore Ancient Egypt &rarr;
+                                    </a>
 
-                <h3>The Founding of Rome</h3>
+                                </details>
 
-                <p>
-                    The legendary beginning of one of
-                    history's most influential civilisations.
-                </p>
+                            </div>
 
-                <details>
-                    <summary>Discover more</summary>
+                        </div>
+
+                    </article>
+
+                    <!-- Event 01 -->
+                    <article class="tl-event" data-era="egypt">
+
+                        <div class="tl-date">2560 BC</div>
+
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/pyramid.jpg"
+                                alt="The Great Pyramid of Giza">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">ANCIENT EGYPT</span>
+
+                                <h3>The Great Pyramid of Giza</h3>
+
+                                <p>
+                                    An extraordinary achievement of ancient
+                                    engineering, built for Pharaoh Khufu.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Completed around 2560 BC, the Great
+                                        Pyramid remained the tallest
+                                        human-made structure in the world
+                                        for thousands of years.
+                                    </p>
+
+                                    <a href="egypt.html">
+                                        Explore Ancient Egypt &rarr;
+                                    </a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Tutankhamun becomes pharaoh -->
+                    <article class="tl-event" data-era="egypt">
+
+                        <div class="tl-date">1332 BC</div>
+
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/tutankhamun.jpg"
+                                alt="The golden funerary mask of Tutankhamun"
+                                loading="lazy">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">ANCIENT EGYPT</span>
+
+                                <h3>The Boy King</h3>
+
+                                <p>
+                                    Tutankhamun ascends the Egyptian throne
+                                    at approximately nine years old.
+                                </p>
+
+                                <details>
+
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Tutankhamun restored traditional Egyptian
+                                        religious practices during his short reign.
+                                        The discovery of his tomb in 1922 revealed
+                                        extraordinary treasures and provided valuable
+                                        insights into ancient Egyptian life.
+                                    </p>
+
+                                    <a href="egypt.html">
+                                        Explore Ancient Egypt &rarr;
+                                    </a>
+
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Event 02 -->
+                    <article class="tl-event" data-era="rome">
+
+                        <div class="tl-date">753 BC</div>
+
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/founding-rome.jpg"
+                                alt="Historical depiction of ancient Rome">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">ANCIENT ROME</span>
+
+                                <h3>The Founding of Rome</h3>
+
+                                <p>
+                                    The legendary beginning of one of
+                                    history's most influential civilisations.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        According to Roman tradition, Rome
+                                        was founded by Romulus in 753 BC.
+                                        The settlement eventually developed
+                                        into a powerful republic and empire.
+                                    </p>
+
+                                    <a href="rome.html">
+                                        Explore Ancient Rome &rarr;
+                                    </a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Assassination of Julius Caesar -->
+                    <article class="tl-event" data-era="rome">
+
+                        <div class="tl-date">44 BC</div>
+
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/caesar.jpg"
+                                alt="Painting of the assassination of Julius Caesar"
+                                loading="lazy">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">ANCIENT ROME</span>
+
+                                <h3>The Fall of Caesar</h3>
+
+                                <p>
+                                    The assassination of Julius Caesar marks
+                                    a turning point in Roman history.
+                                </p>
+
+                                <details>
+
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        On 15 March 44 BC, Julius Caesar was
+                                        assassinated by Roman senators who feared
+                                        his growing political power. His death
+                                        triggered civil wars that eventually led
+                                        to the rise of the Roman Empire.
+                                    </p>
+
+                                    <a href="rome.html">
+                                        Explore Ancient Rome &rarr;
+                                    </a>
+
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="tl-event tl-christian" data-era="rome" data-topic="christian">
+                        <div class="tl-date">6–4 BC</div>
+                        <div class="tl-dot"></div>
+                        <div class="tl-card">
+                            <img src="images/jesus-birth.jpeg" alt="Artistic depiction of the Nativity" loading="lazy">
+                            <div class="tl-card-content">
+                                <span class="tl-era">EARLY CHRISTIANITY / ROMAN ERA</span>
+                                <h3>The Birth of Jesus Christ</h3>
+                                <p>Jesus of Nazareth was born during the reign of Herod the Great.</p>
+                                <details><summary>Discover more</summary><p>The Gospels of Matthew and Luke describe his birth in Bethlehem. Christians celebrate the Nativity at Christmas. Historians commonly estimate his birth around 6–4 BC, although the exact date is uncertain.</p>
+                                    <a href="figures.html#jesus">Discover Jesus Christ &rarr;</a>
+                                </details>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tl-event tl-christian" data-era="rome" data-topic="christian">
+                        <div class="tl-date">30–33 AD</div>
+                        <div class="tl-dot"></div>
+                        <div class="tl-card">
+                            <img src="images/jesus-crucifixion.jpeg" alt="Artistic depiction of the Crucifixion" loading="lazy">
+                            <div class="tl-card-content">
+                                <span class="tl-era">EARLY CHRISTIANITY / ROMAN ERA</span>
+                                <h3>The Crucifixion of Jesus Christ</h3>
+                                <p>Jesus was crucified in Jerusalem under the Roman governor Pontius Pilate.</p>
+                                <details><summary>Discover more</summary><p>Historians commonly propose AD 30 or 33 for his death. Christians believe that Jesus died for humanity’s sins and rose from the dead, beliefs central to Christianity.</p>
+                                    <a href="figures.html#jesus">Discover Jesus Christ &rarr;</a>
+                                </details>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Opening of the Colosseum -->
+
+                    <article class="tl-event" data-era="rome">
+
+                        <div class="tl-date">80 AD</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/colosseum-now.jpg"
+                                alt="The Colosseum in Rome">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">ANCIENT ROME</span>
+
+                                <h3>Opening of the Colosseum</h3>
+
+                                <p>
+                                    Rome unveils its magnificent amphitheatre,
+                                    a symbol of imperial power and engineering.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Inaugurated under Emperor Titus, the Colosseum
+                                        hosted gladiatorial contests, animal hunts
+                                        and public spectacles.
+                                    </p>
+
+                                    <a href="rome.html">Explore Ancient Rome</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Battle of Hastings -->
+
+                    <article class="tl-event" data-era="medieval">
+
+                        <div class="tl-date">1066</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/hastings.jpg"
+                                alt="Battle of Hastings depicted in the Bayeux Tapestry">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">MIDDLE AGES</span>
+
+                                <h3>The Battle of Hastings</h3>
+
+                                <p>
+                                    William the Conqueror defeats King Harold II,
+                                    transforming the future of England.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        The Norman conquest reshaped English society,
+                                        architecture, language and political institutions.
+                                    </p>
+
+                                    <a href="ages.html">Explore the Middle Ages</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Magna Carta -->
+
+                    <article class="tl-event" data-era="medieval">
+
+                        <div class="tl-date">1215</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/magna-carta.jpg"
+                                alt="Historical Magna Carta manuscript">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">MIDDLE AGES</span>
+
+                                <h3>The Magna Carta</h3>
+
+                                <p>
+                                    King John agrees to a charter that challenges
+                                    the unrestricted authority of the monarchy.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Although originally intended to protect
+                                        the interests of English barons, Magna Carta
+                                        became an enduring symbol of the rule of law.
+                                    </p>
+
+                                    <a href="ages.html">Explore the Middle Ages</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Black Death -->
+
+                    <article class="tl-event" data-era="medieval">
+
+                        <div class="tl-date">1347</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/black-death.jpg"
+                                alt="Medieval illustration of plague victims being buried">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">MIDDLE AGES</span>
+
+                                <h3>The Black Death</h3>
+
+                                <p>
+                                    A devastating plague reaches Europe,
+                                    permanently transforming medieval society.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        The pandemic caused widespread population loss,
+                                        disrupted economies and contributed to major
+                                        changes in labour and social structures.
+                                    </p>
+
+                                    <a href="ages.html">Explore the Middle Ages</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Printing Press -->
+
+                    <article class="tl-event" data-era="renaissance">
+
+                        <div class="tl-date">c. 1450</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/printing-press.png"
+                                alt="Historical printing press">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">RENAISSANCE</span>
+
+                                <h3>A Revolution in Knowledge</h3>
+
+                                <p>
+                                    Johannes Gutenberg develops a movable-type
+                                    printing system in Europe.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Printing made books more accessible and
+                                        accelerated the spread of scientific,
+                                        religious and artistic ideas across Europe.
+                                    </p>
+
+                                    <a href="renaissance.html">Explore the Renaissance</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Mona Lisa -->
+
+                    <article class="tl-event" data-era="renaissance">
+
+                        <div class="tl-date">1503</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/mona-lisa.jpg"
+                                alt="Mona Lisa by Leonardo da Vinci">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">RENAISSANCE</span>
+
+                                <h3>The Mystery of Mona Lisa</h3>
+
+                                <p>
+                                    Leonardo da Vinci begins painting what will
+                                    become one of history's most celebrated portraits.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        Leonardo's mastery of sfumato, subtle expression
+                                        and atmospheric perspective demonstrates
+                                        the artistic achievements of the Renaissance.
+                                    </p>
+
+                                    <a href="renaissance.html">Explore the Renaissance</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Sistine Chapel -->
+
+                    <article class="tl-event" data-era="renaissance">
+
+                        <div class="tl-date">1512</div>
+                        <div class="tl-dot"></div>
+
+                        <div class="tl-card">
+
+                            <img src="images/creation.jpg"
+                                alt="The Creation of Adam by Michelangelo">
+
+                            <div class="tl-card-content">
+
+                                <span class="tl-era">RENAISSANCE</span>
+
+                                <h3>A Masterpiece Above</h3>
+
+                                <p>
+                                    Michelangelo completes the extraordinary
+                                    ceiling frescoes of the Sistine Chapel.
+                                </p>
+
+                                <details>
+                                    <summary>Discover more</summary>
+
+                                    <p>
+                                        The ceiling took approximately four years
+                                        to complete and remains one of the greatest
+                                        achievements of Renaissance art.
+                                    </p>
+
+                                    <a href="renaissance.html">Explore the Renaissance</a>
+                                </details>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- The Sound of Time -->
+            <section class="tl-music" id="music">
+
+                <div class="tl-music-heading">
+
+                    <span>02 / THE EVOLUTION OF MUSIC</span>
+
+                    <h2>History wasn't <em>silent.</em></h2>
 
                     <p>
-                        According to Roman tradition, Rome
-                        was founded by Romulus in 753 BC.
-                        The settlement eventually developed
-                        into a powerful republic and empire.
+                        Travel through centuries of sound, from traditional
+                        Egyptian melodies to the harmonies of Renaissance Europe.
+                        Discover how music expressed culture, identity and belief.
                     </p>
 
-                    <a href="rome.html">
-                        Explore Ancient Rome &rarr;
-                    </a>
-                </details>
+                </div>
 
-            </div>
+                <div class="tl-music-player">
 
-        </div>
+                    <!-- Album artwork -->
 
-    </article>
+                    <div class="tl-album">
 
-    <!-- Assassination of Julius Caesar -->
-<article class="tl-event" data-era="rome">
+                        <img id="tl-music-image"
+                            src="images/music-egypt.jpg"
+                            alt="Ancient Egyptian musicians">
 
-    <div class="tl-date">44 BC</div>
+                        <span class="tl-album-label">
+                            THE SOUND OF TIME
+                        </span>
 
-    <div class="tl-dot"></div>
+                    </div>
 
-    <div class="tl-card">
+                    <!-- Music information and controls -->
 
-        <img src="images/caesar.jpg"
-             alt="Painting of the assassination of Julius Caesar"
-             loading="lazy">
+                    <div class="tl-music-info">
 
-        <div class="tl-card-content">
+                        <span id="tl-music-era">
+                            01 / EGYPT
+                        </span>
 
-            <span class="tl-era">ANCIENT ROME</span>
+                        <h3 id="tl-music-title">
+                            Echoes of the Nile
+                        </h3>
 
-            <h3>The Fall of Caesar</h3>
+                        <p id="tl-music-description">
+                            A traditional Egyptian recording from 1931,
+                            offering a glimpse into Egypt's rich musical
+                            heritage rather than the original sounds of antiquity.
+                        </p>
 
-            <p>
-                The assassination of Julius Caesar marks
-                a turning point in Roman history.
-            </p>
+                        <div class="tl-waveform"
+                                id="tl-waveform"
+                                aria-hidden="true">
+                        </div>
 
-            <details>
+                        <audio id="tl-audio"
+                                src="audio/egypt.ogg"
+                                preload="metadata">
+                        </audio>
 
-                <summary>Discover more</summary>
+                        <!-- Playback progress -->
 
-                <p>
-                    On 15 March 44 BC, Julius Caesar was
-                    assassinated by Roman senators who feared
-                    his growing political power. His death
-                    triggered civil wars that eventually led
-                    to the rise of the Roman Empire.
+                        <input type="range"
+                            id="tl-progress"
+                            min="0"
+                            max="100"
+                            value="0"
+                            aria-label="Playback progress">
+
+                        <div class="tl-music-time">
+
+                            <span id="tl-current-time">0:00</span>
+
+                            <span id="tl-duration">0:00</span>
+
+                        </div>
+
+                        <!-- Playback buttons -->
+
+                        <div class="tl-music-controls">
+
+                            <button id="tl-previous"
+                                    aria-label="Previous track">
+                                &#10094;&#10094;
+                            </button>
+
+                            <button id="tl-play"
+                                    aria-label="Play music">
+                                &#9654;
+                            </button>
+
+                            <button id="tl-next"
+                                    aria-label="Next track">
+                                &#10095;&#10095;
+                            </button>
+
+                        </div>
+
+                        <!-- Volume control -->
+
+                        <div class="tl-volume-control">
+
+                            <label for="tl-volume">VOLUME</label>
+
+                            <input type="range"
+                                id="tl-volume"
+                                min="0"
+                                max="1"
+                                step="0.01"
+                                value="0.7">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Historical playlist -->
+
+                <div class="tl-playlist">
+
+                    <button class="tl-track-button active"
+                            data-track="0"
+                            aria-pressed="true">
+
+                        <span class="tl-track-number">01</span>
+
+                        <span class="tl-track-name">
+                            <strong>Egypt</strong>
+                            <small>Echoes of the Nile</small>
+                        </span>
+
+                        <span class="tl-track-icon">&#9654;</span>
+
+                    </button>
+
+                    <button class="tl-track-button"
+                            data-track="1"
+                            aria-pressed="false">
+
+                        <span class="tl-track-number">02</span>
+
+                        <span class="tl-track-name">
+                            <strong>Ancient Rome</strong>
+                            <small>The Roman-era Soundscape</small>
+                        </span>
+
+                        <span class="tl-track-icon">&#9654;</span>
+
+                    </button>
+
+                    <button class="tl-track-button"
+                            data-track="2"
+                            aria-pressed="false">
+
+                        <span class="tl-track-number">03</span>
+
+                        <span class="tl-track-name">
+                            <strong>Middle Ages</strong>
+                            <small>Voices of the Middle Ages</small>
+                        </span>
+
+                        <span class="tl-track-icon">&#9654;</span>
+
+                    </button>
+
+                    <button class="tl-track-button"
+                            data-track="3"
+                            aria-pressed="false">
+
+                        <span class="tl-track-number">04</span>
+
+                        <span class="tl-track-name">
+                            <strong>Renaissance</strong>
+                            <small>Renaissance Harmonies</small>
+                        </span>
+
+                        <span class="tl-track-icon">&#9654;</span>
+
+                    </button>
+
+                </div>
+
+                <p class="tl-music-note">
+                    Historical compositions, modern performances and traditional
+                    recordings offer different perspectives on our musical heritage.
                 </p>
 
-                <a href="rome.html">
-                    Explore Ancient Rome &rarr;
-                </a>
+            </section>
 
-            </details>
+            <!-- Then & Now Exhibition -->
 
-        </div>
+            <section class="tl-comparison" id="then-now">
 
-    </div>
+                <div class="tl-comparison-heading">
 
-</article>
+                    <span>03 / THEN & NOW</span>
 
+                    <h2>Time leaves <em>its mark.</em></h2>
 
-<article class="tl-event tl-christian" data-era="rome" data-topic="christian">
-    <div class="tl-date">6–4 BC</div>
-    <div class="tl-dot"></div>
-    <div class="tl-card">
-        <img src="images/jesus-birth.jpeg" alt="Artistic depiction of the Nativity" loading="lazy">
-        <div class="tl-card-content">
-            <span class="tl-era">EARLY CHRISTIANITY / ROMAN ERA</span>
-            <h3>The Birth of Jesus Christ</h3>
-            <p>Jesus of Nazareth was born during the reign of Herod the Great.</p>
-            <details><summary>Discover more</summary><p>The Gospels of Matthew and Luke describe his birth in Bethlehem. Christians celebrate the Nativity at Christmas. Historians commonly estimate his birth around 6–4 BC, although the exact date is uncertain.</p>
-                <a href="figures.html#jesus">Discover Jesus Christ &rarr;</a>
-            </details>
-        </div>
-    </div>
-</article>
+                    <p>
+                        Explore how some of the world's most iconic monuments
+                        have changed over centuries. Drag the slider to compare
+                        historical reconstructions with their present-day appearance.
+                    </p>
 
-<article class="tl-event tl-christian" data-era="rome" data-topic="christian">
-    <div class="tl-date">30–33 AD</div>
-    <div class="tl-dot"></div>
-    <div class="tl-card">
-        <img src="images/jesus-crucifixion.jpeg" alt="Artistic depiction of the Crucifixion" loading="lazy">
-        <div class="tl-card-content">
-            <span class="tl-era">EARLY CHRISTIANITY / ROMAN ERA</span>
-            <h3>The Crucifixion of Jesus Christ</h3>
-            <p>Jesus was crucified in Jerusalem under the Roman governor Pontius Pilate.</p>
-            <details><summary>Discover more</summary><p>Historians commonly propose AD 30 or 33 for his death. Christians believe that Jesus died for humanity’s sins and rose from the dead, beliefs central to Christianity.</p>
-                <a href="figures.html#jesus">Discover Jesus Christ &rarr;</a>
-            </details>
-        </div>
-    </div>
-</article>
+                </div>
 
-<!-- Opening of the Colosseum -->
+                <!-- Landmark selection -->
 
-<article class="tl-event" data-era="rome">
+                <div class="tl-landmark-tabs">
 
-    <div class="tl-date">80 AD</div>
-    <div class="tl-dot"></div>
+                    <button class="tl-landmark-tab active"
+                            data-landmark="0"
+                            aria-pressed="true">
+                        The Great Pyramid
+                    </button>
 
-    <div class="tl-card">
+                    <button class="tl-landmark-tab"
+                            data-landmark="1"
+                            aria-pressed="false">
+                        The Colosseum
+                    </button>
 
-        <img src="images/colosseum-now.jpg"
-             alt="The Colosseum in Rome">
+                    <button class="tl-landmark-tab"
+                            data-landmark="2"
+                            aria-pressed="false">
+                        The Parthenon
+                    </button>
 
-        <div class="tl-card-content">
+                </div>
 
-            <span class="tl-era">ANCIENT ROME</span>
+                <!-- Interactive image comparison -->
 
-            <h3>Opening of the Colosseum</h3>
+                <div class="tl-compare-view" id="tl-compare-view">
 
-            <p>
-                Rome unveils its magnificent amphitheatre,
-                a symbol of imperial power and engineering.
-            </p>
+                    <img id="tl-image-now"
+                        class="tl-compare-now"
+                        src="images/pyramid-now.jpg"
+                        alt="The Great Pyramid of Giza today">
 
-            <details>
-                <summary>Discover more</summary>
+                    <img id="tl-image-then"
+                        class="tl-compare-then"
+                        src="images/pyramid-then.jpg"
+                        alt="Historical reconstruction of the Great Pyramid">
 
-                <p>
-                    Inaugurated under Emperor Titus, the Colosseum
-                    hosted gladiatorial contests, animal hunts
-                    and public spectacles.
+                    <span class="tl-then-label">
+                        THEN / RECONSTRUCTION
+                    </span>
+
+                    <span class="tl-now-label">
+                        NOW
+                    </span>
+
+                    <div class="tl-compare-divider">
+
+                        <div class="tl-compare-handle">
+                            &#10094; &#10095;
+                        </div>
+
+                    </div>
+
+                    <input type="range"
+                        id="tl-compare-slider"
+                        min="0"
+                        max="100"
+                        value="50"
+                        aria-label="Compare historical and present-day images">
+
+                </div>
+
+                <!-- Landmark information -->
+
+                <div class="tl-landmark-info">
+
+                    <div>
+
+                        <span id="tl-landmark-period">
+                            ANCIENT EGYPT / C. 2560 BC
+                        </span>
+
+                        <h3 id="tl-landmark-title">
+                            The Great Pyramid of Giza
+                        </h3>
+
+                    </div>
+
+                    <p id="tl-landmark-description">
+                        Originally covered in smooth white limestone,
+                        the Great Pyramid would have appeared dramatically
+                        different from the weathered stone monument we see today.
+                        Much of its outer casing has been lost over the centuries.
+                    </p>
+
+                </div>
+
+                <p class="tl-comparison-note">
+                    Historical reconstructions are visual interpretations
+                    of the monuments' original appearance.
                 </p>
 
-                <a href="rome.html">Explore Ancient Rome</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Battle of Hastings -->
-
-<article class="tl-event" data-era="medieval">
-
-    <div class="tl-date">1066</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/hastings.jpg"
-             alt="Battle of Hastings depicted in the Bayeux Tapestry">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">MIDDLE AGES</span>
-
-            <h3>The Battle of Hastings</h3>
-
-            <p>
-                William the Conqueror defeats King Harold II,
-                transforming the future of England.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    The Norman conquest reshaped English society,
-                    architecture, language and political institutions.
-                </p>
-
-                <a href="ages.html">Explore the Middle Ages</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Magna Carta -->
-
-<article class="tl-event" data-era="medieval">
-
-    <div class="tl-date">1215</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/magna-carta.jpg"
-             alt="Historical Magna Carta manuscript">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">MIDDLE AGES</span>
-
-            <h3>The Magna Carta</h3>
-
-            <p>
-                King John agrees to a charter that challenges
-                the unrestricted authority of the monarchy.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    Although originally intended to protect
-                    the interests of English barons, Magna Carta
-                    became an enduring symbol of the rule of law.
-                </p>
-
-                <a href="ages.html">Explore the Middle Ages</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Black Death -->
-
-<article class="tl-event" data-era="medieval">
-
-    <div class="tl-date">1347</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/black-death.jpg"
-             alt="Medieval illustration of plague victims being buried">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">MIDDLE AGES</span>
-
-            <h3>The Black Death</h3>
-
-            <p>
-                A devastating plague reaches Europe,
-                permanently transforming medieval society.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    The pandemic caused widespread population loss,
-                    disrupted economies and contributed to major
-                    changes in labour and social structures.
-                </p>
-
-                <a href="ages.html">Explore the Middle Ages</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Printing Press -->
-
-<article class="tl-event" data-era="renaissance">
-
-    <div class="tl-date">c. 1450</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/printing-press.png"
-             alt="Historical printing press">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">RENAISSANCE</span>
-
-            <h3>A Revolution in Knowledge</h3>
-
-            <p>
-                Johannes Gutenberg develops a movable-type
-                printing system in Europe.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    Printing made books more accessible and
-                    accelerated the spread of scientific,
-                    religious and artistic ideas across Europe.
-                </p>
-
-                <a href="renaissance.html">Explore the Renaissance</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Mona Lisa -->
-
-<article class="tl-event" data-era="renaissance">
-
-    <div class="tl-date">1503</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/mona-lisa.jpg"
-             alt="Mona Lisa by Leonardo da Vinci">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">RENAISSANCE</span>
-
-            <h3>The Mystery of Mona Lisa</h3>
-
-            <p>
-                Leonardo da Vinci begins painting what will
-                become one of history's most celebrated portraits.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    Leonardo's mastery of sfumato, subtle expression
-                    and atmospheric perspective demonstrates
-                    the artistic achievements of the Renaissance.
-                </p>
-
-                <a href="renaissance.html">Explore the Renaissance</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-<!-- Sistine Chapel -->
-
-<article class="tl-event" data-era="renaissance">
-
-    <div class="tl-date">1512</div>
-    <div class="tl-dot"></div>
-
-    <div class="tl-card">
-
-        <img src="images/creation.jpg"
-             alt="The Creation of Adam by Michelangelo">
-
-        <div class="tl-card-content">
-
-            <span class="tl-era">RENAISSANCE</span>
-
-            <h3>A Masterpiece Above</h3>
-
-            <p>
-                Michelangelo completes the extraordinary
-                ceiling frescoes of the Sistine Chapel.
-            </p>
-
-            <details>
-                <summary>Discover more</summary>
-
-                <p>
-                    The ceiling took approximately four years
-                    to complete and remains one of the greatest
-                    achievements of Renaissance art.
-                </p>
-
-                <a href="renaissance.html">Explore the Renaissance</a>
-            </details>
-
-        </div>
-
-    </div>
-
-</article>
-
-
-</div>
-
-    </section>
-
-
-<!-- The Sound of Time -->
-<section class="tl-music" id="music">
-
-    <div class="tl-music-heading">
-
-        <span>02 / THE EVOLUTION OF MUSIC</span>
-
-        <h2>History wasn't <em>silent.</em></h2>
-
-        <p>
-            Travel through centuries of sound, from traditional
-            Egyptian melodies to the harmonies of Renaissance Europe.
-            Discover how music expressed culture, identity and belief.
-        </p>
-
-    </div>
-
-    <div class="tl-music-player">
-
-        <!-- Album artwork -->
-
-        <div class="tl-album">
-
-            <img id="tl-music-image"
-                 src="images/music-egypt.jpg"
-                 alt="Ancient Egyptian musicians">
-
-            <span class="tl-album-label">
-                THE SOUND OF TIME
-            </span>
-
-        </div>
-
-        <!-- Music information and controls -->
-
-        <div class="tl-music-info">
-
-            <span id="tl-music-era">
-                01 / EGYPT
-            </span>
-
-            <h3 id="tl-music-title">
-                Echoes of the Nile
-            </h3>
-
-            <p id="tl-music-description">
-                A traditional Egyptian recording from 1931,
-                offering a glimpse into Egypt's rich musical
-                heritage rather than the original sounds of antiquity.
-            </p>
-
-            <div class="tl-waveform"
-                 id="tl-waveform"
-                 aria-hidden="true">
-            </div>
-
-            <audio id="tl-audio"
-                   src="audio/egypt.ogg"
-                   preload="metadata">
-            </audio>
-
-            <!-- Playback progress -->
-
-            <input type="range"
-                   id="tl-progress"
-                   min="0"
-                   max="100"
-                   value="0"
-                   aria-label="Playback progress">
-
-            <div class="tl-music-time">
-
-                <span id="tl-current-time">0:00</span>
-
-                <span id="tl-duration">0:00</span>
-
-            </div>
-
-            <!-- Playback buttons -->
-
-            <div class="tl-music-controls">
-
-                <button id="tl-previous"
-                        aria-label="Previous track">
-                    &#10094;&#10094;
-                </button>
-
-                <button id="tl-play"
-                        aria-label="Play music">
-                    &#9654;
-                </button>
-
-                <button id="tl-next"
-                        aria-label="Next track">
-                    &#10095;&#10095;
-                </button>
-
-            </div>
-
-            <!-- Volume control -->
-
-            <div class="tl-volume-control">
-
-                <label for="tl-volume">VOLUME</label>
-
-                <input type="range"
-                       id="tl-volume"
-                       min="0"
-                       max="1"
-                       step="0.01"
-                       value="0.7">
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- Historical playlist -->
-
-    <div class="tl-playlist">
-
-        <button class="tl-track-button active"
-                data-track="0"
-                aria-pressed="true">
-
-            <span class="tl-track-number">01</span>
-
-            <span class="tl-track-name">
-                <strong>Egypt</strong>
-                <small>Echoes of the Nile</small>
-            </span>
-
-            <span class="tl-track-icon">&#9654;</span>
-
-        </button>
-
-        <button class="tl-track-button"
-                data-track="1"
-                aria-pressed="false">
-
-            <span class="tl-track-number">02</span>
-
-            <span class="tl-track-name">
-                <strong>Ancient Rome</strong>
-                <small>The Roman-era Soundscape</small>
-            </span>
-
-            <span class="tl-track-icon">&#9654;</span>
-
-        </button>
-
-        <button class="tl-track-button"
-                data-track="2"
-                aria-pressed="false">
-
-            <span class="tl-track-number">03</span>
-
-            <span class="tl-track-name">
-                <strong>Middle Ages</strong>
-                <small>Voices of the Middle Ages</small>
-            </span>
-
-            <span class="tl-track-icon">&#9654;</span>
-
-        </button>
-
-        <button class="tl-track-button"
-                data-track="3"
-                aria-pressed="false">
-
-            <span class="tl-track-number">04</span>
-
-            <span class="tl-track-name">
-                <strong>Renaissance</strong>
-                <small>Renaissance Harmonies</small>
-            </span>
-
-            <span class="tl-track-icon">&#9654;</span>
-
-        </button>
-
-    </div>
-
-    <p class="tl-music-note">
-        Historical compositions, modern performances and traditional
-        recordings offer different perspectives on our musical heritage.
-    </p>
-
-</section>
-
-
-<!-- Then & Now Exhibition -->
-
-<section class="tl-comparison" id="then-now">
-
-    <div class="tl-comparison-heading">
-
-        <span>03 / THEN & NOW</span>
-
-        <h2>Time leaves <em>its mark.</em></h2>
-
-        <p>
-            Explore how some of the world's most iconic monuments
-            have changed over centuries. Drag the slider to compare
-            historical reconstructions with their present-day appearance.
-        </p>
-
-    </div>
-
-    <!-- Landmark selection -->
-
-    <div class="tl-landmark-tabs">
-
-        <button class="tl-landmark-tab active"
-                data-landmark="0"
-                aria-pressed="true">
-            The Great Pyramid
-        </button>
-
-        <button class="tl-landmark-tab"
-                data-landmark="1"
-                aria-pressed="false">
-            The Colosseum
-        </button>
-
-        <button class="tl-landmark-tab"
-                data-landmark="2"
-                aria-pressed="false">
-            The Parthenon
-        </button>
-
-    </div>
-
-    <!-- Interactive image comparison -->
-
-    <div class="tl-compare-view" id="tl-compare-view">
-
-        <img id="tl-image-now"
-             class="tl-compare-now"
-             src="images/pyramid-now.jpg"
-             alt="The Great Pyramid of Giza today">
-
-        <img id="tl-image-then"
-             class="tl-compare-then"
-             src="images/pyramid-then.jpg"
-             alt="Historical reconstruction of the Great Pyramid">
-
-        <span class="tl-then-label">
-            THEN / RECONSTRUCTION
-        </span>
-
-        <span class="tl-now-label">
-            NOW
-        </span>
-
-        <div class="tl-compare-divider">
-
-            <div class="tl-compare-handle">
-                &#10094; &#10095;
-            </div>
-
-        </div>
-
-        <input type="range"
-               id="tl-compare-slider"
-               min="0"
-               max="100"
-               value="50"
-               aria-label="Compare historical and present-day images">
-
-    </div>
-
-    <!-- Landmark information -->
-
-    <div class="tl-landmark-info">
-
-        <div>
-
-            <span id="tl-landmark-period">
-                ANCIENT EGYPT / C. 2560 BC
-            </span>
-
-            <h3 id="tl-landmark-title">
-                The Great Pyramid of Giza
-            </h3>
-
-        </div>
-
-        <p id="tl-landmark-description">
-            Originally covered in smooth white limestone,
-            the Great Pyramid would have appeared dramatically
-            different from the weathered stone monument we see today.
-            Much of its outer casing has been lost over the centuries.
-        </p>
-
-    </div>
-
-    <p class="tl-comparison-note">
-        Historical reconstructions are visual interpretations
-        of the monuments' original appearance.
-    </p>
-
-</section>
-
-
-</main>
-<footer class="ab-footer">
-    <p>TIME<span>TRAVEL.</span></p>
-    <small>
-        An interactive digital museum · Dublin City University · 2026
-    </small>
-</footer>
-  
-    <script src="script.js"></script>
-    <script src="timeline.js"></script>
-  </body>
+            </section>
+
+        </main>
+        <footer class="ab-footer">
+            <p>TIME<span>TRAVEL.</span></p>
+            <small>
+                An interactive digital museum · Dublin City University · 2026
+            </small>
+        </footer>
+
+        <script src="script.js"></script>
+        <script src="timeline.js"></script>
+    </body>
 </html>
